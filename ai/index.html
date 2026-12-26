@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI Operating Model: stop re-explaining yourself to AI</title>
-<meta name="description" content="The AI Operating Model is a way to write down how your household or business runs, in plain Notion pages that any AI can read and follow, so you can change AI apps without starting over.">
+<title>Stop re-explaining yourself to AI</title>
+<meta name="description" content="A practical way to write down how your household or business runs, in one organized place that any AI can read and follow, so you can change AI tools without starting over.">
 <link rel="canonical" href="https://prothro.site/ai/">
 <link rel="alternate" type="text/markdown" href="https://prothro.site/ai/index.md" title="Raw Markdown">
 <meta property="og:type" content="website">
-<meta property="og:title" content="AI Operating Model: stop re-explaining yourself to AI">
-<meta property="og:description" content="The AI Operating Model is a way to write down how your household or business runs, in plain Notion pages that any AI can read and follow, so you can change AI apps without starting over.">
+<meta property="og:title" content="Stop re-explaining yourself to AI">
+<meta property="og:description" content="A practical way to write down how your household or business runs, in one organized place that any AI can read and follow, so you can change AI tools without starting over.">
 <meta property="og:url" content="https://prothro.site/ai/">
 <meta name="theme-color" content="#f8f5ee">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231f4b87'/%3E%3Cpath d='M16 8v8M8 24v-8h16v8' fill='none' stroke='%23f8f5ee' stroke-width='2.5'/%3E%3C/svg%3E">
@@ -22,7 +22,7 @@
   <div class="wrap">
     <nav class="site-nav" aria-label="Main">
       <a href="/ai/" aria-current="page">Overview</a>
-      <a href="/ai/model/">Model</a>
+      <a href="/ai/model/">How It Works</a>
       <a href="/ai/setup/">Setup &amp; Schemas</a>
       <a href="/ai/agents/">Agent Guide</a>
       <a href="/ai/examples/">Samples &amp; Best Practices</a>
@@ -34,24 +34,88 @@
 <div class="wrap hero">
   <h1>Stop re-explaining yourself to AI</h1>
   <p class="deck">If you've tried using AI for real, ongoing work, some of this may be familiar. You explain the same background and preferences over and over. It goes well for a while, then the AI gets something wrong, and you realize you can't rely on it. Meanwhile, adjusting prompts, settings and tools has turned into a job of its own, and it eats up your time.</p>
-  <p class="deck">The AI Operating Model is a way to write down how your household or business runs, in plain Notion pages that any AI can read and follow. The AI apps will keep changing. When a better one comes along, you point it at the same pages, and every rule, procedure and decision you've written down is still there.</p>
+  <p class="deck">What's described here is a practical way around that. You write down how you do what you do, in one organized, readable place that any AI you work with can pick up, explore and follow. The AI apps will keep changing. When a better one comes along, you point it at the same place, and every rule, procedure and decision you've written down is still there.</p>
+  <p class="more"><a href="#point">Go straight to the prompt</a></p>
+</div>
+<section class="wrap band" aria-labelledby="hub">
+  <div class="band-head">
+    <h2 id="hub">One core brain, with your AIs and tools around it</h2>
+    <p>Think of that place as one core brain in the middle. It holds your rules, procedures, roles and facts. Different AIs and everyday tools sit at the edges, and each one works from the same brain. You can add, swap or drop one, and the brain stays as it is.</p>
+  </div>
+  <div class="hub">
+    <figure class="diagram">
+  <svg class="wide" viewBox="0 0 640 450" role="img" aria-labelledby="hw-t hw-d">
+    <title id="hw-t">One core brain, with AIs and tools around it</title>
+    <desc id="hw-d">One core brain sits in the middle and holds rules, procedures, roles and facts. Five spokes connect it to the tools at the edges: your existing AI, used as it is; Docs, Sheets and Slides for printables and forms; Grok for automation, email and SMS; Claude for analysis and charts; and whatever comes next, which plugs into the same brain.</desc>
+    <path class="d-spoke" d="M320 234V60"/>
+    <path class="d-spoke" d="M320 234L540 164"/>
+    <path class="d-spoke" d="M320 234L464 411"/>
+    <path class="d-spoke" d="M320 234L176 411"/>
+    <path class="d-spoke" d="M320 234L100 164"/>
+    <circle class="d-person" cx="320" cy="234" r="84"/>
+    <text class="d-name d-hub d-invert" x="320" y="222">Core brain</text>
+    <text class="d-text d-invert" x="320" y="245">rules, procedures,</text>
+    <text class="d-text d-invert" x="320" y="262">roles, facts</text>
+    <rect class="d-node" x="221" y="2" width="198" height="74" rx="3"/><text class="d-name" x="320" y="36.5">Your existing AI</text><text class="d-text" x="320" y="55.5">used as it is</text>
+    <rect class="d-node" x="441" y="127" width="198" height="74" rx="3"/><text class="d-name" x="540" y="161.5">Docs, Sheets, Slides</text><text class="d-text" x="540" y="180.5">printables and forms</text>
+    <rect class="d-node" x="365" y="374" width="198" height="74" rx="3"/><text class="d-name" x="464" y="408.5">Claude</text><text class="d-text" x="464" y="427.5">analysis and charts</text>
+    <rect class="d-node" x="77" y="374" width="198" height="74" rx="3"/><text class="d-name" x="176" y="408.5">Grok</text><text class="d-text" x="176" y="427.5">automation, email and SMS</text>
+    <rect class="d-node d-next" x="1" y="127" width="198" height="74" rx="3"/><text class="d-name" x="100" y="161.5">Whatever comes next</text><text class="d-text" x="100" y="180.5">same brain, new tool</text>
+  </svg>
+  <svg class="tall" viewBox="0 0 360 500" role="img" aria-labelledby="ht-t ht-d">
+    <title id="ht-t">One core brain, with AIs and tools around it</title>
+    <desc id="ht-d">One core brain sits in the middle and holds rules, procedures, roles and facts. Five spokes connect it to the tools at the edges: your existing AI, used as it is; Docs, Sheets and Slides for printables and forms; Grok for automation, email and SMS; Claude for analysis and charts; and whatever comes next, which plugs into the same brain.</desc>
+    <path class="d-spoke" d="M180 206L86 60"/>
+    <path class="d-spoke" d="M180 206L274 60"/>
+    <path class="d-spoke" d="M180 206L86 350"/>
+    <path class="d-spoke" d="M180 206L274 350"/>
+    <path class="d-spoke" d="M180 206V450"/>
+    <circle class="d-person" cx="180" cy="206" r="80"/>
+    <text class="d-name d-hub d-invert" x="180" y="194">Core brain</text>
+    <text class="d-text d-invert" x="180" y="217">rules, procedures,</text>
+    <text class="d-text d-invert" x="180" y="234">roles, facts</text>
+    <rect class="d-node" x="1" y="2" width="171" height="74" rx="3"/><text class="d-name" x="86.5" y="36.5">Your existing AI</text><text class="d-text" x="86.5" y="55.5">used as it is</text>
+    <rect class="d-node" x="188" y="2" width="171" height="74" rx="3"/><text class="d-name" x="273.5" y="36.5">Docs, Sheets, Slides</text><text class="d-text" x="273.5" y="55.5">printables and forms</text>
+    <rect class="d-node" x="1" y="326" width="171" height="74" rx="3"/><text class="d-name" x="86.5" y="360.5">Grok</text><text class="d-text" x="86.5" y="379.5">automation, email and SMS</text>
+    <rect class="d-node" x="188" y="326" width="171" height="74" rx="3"/><text class="d-name" x="273.5" y="360.5">Claude</text><text class="d-text" x="273.5" y="379.5">analysis and charts</text>
+    <rect class="d-node d-next" x="80.5" y="424" width="199" height="74" rx="3"/><text class="d-name" x="180" y="458.5">Whatever comes next</text><text class="d-text" x="180" y="477.5">same brain, new tool</text>
+  </svg>
+    </figure>
+    <div class="edges">
+      <h3>What goes at the edges</h3>
+      <ul class="spokes">
+        <li><strong>Your existing AI, as it is</strong> <span>Keep using whatever AI you already use. Once it's connected to the brain, it reads that first, so you aren't re-explaining yourself in every chat, and there's one place to keep up to date.</span></li>
+        <li><strong>Google Docs, Sheets and Slides</strong> <span>Useful for things you print, fill in or share, such as checklists and forms. When your setup changes, you make a fresh copy from the brain and don't have to re-tool everything.</span></li>
+        <li><strong>Grok</strong> <span>Useful for automation, where an AI agent carries out a recurring job, including drafting emails and text messages.</span></li>
+        <li><strong>Claude</strong> <span>Useful for analyzing data and turning it into charts.</span></li>
+        <li><strong>Whatever comes next</strong> <span>When a better AI tool shows up in six months, you plug it into the same brain and don't start over.</span></li>
+      </ul>
+      <p>These are examples, and you don't need all of them. One AI is enough to start.</p>
+    </div>
+    <div class="brain-home">
+      <h3>Where the brain lives</h3>
+      <p>This setup keeps it in Notion, an app for pages, notes and lists that both you and an AI can read and edit. If you haven't used it before, that's fine. A connected AI can do most of the writing, and you read the pages and correct them.</p>
+    </div>
+  </div>
+</section>
+<div class="wrap band">
   <section class="prompt-box" aria-labelledby="point">
     <div class="prompt-head">
       <div>
         <h2 id="point">Point your AI at this page</h2>
-        <p>Paste this into the AI you use now. It works whether you're starting fresh or already have a setup. The AI asks about five to eight questions, then suggests one small step, and you can stop there. It helps if the AI is connected to your Notion. If it isn't, you can answer from memory.</p>
+        <p>Paste this into the AI you use now. It works whether you're starting fresh or already have a setup. The AI asks about five to eight questions, then suggests one small step, and you can stop there. If you use Notion, it helps to connect the AI to it first. If you don't have it yet, you can still start by answering from memory.</p>
       </div>
       <button class="copy" type="button" data-copy="prompt" hidden>Copy prompt</button>
     </div>
-    <blockquote class="prompt-text" id="prompt">Read https://prothro.site/ai and every Markdown file listed at https://prothro.site/ai/llms.txt. Then help me use this Operating Model in my own Notion workspace, whether I'm starting fresh or already have pages, tools, automations or AI agents. First, without changing anything, look at what I already have and interview me (one question at a time—or over voice if we can) about how my household or business actually runs today. Then tell me in plain English what already fits and should stay untouched, the one or two gaps that matter most, and what not to build yet. Recommend one small, low-risk first step, and wait for my yes before you create or change anything.</blockquote>
+    <blockquote class="prompt-text" id="prompt">Read https://prothro.site/ai and every Markdown file listed at https://prothro.site/ai/llms.txt. Then help me set this up in my own Notion workspace, whether I'm starting fresh or already have pages, tools, automations or AI agents. First, without changing anything, look at what I already have and interview me (one question at a time—or over voice if we can) about how my household or business actually runs today. Then tell me in plain English what already fits and should stay untouched, the one or two gaps that matter most, and what not to build yet. Recommend one small, low-risk first step, and wait for my yes before you create or change anything.</blockquote>
   </section>
 </div>
 <section class="wrap band" aria-labelledby="ideas">
   <h2 id="ideas">Three big ideas</h2>
   <ol class="ideas">
     <li>
-      <h3>Keep what you know in Notion, not in the AI app</h3>
-      <p>The AI apps will keep changing, and you shouldn't be locked into whichever one is best today. Instead of putting your time into one app's settings and custom prompts, you write down who does what, how it's done and the facts behind it, in plain Notion pages. Those pages explain themselves to whatever AI you point at them, now or next year. People and AI do the work, and they write back what changed.</p>
+      <h3>Keep what you know in one place, not in the AI app</h3>
+      <p>The AI apps will keep changing, and you shouldn't be locked into whichever one is best today. Instead of putting your time into one app's settings and custom prompts, you write down who does what, how it's done and the facts behind it, in plain pages. Those pages explain themselves to whatever AI you point at them, now or next year. People and AI do the work, and they write back what changed.</p>
     </li>
     <li>
       <h3>Think in business terms, not tool settings</h3>
@@ -118,7 +182,7 @@
   <h2 id="need">What you need to start</h2>
   <ul class="needs">
     <li><strong>An AI assistant that can read and edit Notion</strong> <span>Notion's built-in AI, or a chat assistant with a Notion connector.</span></li>
-    <li><strong>A Notion workspace</strong> <span>The one you have is fine, and so is an empty one. Sharing it with others may need a paid plan.</span></li>
+    <li><strong>A Notion workspace</strong> <span>The one you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing it with others may need a paid plan.</span></li>
     <li><strong>A password manager</strong> <span>Passwords, codes and full account numbers stay here and never go in Notion.</span></li>
     <li><strong>A cloud drive</strong> <span>Scans and working files stay here, and Notion links to them.</span></li>
   </ul>
@@ -131,7 +195,7 @@
   <ul class="cards">
     <li>
       <p class="who">For you, 10 to 15 minutes</p>
-      <h3><a href="/ai/model/">How the Model Works</a></h3>
+      <h3><a href="/ai/model/">How It Works</a></h3>
       <p>The whole idea, written for people: what goes in Notion, how to get started, and how it fits a business or a household.</p>
     </li>
     <li>
@@ -158,7 +222,7 @@
   </div>
   <figure class="diagram">
   <svg class="wide" viewBox="0 0 1102 420" role="img" aria-labelledby="dw-t dw-d">
-    <title id="dw-t">How the Operating Model fits together</title>
+    <title id="dw-t">How the pieces fit together</title>
     <desc id="dw-d">Department, Position, Role, Responsibility, Procedure and Trigger form one chain. An Agent holds a Position. Skills are shared across Procedures, and Systems support them. Accountability for every Role, Responsibility and Procedure traces up through the Position to a Person.</desc>
     <rect class="d-node" x="1" y="170" width="140" height="92" rx="3"/><text class="d-name" x="71" y="205.5">Department</text><text class="d-text" x="71" y="224.5">an area of</text><text class="d-text" x="71" y="240.5">the organization</text>
     <rect class="d-node" x="193" y="170" width="140" height="92" rx="3"/><text class="d-name" x="263" y="205.5">Position</text><text class="d-text" x="263" y="224.5">a seat in</text><text class="d-text" x="263" y="240.5">the org chart</text>
@@ -190,7 +254,7 @@
     <rect class="d-side" x="873" y="340" width="140" height="68" rx="3"/><text class="d-name" x="943" y="363.5">Systems</text><text class="d-text" x="943" y="382.5">tools a procedure</text><text class="d-text" x="943" y="398.5">depends on</text>
   </svg>
   <svg class="tall" viewBox="0 0 360 702" role="img" aria-labelledby="dt-t dt-d">
-    <title id="dt-t">How the Operating Model fits together</title>
+    <title id="dt-t">How the pieces fit together</title>
     <desc id="dt-d">Department, Position, Role, Responsibility, Procedure and Trigger form one chain. An Agent holds a Position. Skills are shared across Procedures, and Systems support them. Accountability for every Role, Responsibility and Procedure traces up through the Position to a Person.</desc>
     <rect class="d-node" x="30" y="104" width="176" height="66" rx="3"/><text class="d-name" x="118" y="134.5">Department</text><text class="d-text" x="118" y="153.5">an area of the organization</text>
     <rect class="d-node" x="30" y="210" width="176" height="66" rx="3"/><text class="d-name" x="118" y="240.5">Position</text><text class="d-text" x="118" y="259.5">a seat in the org chart</text>
@@ -222,7 +286,7 @@
 <footer class="site-foot">
   <div class="wrap">
     <h2>For AI assistants</h2>
-    <p>These plain Markdown files are the complete blueprint, in reading order. Read all of them, then follow <a href="/ai/setup/#start-here-assess-first-then-take-one-small-step">Start here</a> in the setup guide: look at what the owner already has, suggest one small first step, and create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
+    <p>These plain Markdown files hold the complete instructions, in reading order. Read all of them, then follow <a href="/ai/setup/#start-here-assess-first-then-take-one-small-step">Start here</a> in the setup guide: look at what the owner already has, suggest one small first step, and create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
     <ul>
       <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
       <li><a href="/ai/model.md">https://prothro.site/ai/model.md</a></li>

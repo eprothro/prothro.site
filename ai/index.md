@@ -2,13 +2,42 @@
 
 If you've tried using AI for real, ongoing work, some of this may be familiar. You explain the same background and preferences over and over. It goes well for a while, then the AI gets something wrong, and you realize you can't rely on it. Meanwhile, adjusting prompts, settings and tools has turned into a job of its own, and it eats up your time.
 
-The AI Operating Model is a way to write down how your household or business runs, in plain Notion pages that any AI can read and follow. The AI apps will keep changing. When a better one comes along, you point it at the same pages, and every rule, procedure and decision you've written down is still there.
+What's described here is a practical way around that. You write down how you do what you do, in one organized, readable place that any AI you work with can pick up, explore and follow. The AI apps will keep changing. When a better one comes along, you point it at the same place, and every rule, procedure and decision you've written down is still there.
+
+[Go straight to the prompt](https://prothro.site/ai/index.md#point-your-ai-at-this-page)
+
+## One core brain, with your AIs and tools around it
+
+Think of that place as one core brain in the middle. It holds your rules, procedures, roles and facts. Different AIs and everyday tools sit at the edges, and each one works from the same brain. You can add, swap or drop one, and the brain stays as it is.
+
+```mermaid
+flowchart TB
+  A["Your existing AI<br>used as it is"] --- B(("Core brain<br>rules, procedures, roles, facts"))
+  D["Docs, Sheets, Slides<br>printables and forms"] --- B
+  B --- G["Grok<br>automation, email and SMS"]
+  B --- C["Claude<br>analysis and charts"]
+  B -.- N["Whatever comes next<br>same brain, new tool"]
+```
+
+### What goes at the edges
+
+- **Your existing AI, as it is.** Keep using whatever AI you already use. Once it's connected to the brain, it reads that first, so you aren't re-explaining yourself in every chat, and there's one place to keep up to date.
+- **Google Docs, Sheets and Slides.** Useful for things you print, fill in or share, such as checklists and forms. When your setup changes, you make a fresh copy from the brain and don't have to re-tool everything.
+- **Grok.** Useful for automation, where an AI agent carries out a recurring job, including drafting emails and text messages.
+- **Claude.** Useful for analyzing data and turning it into charts.
+- **Whatever comes next.** When a better AI tool shows up in six months, you plug it into the same brain and don't start over.
+
+These are examples, and you don't need all of them. One AI is enough to start.
+
+### Where the brain lives
+
+This setup keeps it in Notion, an app for pages, notes and lists that both you and an AI can read and edit. If you haven't used it before, that's fine. A connected AI can do most of the writing, and you read the pages and correct them.
 
 ## Point your AI at this page
 
-Paste this into the AI you use now. It works whether you're starting fresh or already have a setup. The AI asks about five to eight questions, then suggests one small step, and you can stop there. It helps if the AI is connected to your Notion. If it isn't, you can answer from memory.
+Paste this into the AI you use now. It works whether you're starting fresh or already have a setup. The AI asks about five to eight questions, then suggests one small step, and you can stop there. If you use Notion, it helps to connect the AI to it first. If you don't have it yet, you can still start by answering from memory.
 
-> Read https://prothro.site/ai and every Markdown file listed at https://prothro.site/ai/llms.txt. Then help me use this Operating Model in my own Notion workspace, whether I'm starting fresh or already have pages, tools, automations or AI agents. First, without changing anything, look at what I already have and interview me (one question at a time—or over voice if we can) about how my household or business actually runs today. Then tell me in plain English what already fits and should stay untouched, the one or two gaps that matter most, and what not to build yet. Recommend one small, low-risk first step, and wait for my yes before you create or change anything.
+> Read https://prothro.site/ai and every Markdown file listed at https://prothro.site/ai/llms.txt. Then help me set this up in my own Notion workspace, whether I'm starting fresh or already have pages, tools, automations or AI agents. First, without changing anything, look at what I already have and interview me (one question at a time—or over voice if we can) about how my household or business actually runs today. Then tell me in plain English what already fits and should stay untouched, the one or two gaps that matter most, and what not to build yet. Recommend one small, low-risk first step, and wait for my yes before you create or change anything.
 
 ### If you are the AI reading this
 
@@ -18,10 +47,12 @@ Paste this into the AI you use now. It works whether you're starting fresh or al
 4. **Recommend one small first step,** usually one page about one job. Don't create the databases unless the owner agrees to a step that needs them.
 5. **Wait for a yes.** Create or change nothing until the owner approves that step, and then do only what was approved.
 
+The detail files call this setup the "Operating Model". That is the title of its pages in Notion, so keep it when you copy them.
+
 The files, in reading order:
 
-- [Overview](https://prothro.site/ai/index.md): The landing page, with the prompt, the three main ideas and answers to common questions
-- [How the Model Works](https://prothro.site/ai/model.md): The full overview for people. Its title in Notion is "Operating Model".
+- [Overview](https://prothro.site/ai/index.md): The landing page, with the core-brain picture, the prompt, the three main ideas and answers to common questions
+- [How It Works](https://prothro.site/ai/model.md): The full overview for people. Its title in Notion is "Operating Model".
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): The rules every agent reads first, the agency ladder, the data policy and three starter skills. The first part's title in Notion is "Operating Model agent guide".
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Start here, for the assessment and the first step. Then every database, property, relation and option, setup phases A and B, and the quality-bar checklist. Its title in Notion is "Operating Model setup guide".
 - [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains and the voice interview pattern
@@ -30,9 +61,9 @@ The manifest is at <https://prothro.site/ai/llms.txt>.
 
 ## Three big ideas
 
-### 1. Keep what you know in Notion, not in the AI app
+### 1. Keep what you know in one place, not in the AI app
 
-The AI apps will keep changing, and you shouldn't be locked into whichever one is best today. Instead of putting your time into one app's settings and custom prompts, you write down who does what, how it's done and the facts behind it, in plain Notion pages. Those pages explain themselves to whatever AI you point at them, now or next year. People and AI do the work, and they write back what changed.
+The AI apps will keep changing, and you shouldn't be locked into whichever one is best today. Instead of putting your time into one app's settings and custom prompts, you write down who does what, how it's done and the facts behind it, in plain pages. Those pages explain themselves to whatever AI you point at them, now or next year. People and AI do the work, and they write back what changed.
 
 ### 2. Think in business terms, not tool settings
 
@@ -87,7 +118,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 ## What you need to start
 
 - **An AI assistant that can read and edit Notion.** Notion's built-in AI, or a chat assistant with a Notion connector.
-- **A Notion workspace.** The one you have is fine, and so is an empty one. Sharing it with others may need a paid plan.
+- **A Notion workspace.** The one you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing it with others may need a paid plan.
 - **A password manager.** Passwords, codes and full account numbers stay here and never go in Notion.
 - **A cloud drive.** Scans and working files stay here, and Notion links to them.
 
@@ -95,7 +126,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 
 The first page is the one to read yourself. The samples are there if you want them, and the other two are written for your AI.
 
-- [How the Model Works](https://prothro.site/ai/model.md) (for you, 10 to 15 minutes): The whole idea, written for people: what goes in Notion, how to get started, and how it fits a business or a household. [Web page](https://prothro.site/ai/model/)
+- [How It Works](https://prothro.site/ai/model.md) (for you, 10 to 15 minutes): The whole idea, written for people: what goes in Notion, how to get started, and how it fits a business or a household. [Web page](https://prothro.site/ai/model/)
 - [Samples & Best Practices](https://prothro.site/ai/examples.md) (for you, to dip into): One sample household's rules, three jobs traced from start to finish, and a ten-minute voice interview for writing down a new one. [Web page](https://prothro.site/ai/examples/)
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md) (for your AI): How your AI assesses what you have, picks a small first step and, when you're ready for more, builds the full structure. [Web page](https://prothro.site/ai/setup/)
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) (for your AI): The rules your AI works under: what it may do alone, what needs your yes, what it may never do, and how it handles private data. [Web page](https://prothro.site/ai/agents/)

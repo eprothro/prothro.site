@@ -1,6 +1,6 @@
 # Operating Model setup guide
 
-> **Part of the public AI Operating Model blueprint: <https://prothro.site/ai/index.md>.** The other pages: [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
+> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
 >
 > The last line of this file reads "End of setup.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
@@ -26,7 +26,7 @@ Until the owner approves a first step, only read. Create, edit, rename, move and
 - **Skim the workspace.** List the top-level pages and the databases. For the databases that matter, read the properties and a few rows. You don't need to read every page.
 - **List what runs today.** Ask about other tools, spreadsheets and paper, and about every agent, saved project, automation and scheduled job. Step 1b shows where each one belongs in the model. For now, list them in your assessment, not in Notion.
 - **Interview the owner,** one question at a time, by voice if you can and by text if not. Start with "Which recurring job do you most wish would just get handled?" Then ask how that job went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Five to eight questions are usually enough for a first step. This short interview comes first. The longer one in Step 2 is for a bigger build, and the [voice interview](https://prothro.site/ai/examples.md#interview-the-owner-by-voice-before-writing-a-role-or-procedure) is for writing up one job in detail.
-- **If you can't open the owner's Notion,** say so, and work from what the owner tells you, pastes or shows you in screenshots. You can still give the assessment, and write the first page as text for the owner to paste in.
+- **If you can't open the owner's Notion,** say so, and work from what the owner tells you, pastes or shows you in screenshots. You can still give the assessment, and write the first page as text for the owner to paste in. If the owner has no Notion account yet, the page can sit in any document they already use until they create one.
 
 If you come across a serious risk, such as a password on a Notion page, private information on a public page, or an agent that can send messages or spend money without anyone's approval, report it as soon as you see it, even partway through the interview, and repeat it above the assessment. Name the place, and never repeat the secret. Let the owner decide what to do.
 

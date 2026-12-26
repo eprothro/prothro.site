@@ -1,4 +1,4 @@
-/* AI Operating Model: shared styles. Plain CSS, system fonts, no build step. */
+/* Shared styles for /ai. Plain CSS, system fonts, no build step. */
 
 :root {
   --paper: #f8f5ee;
@@ -365,6 +365,16 @@ dl {
   fill: var(--accent);
 }
 
+.d-next {
+  stroke-dasharray: 6 4;
+}
+
+.d-spoke {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
 .d-line {
   fill: none;
   stroke: var(--ink);
@@ -408,12 +418,72 @@ dl {
   text-anchor: start;
 }
 
+.d-hub {
+  font-size: 22px;
+}
+
 .d-invert {
   fill: #fff;
 }
 
 .d-accent {
   fill: var(--accent);
+}
+
+.hub {
+  display: grid;
+  margin-top: 2.25rem;
+  gap: 2.25rem clamp(2rem, 5vw, 4.5rem);
+}
+
+.hub .diagram {
+  margin-top: 0;
+}
+
+.hub .diagram .wide {
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.hub .tall .d-name:not(.d-hub) {
+  font-size: 15.5px;
+}
+
+.hub h3,
+.brain-home h3 {
+  font-size: 1.3125rem;
+}
+
+.spokes {
+  margin: 1rem 0 1.1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.spokes li {
+  padding-block: 0.7rem;
+  border-top: 1px solid var(--rule);
+}
+
+.spokes strong {
+  display: block;
+}
+
+.spokes span,
+.brain-home p {
+  color: var(--ink-soft);
+}
+
+.brain-home {
+  max-width: 42em;
+}
+
+.brain-home p {
+  margin-top: 0.5rem;
+}
+
+.band > .prompt-box {
+  margin-top: 0;
 }
 
 .needs {
@@ -491,6 +561,16 @@ dl {
 }
 
 @media (min-width: 60rem) {
+  .hub {
+    grid-template-columns: 1.15fr 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .edges {
+    grid-row: 1 / span 2;
+    grid-column: 2;
+  }
+
   .ideas {
     grid-template-columns: repeat(3, 1fr);
   }
