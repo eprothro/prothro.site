@@ -569,6 +569,7 @@ dl {
 
 .hub-map-board {
   position: relative;
+  isolation: isolate;
   width: min(100%, 26.5rem);
   margin-inline: auto;
   aspect-ratio: 1 / 1.08;
@@ -577,16 +578,18 @@ dl {
 .hub-spokes {
   position: absolute;
   inset: 0;
+  z-index: 0;
   width: 100%;
   height: 100%;
   overflow: visible;
+  pointer-events: none;
 }
 
 .hub-spokes path {
   fill: none;
   stroke: rgba(20, 17, 14, 0.28);
   stroke-width: 1.35;
-  stroke-linecap: round;
+  stroke-linecap: butt;
 }
 
 .hub-spokes .spoke-next {
@@ -678,7 +681,7 @@ dl {
 
 .hub-node.is-next {
   border-style: dashed;
-  background: transparent;
+  background: #fcfaf6;
 }
 
 .hub-n1 { left: 50%; top: 0.15rem; transform: translateX(-50%); }
