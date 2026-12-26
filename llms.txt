@@ -24,7 +24,7 @@ Recommended prompt for the owner to give you:
 - [How It Works](https://prothro.site/ai/model.md): The full overview for people. Its title in Notion is "Operating Model".
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): The rules every agent reads first, the agency ladder, the data policy and three starter skills. The first part's title in Notion is "Operating Model agent guide".
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Start here, for the assessment and the first step. Then every database, property, relation and option, setup phases A and B, and the quality-bar checklist. Its title in Notion is "Operating Model setup guide".
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains, the voice interview pattern, a comparison of AI tools and two coordinating roles to add later
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains, the voice interview pattern, a comparison of AI tools, the cost tiers with a $0 Google Drive starting option, and two coordinating roles to add later
 
 ## Web pages (the same documents, laid out for people)
 

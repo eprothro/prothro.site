@@ -266,6 +266,26 @@ When standing up a new role or procedure, have the AI interview the owner out lo
 
 You don't have to pick only one, and the one you already use is a fine place to start. Whichever you use, keep the rules in Notion and give each tool a short pointer to them. A change is then made once, and a new tool starts from the same pages.
 
+### What it costs — and how to start for $0
+
+Most of the benefit comes from pairing one readable brain with the best tools at the edges (Notion, Grok, Claude, Google), not from putting everything inside one vendor's AI, and you can test the whole pattern for $0 before you commit to a new tool or pay for anything.
+
+These prices are a snapshot from December 2026, in US dollars before tax, for one person. Check the current ones before you subscribe.
+
+| Setup | What you use | Cost | What you get |
+| --- | --- | --- | --- |
+| **Start for $0** | Google Drive (organized folders, separate Sheets by area, and Docs for pages) or Notion Free (if it's only you), plus Claude Free or ChatGPT Free. | $0/mo | A way to test the brain idea and write down your first few procedures, with no commitment. A new one-person Notion Free account is capped at 5,000 blocks (1,000 if you add a second workspace member). Each paragraph, list item or table row counts as a block. Google Drive avoids that limit. |
+| **Everyday solo setup** | Notion Plus ($10/mo billed yearly, $12 monthly), plus Claude Pro ($20/mo, or $17/mo billed yearly) or ChatGPT Plus ($20/mo), plus Google Docs and Sheets. | About $27–$32/mo, or about $20/mo if you stay on Drive | Unlimited Notion blocks, scheduled tasks, and stronger analysis and visuals. |
+| **Full multi-agent setup** | Notion Plus ($10/mo billed yearly), plus Grok Premium ($30/mo, or $25/mo billed yearly), plus Google Docs and Sheets. Claude Pro ($20/mo) is optional, for deep analysis and charts. | About $35–$60/mo, or about $95–$130/mo if heavy use of several bots moves you up to Grok Super ($100/mo, or $84/mo billed yearly) | Bots that set themselves up and can keep their own skills and routines in step with Notion, bots that hand work to each other, easier email and text message workflows, and each tool doing what it's best at. |
+
+Notion Plus is priced per member, so a second member adds to the cost. Among the free plans, Claude can connect to both Google Drive and Notion. ChatGPT Free is more limited there, so you may need to paste text in or upload files.
+
+#### Starting in Google Drive before paying for Notion
+
+- **How it maps.** Organized Drive folders serve as the hierarchy. Separate Google Sheets hold the separate database areas. For example, Projects, Tasks and Goals live in their own Sheet, apart from Operations and Automation. Google Docs hold the written rules and procedures.
+- **The trade-off.** The obvious cost at first is implicit joining: nothing formally connects a row in one Sheet to a row in another, or to a Doc. Notion has real relations between databases, and each row is also a page. In Drive you link things with IDs or URLs instead, and the AI takes more steps to answer a question.
+- **Easy to migrate later.** Once the setup proves its value, you may want real relations, faster database queries and rows that hold their own pages. An AI can then read those Sheets and Docs and migrate them into Notion, and you keep everything you wrote down.
+
 ### Two seats to add as you grow
 
 Once you're past the first couple of procedures, two coordinating positions tend to take the most work off the owner. Each one reports to an owner and follows the same approval rules as any other agent. One agent can cover both at first, with a role for each.

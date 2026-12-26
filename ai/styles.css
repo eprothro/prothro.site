@@ -896,16 +896,20 @@ tbody td:first-child {
   min-width: 54rem;
 }
 
-.tools td:first-child {
+.stack table {
+  min-width: 0;
+}
+
+.stack td:first-child {
   width: 7rem;
 }
 
-@media (max-width: 40rem) {
-  .tools table {
-    min-width: 0;
-  }
+.stack.cols-4 td:nth-child(3) {
+  width: 9.5rem;
+}
 
-  .tools thead {
+@media (max-width: 40rem) {
+  .stack thead {
     position: absolute;
     width: 1px;
     height: 1px;
@@ -913,44 +917,37 @@ tbody td:first-child {
     clip-path: inset(50%);
   }
 
-  .tools tr,
-  .tools td,
-  .tools td:first-child {
+  .stack tr,
+  .stack td,
+  .stack td:first-child,
+  .stack.cols-4 td:nth-child(3) {
     display: block;
     width: auto;
     padding-right: 0;
   }
 
-  .tools tr {
+  .stack tr {
     padding-block: 0.75rem;
     border-top: 1px solid var(--rule);
   }
 
-  .tools tbody tr:first-child {
+  .stack tbody tr:first-child {
     border-top: 0;
   }
 
-  .tools td {
+  .stack td {
     padding-block: 0.3rem;
     border: 0;
     font-size: 0.9375rem;
   }
 
-  .tools td:first-child {
+  .stack td:first-child {
     font-size: 1.0625rem;
   }
 
-  .tools td:nth-child(2)::before,
-  .tools td:nth-child(3)::before {
+  .stack td[data-label]::before {
+    content: attr(data-label) ": ";
     font-weight: 600;
-  }
-
-  .tools td:nth-child(2)::before {
-    content: "Good for: ";
-  }
-
-  .tools td:nth-child(3)::before {
-    content: "Watch for: ";
   }
 }
 
