@@ -55,6 +55,7 @@
 <li><a href="#interview-the-owner-by-voice-before-writing-a-role-or-procedure">Interview the owner by voice before writing a role or procedure</a></li>
 <li><a href="#start-small">Start small</a></li>
 <li><a href="#keep-platform-mechanics-out-of-procedures">Keep platform mechanics out of procedures</a></li>
+<li><a href="#prevent-entropy-as-the-setup-grows">Prevent entropy as the setup grows</a></li>
 <li><a href="#choose-the-ai-tools-at-the-edges">Choose the AI tools at the edges</a></li>
 <li><a href="#what-it-costs-and-how-to-start-for-0">What it costs — and how to start for $0</a></li>
 <li><a href="#two-seats-to-add-as-you-grow">Two seats to add as you grow</a></li>
@@ -100,7 +101,7 @@
 <h4 id="temporary-project-roles">Temporary project roles</h4>
 <p>A project-scoped position lives under the department that owns the finished outcome and carries an explicit closeout and retirement condition. Once the handoff is complete and the agent is retired, its Position, Role, Agent, Procedures and Triggers move to Retired in Notion.</p>
 <h4 id="weekly-audit">Weekly audit</h4>
-<p>The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, and recommends one improvement each week.</p>
+<p>The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, flags bloated or overly prescriptive rules and recommends pruning or consolidating them into cleaner principles (or dropping them once they are no longer needed), and recommends one improvement each week.</p>
 <h4 id="tasks-database">Tasks database</h4>
 <ul>
 <li>The household uses the owner's existing Tasks database for one-time work.</li>
@@ -347,6 +348,26 @@
 <li>How a platform does something, such as sending email, goes in that front end's own skill, which points back to Notion.</li>
 <li>This is what lets the owner move to a different AI without rewriting the procedures.</li>
 </ul>
+<h3 id="prevent-entropy-as-the-setup-grows">Prevent entropy as the setup grows</h3>
+<p>As a setup grows, the written rules tend to get heavier. A one-off correction becomes a standing instruction, and two pages start saying the same thing in different words. Two habits keep the setup sharp: write procedures and guidance at the right altitude, and run a weekly anti-entropy audit.</p>
+<h4 id="write-procedures-and-guidance-at-the-right-altitude">Write procedures and guidance at the right altitude</h4>
+<p>Long, rigid rule lists become brittle as a system grows. Piling on instructions also degrades both instruction-following and task solving. Write for the result:</p>
+<ul>
+<li>State the desired outcome and the mental model: what this job is for, and how someone who does it well thinks about it.</li>
+<li>Name only the hard boundaries: safety, spending, approvals, and other non-negotiables.</li>
+<li>Give concrete "done" criteria, or a short example, where they help.</li>
+<li>Leave the method to the model's reasoning, unless an exact format or sequence is itself the requirement.</li>
+</ul>
+<p>A procedure can still use numbered steps when another person or agent needs to follow the work cold. The pages stay usable as the setup grows when each one carries the outcome, the boundaries, and what done looks like.</p>
+<p>Further reading:</p>
+<ul>
+<li><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Anthropic: Effective Context Engineering for AI Agents</a></li>
+<li><a href="https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/">Anthropic: The New Rules of Context Engineering for Claude 5 Generation Models</a></li>
+<li><a href="https://openreview.net/forum?id=R6q67CDBCH">Curse of Instructions / ManyIFEval (ICLR 2025)</a></li>
+<li><a href="https://arxiv.org/html/2601.22047">On the Paradoxical Interference between Instruction-Following and Task Solving (2026)</a></li>
+</ul>
+<h4 id="run-a-weekly-anti-entropy-audit">Run a weekly anti-entropy audit</h4>
+<p>Writing at the right altitude slows the pile-up. Once a week, compare what's written in the brain with what's actually deployed. Flag bloated one-off rules, then prune them, consolidate them into a cleaner principle, or drop them once they are no longer needed. Pick one concrete improvement each week, so the setup gets sharper over time. The <a href="#weekly-audit">weekly audit</a> in the sample rules is one way to run this.</p>
 <h3 id="choose-the-ai-tools-at-the-edges">Choose the AI tools at the edges</h3>
 <p><strong>The trap to avoid is a setup that only you can update.</strong> A common way for an AI setup to go wrong is to keep the instructions and automations inside each tool's own settings: a project's instructions box, a custom assistant, a saved prompt. Often you are the only one who can edit them. When a preference or a procedure changes, you have to find five different boxes and edit each one by hand, and the one you miss keeps following the old rule. That is a large part of why managing AI tools takes up so much time.</p>
 <p><strong>What to look for in a tool:</strong></p>
@@ -441,7 +462,7 @@
 <ul>
 <li><strong>Turns decisions into records.</strong> The owner says "check the insurance certificates on Fridays from now on", and the agent finds the right Trigger and updates it. It does the same for Roles, Responsibilities and Procedures.</li>
 <li><strong>Keeps the other agents aligned.</strong> When a rule changes, it finds every procedure and skill that relies on it, and it points out where two agents overlap or a job has no owner.</li>
-<li><strong>Checks for drift.</strong> On a schedule, it compares what's written in Notion with what's actually running, reports the differences and suggests a fix for each. The <a href="#weekly-audit">weekly audit</a> in the sample rules is one example.</li>
+<li><strong>Checks for drift and bloat.</strong> On a schedule, it compares what's written in Notion with what's actually running, flags bloated or overly prescriptive rules to prune or consolidate, reports the differences and suggests a fix for each. The <a href="#weekly-audit">weekly audit</a> in the sample rules is one example. See also <a href="#prevent-entropy-as-the-setup-grows">Prevent entropy as the setup grows</a>.</li>
 </ul>
 <p><strong>When to add them.</strong> Add the front door when you start to wonder which agent to ask. Add the Head of Automation when keeping the records up to date starts to feel like a job. With one or two procedures, you don't need either.</p>
 <h3 id="use-temporary-project-roles-for-bounded-work">Use temporary project roles for bounded work</h3>
