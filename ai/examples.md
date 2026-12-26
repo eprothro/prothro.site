@@ -1,6 +1,6 @@
 # Samples and best practices
 
-> **Part of the public AI Operating Model blueprint: <https://prothro.site/ai/index.md>.** The other pages: [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Setup guide](https://prothro.site/ai/setup.md).
+> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Setup guide](https://prothro.site/ai/setup.md).
 >
 > The last line of this file reads "End of examples.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
@@ -243,6 +243,46 @@ When standing up a new role or procedure, have the AI interview the owner out lo
 - How an agent is wired on its front end goes in the Front-end setup section of its Agent page, described as the capabilities it needs.
 - How a platform does something, such as sending email, goes in that front end's own skill, which points back to Notion.
 - This is what lets the owner move to a different AI without rewriting the procedures.
+
+### Choose the AI tools at the edges
+
+**The trap to avoid is a setup that only you can update.** A common way for an AI setup to go wrong is to keep the instructions and automations inside each tool's own settings: a project's instructions box, a custom assistant, a saved prompt. Often you are the only one who can edit them. When a preference or a procedure changes, you have to find five different boxes and edit each one by hand, and the one you miss keeps following the old rule. That is a large part of why managing AI tools takes up so much time.
+
+**What to look for in a tool:**
+
+- **It can read and edit Notion.** Then its own instructions can be a short pointer to your pages, and the rules stay in one place.
+- **It can set itself up and keep itself up to date.** When a procedure changes, you say so once. The AI updates the Notion record first, and then its own skills, schedules and triggers to match. You approve the change and don't copy and paste it.
+- **It can start work without you,** on a schedule or when something arrives, if the job calls for that.
+- **It asks first** before it sends, spends or deletes anything.
+
+**Where each one is useful today.** This is a snapshot from December 2026. These tools change quickly, and Claude and ChatGPT are both getting better at updating their own setup, so check what the current version can do before you choose.
+
+| Tool | Good for | Watch for |
+| --- | --- | --- |
+| **Grok Bot** | Setting itself up from a conversation. It can create and update its own skills, routines and schedules from what's written in Notion. It suits recurring work, work that starts when something arrives, and drafting emails and text messages, and several bots can hand work to each other. | It needs a paid plan, and there is no permanent free tier. After you change a procedure, ask it to update itself, or give it a routine that checks Notion for changes. |
+| **Claude** | Analyzing data, making charts, reasoning through complicated questions and writing clearly. It connects to Notion, can help write its own skills, and can run scheduled tasks on paid plans. | Project instructions and custom setups have usually needed more upkeep by hand. Keep them to a short pointer to Notion. |
+| **ChatGPT** | General chat and voice. Many people already know it, so it's a good place to start if it's what you use. It can connect to Notion and run scheduled tasks. | You edit a project's instructions by hand in its settings, so they easily become a silo. Custom GPTs were retired for most accounts in December 2026, and instructions kept only there had to be moved. |
+| **Notion AI** | Quick edits, summaries and questions, right inside the brain, with nothing to connect. | Regular use needs a Business or Enterprise plan. On those plans its custom agents can run on a schedule and handle email, but text messages and work that mostly happens in other apps usually fit better elsewhere. |
+
+You don't have to pick only one, and the one you already use is a fine place to start. Whichever you use, keep the rules in Notion and give each tool a short pointer to them. A change is then made once, and a new tool starts from the same pages.
+
+### Two seats to add as you grow
+
+Once you're past the first couple of procedures, two coordinating positions tend to take the most work off the owner. Each one reports to an owner and follows the same approval rules as any other agent. One agent can cover both at first, with a role for each.
+
+**The front-door assistant (Executive Assistant).** The owner talks to one place, in plain business terms, and doesn't have to remember which agent or Notion page covers what. This assistant:
+
+- Answers quick questions and handles small requests itself.
+- Passes specialist or recurring work to the position that owns it, and tells the owner who has it.
+- Brings back the result, or the one question that needs the owner's decision.
+
+**The Head of Automation (called the Automation Manager in the sample rules above).** This agent does the heavy lifting of keeping everything lined up with the model, so the owner never has to become a Notion database administrator. It:
+
+- **Turns decisions into records.** The owner says "check the insurance certificates on Fridays from now on", and the agent finds the right Trigger and updates it. It does the same for Roles, Responsibilities and Procedures.
+- **Keeps the other agents aligned.** When a rule changes, it finds every procedure and skill that relies on it, and it points out where two agents overlap or a job has no owner.
+- **Checks for drift.** On a schedule, it compares what's written in Notion with what's actually running, reports the differences and suggests a fix for each. The [weekly audit](#weekly-audit) in the sample rules is one example.
+
+**When to add them.** Add the front door when you start to wonder which agent to ask. Add the Head of Automation when keeping the records up to date starts to feel like a job. With one or two procedures, you don't need either.
 
 ### Use temporary project roles for bounded work
 

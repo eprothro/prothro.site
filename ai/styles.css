@@ -1,4 +1,4 @@
-/* AI Operating Model: shared styles. Plain CSS, system fonts, no build step. */
+/* Shared styles for /ai. Plain CSS, system fonts, no build step. */
 
 :root {
   --paper: #f8f5ee;
@@ -290,17 +290,6 @@ dl {
   margin-top: 0.75rem;
 }
 
-.ideas.plain h3::before {
-  content: none;
-}
-
-.example {
-  max-width: 42rem;
-  margin-top: 1.25rem;
-  padding-left: 1.1rem;
-  border-left: 3px solid var(--accent);
-}
-
 .faq {
   display: grid;
   gap: 2rem clamp(2rem, 5vw, 4.5rem);
@@ -376,6 +365,16 @@ dl {
   fill: var(--accent);
 }
 
+.d-next {
+  stroke-dasharray: 6 4;
+}
+
+.d-spoke {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 2;
+}
+
 .d-line {
   fill: none;
   stroke: var(--ink);
@@ -419,12 +418,72 @@ dl {
   text-anchor: start;
 }
 
+.d-hub {
+  font-size: 22px;
+}
+
 .d-invert {
   fill: #fff;
 }
 
 .d-accent {
   fill: var(--accent);
+}
+
+.hub {
+  display: grid;
+  margin-top: 2.25rem;
+  gap: 2.25rem clamp(2rem, 5vw, 4.5rem);
+}
+
+.hub .diagram {
+  margin-top: 0;
+}
+
+.hub .diagram .wide {
+  max-width: 40rem;
+  margin-inline: auto;
+}
+
+.hub .tall .d-name:not(.d-hub) {
+  font-size: 15.5px;
+}
+
+.hub h3,
+.brain-home h3 {
+  font-size: 1.3125rem;
+}
+
+.spokes {
+  margin: 1rem 0 1.1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.spokes li {
+  padding-block: 0.7rem;
+  border-top: 1px solid var(--rule);
+}
+
+.spokes strong {
+  display: block;
+}
+
+.spokes span,
+.brain-home p {
+  color: var(--ink-soft);
+}
+
+.brain-home {
+  max-width: 42em;
+}
+
+.brain-home p {
+  margin-top: 0.5rem;
+}
+
+.band > .prompt-box {
+  margin-top: 0;
 }
 
 .needs {
@@ -491,18 +550,29 @@ dl {
 @media (min-width: 46rem) {
   .needs,
   .faq,
-  .cards {
+  .cards,
+  .control {
     grid-template-columns: 1fr 1fr;
+  }
+
+  .faq > :last-child {
+    grid-column: 1 / -1;
   }
 }
 
 @media (min-width: 60rem) {
-  .ideas {
-    grid-template-columns: repeat(3, 1fr);
+  .hub {
+    grid-template-columns: 1.15fr 1fr;
+    grid-template-rows: auto 1fr;
   }
 
-  .control {
-    grid-template-columns: 1fr 1fr;
+  .edges {
+    grid-row: 1 / span 2;
+    grid-column: 2;
+  }
+
+  .ideas {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
@@ -824,6 +894,64 @@ tbody td:first-child {
 
 .cols-5 table {
   min-width: 54rem;
+}
+
+.tools td:first-child {
+  width: 7rem;
+}
+
+@media (max-width: 40rem) {
+  .tools table {
+    min-width: 0;
+  }
+
+  .tools thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .tools tr,
+  .tools td,
+  .tools td:first-child {
+    display: block;
+    width: auto;
+    padding-right: 0;
+  }
+
+  .tools tr {
+    padding-block: 0.75rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .tools tbody tr:first-child {
+    border-top: 0;
+  }
+
+  .tools td {
+    padding-block: 0.3rem;
+    border: 0;
+    font-size: 0.9375rem;
+  }
+
+  .tools td:first-child {
+    font-size: 1.0625rem;
+  }
+
+  .tools td:nth-child(2)::before,
+  .tools td:nth-child(3)::before {
+    font-weight: 600;
+  }
+
+  .tools td:nth-child(2)::before {
+    content: "Good for: ";
+  }
+
+  .tools td:nth-child(3)::before {
+    content: "Watch for: ";
+  }
 }
 
 .schema table {

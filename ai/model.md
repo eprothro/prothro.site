@@ -1,6 +1,6 @@
 # Operating Model
 
-> **Part of the public AI Operating Model blueprint: <https://prothro.site/ai/index.md>.** The other pages: [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
+> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
 >
 > The last line of this file reads "End of model.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
