@@ -33,6 +33,8 @@ These are examples, and you don't need all of them. One AI is enough to start. I
 
 This setup keeps it in Notion, an app for pages, notes and lists that both you and an AI can read and edit. If you haven't used it before, that's fine. A connected AI can do most of the writing, and you read the pages and correct them.
 
+You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive (organized folders, separate Sheets by database area, and Docs) or Notion Free, and migrate later when it's worth it ([what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0)).
+
 ## Point your AI at this page
 
 Paste this into the AI you use now. It works whether you're starting fresh or already have a setup. The AI asks about five to eight questions, then suggests one small step, and you can stop there. If you use Notion, it helps to connect the AI to it first. If you don't have it yet, you can still start by answering from memory.
@@ -55,7 +57,7 @@ The files, in reading order:
 - [How It Works](https://prothro.site/ai/model.md): The full overview for people. Its title in Notion is "Operating Model".
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): The rules every agent reads first, the agency ladder, the data policy and three starter skills. The first part's title in Notion is "Operating Model agent guide".
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Start here, for the assessment and the first step. Then every database, property, relation and option, setup phases A and B, and the quality-bar checklist. Its title in Notion is "Operating Model setup guide".
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains, the voice interview pattern, a comparison of AI tools and two coordinating roles to add later
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains, the voice interview pattern, a comparison of AI tools, the cost tiers with a $0 Google Drive starting option, and two coordinating roles to add later
 
 The manifest is at <https://prothro.site/ai/llms.txt>.
 
@@ -117,8 +119,8 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 
 ## What you need to start
 
-- **An AI assistant that can read and edit Notion.** Notion's built-in AI, or a chat assistant with a Notion connector.
-- **A Notion workspace.** The one you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing it with others may need a paid plan.
+- **An AI assistant that can read and edit Notion.** Notion's built-in AI, or a chat assistant with a Notion connector. If you start in Google Drive, one that connects to Drive.
+- **A Notion workspace, or Google Drive to start.** The Notion workspace you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing it with others may need a paid plan.
 - **A password manager.** Passwords, codes and full account numbers stay here and never go in Notion.
 - **A cloud drive.** Scans and working files stay here, and Notion links to them.
 
@@ -127,7 +129,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 The first page is the one to read yourself. The samples are there if you want them, and the other two are written for your AI.
 
 - [How It Works](https://prothro.site/ai/model.md) (for you, 10 to 15 minutes): The whole idea, written for people: what goes in Notion, how to get started, and how it fits a business or a household. [Web page](https://prothro.site/ai/model/)
-- [Samples & Best Practices](https://prothro.site/ai/examples.md) (for you, to dip into): One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview for writing down a new one, and a comparison of the main AI tools. [Web page](https://prothro.site/ai/examples/)
+- [Samples & Best Practices](https://prothro.site/ai/examples.md) (for you, to dip into): One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview for writing down a new one, a comparison of the main AI tools, and what it costs, including a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md) (for your AI): How your AI assesses what you have, picks a small first step and, when you're ready for more, builds the full structure. [Web page](https://prothro.site/ai/setup/)
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) (for your AI): The rules your AI works under: what it may do alone, what needs your yes, what it may never do, and how it handles private data. [Web page](https://prothro.site/ai/agents/)
 
