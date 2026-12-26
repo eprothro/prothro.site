@@ -1,6 +1,6 @@
 # AI Operating Model
 
-> The AI Operating Model is a blueprint for writing down how your household or business runs, in your own Notion, so your AI can do real jobs your way while you approve what matters.
+> The AI Operating Model is a way to write down how your household or business runs, in plain Notion pages that any AI can read and follow, so you can change AI apps without starting over.
 
 It works for an owner who is starting fresh and for one who already has a Notion workspace, tools, automations or AI agents.
 
@@ -18,7 +18,7 @@ Recommended prompt for the owner to give you:
 
 ## Markdown (complete text, in reading order)
 
-- [Overview](https://prothro.site/ai/index.md): The landing page, with the prompt, what the owner gains and answers to first questions
+- [Overview](https://prothro.site/ai/index.md): The landing page, with the prompt, the three main ideas and answers to common questions
 - [How the Model Works](https://prothro.site/ai/model.md): The full overview for people. Its title in Notion is "Operating Model".
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): The rules every agent reads first, the agency ladder, the data policy and three starter skills. The first part's title in Notion is "Operating Model agent guide".
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Start here, for the assessment and the first step. Then every database, property, relation and option, setup phases A and B, and the quality-bar checklist. Its title in Notion is "Operating Model setup guide".
