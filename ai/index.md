@@ -1,6 +1,6 @@
-# Stop re-explaining yourself to AI
+# Write it down once. Any AI can follow.
 
-You keep re-explaining yourself across AI apps, then start over whenever a better tool arrives. Keep how your life or business runs in one plain-language place that any AI can read and follow.
+Stop re-explaining yourself across AI apps, and stop starting over when a better tool arrives. Keep how your life or business runs in one plain-language place any AI can read and follow.
 
 Get started. Paste this into ChatGPT, Claude, or Grok. Your AI reads this site and walks you through setup.
 
