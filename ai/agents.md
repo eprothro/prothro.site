@@ -2,9 +2,11 @@
 
 > **Part of the public AI Operating Model blueprint: <https://prothro.site/ai/index.md>.** The other pages: [Overview of the model](https://prothro.site/ai/model.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
 >
+> The last line of this file reads "End of agents.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
+>
 > This file holds two documents. The first, through the end of "The agency ladder", is the page to create in Notion as "Operating Model agent guide". The second, "Starter skills", is for the AI front end and doesn't belong on that page.
 >
-> When you copy this page into the owner's Notion, title it "Operating Model agent guide", leave out this note, and point its links at the owner's own copies of the pages.
+> Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model agent guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
 
 Last reviewed: December 18, 2026
 
@@ -362,3 +364,5 @@ Present the operations registry's records in a consistent, scannable format so t
 - Use exact record titles from Notion so the owner can cross-check them immediately.
 - If a value is missing or unverified, say so plainly rather than guessing.
 ````
+
+*End of agents.md.*

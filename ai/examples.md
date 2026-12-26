@@ -2,6 +2,8 @@
 
 > **Part of the public AI Operating Model blueprint: <https://prothro.site/ai/index.md>.** The other pages: [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Setup guide](https://prothro.site/ai/setup.md).
 >
+> The last line of this file reads "End of examples.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
+>
 > Setting up a new role or procedure? Start with the voice interview: [Interview the owner by voice before writing a role or procedure](https://prothro.site/ai/examples.md#interview-the-owner-by-voice-before-writing-a-role-or-procedure).
 
 This page shows the Operating Model in use. It has three parts:
@@ -15,6 +17,8 @@ Everything here is illustrative. Names of people are replaced with positions (Ow
 ## Sample: owner's operating rules
 
 The [Operating Model](https://prothro.site/ai/model.md) is written for any household or organization. Each workspace keeps its own choices on a page of its own rules, linked from its home page. Where a rule on that page differs from a default on the [Operating Model agent guide](https://prothro.site/ai/agents.md), the owner's page wins for that workspace. The sample below is one household's page.
+
+This owner chose to let agents send some messages without asking first. That is this household's choice, not the default. Unless you decide otherwise, your agents only prepare drafts.
 
 ---
 
@@ -245,3 +249,5 @@ When standing up a new role or procedure, have the AI interview the owner out lo
 - Give a project with a clear end its own position, under the department that owns the finished outcome.
 - Write down the closeout and retirement condition when the position is created.
 - When the handoff is complete, retire the agent and move its Position, Role, Agent, Procedures and Triggers to Retired. Nothing is deleted.
+
+*End of examples.md.*

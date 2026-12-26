@@ -237,6 +237,14 @@ dl {
   line-height: 1.6;
 }
 
+@media (max-width: 40rem) {
+  .prompt-text {
+    font-family: var(--sans);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+}
+
 .band {
   padding-block: clamp(2.75rem, 6vw, 4.5rem);
   border-top: 1px solid var(--rule);
@@ -280,6 +288,56 @@ dl {
 
 .ideas p {
   margin-top: 0.75rem;
+}
+
+.ideas.plain h3::before {
+  content: none;
+}
+
+.example {
+  max-width: 42rem;
+  margin-top: 1.25rem;
+  padding-left: 1.1rem;
+  border-left: 3px solid var(--accent);
+}
+
+.faq {
+  display: grid;
+  gap: 2rem clamp(2rem, 5vw, 4.5rem);
+  margin-top: 1.75rem;
+}
+
+.faq h3 {
+  font-size: 1.1875rem;
+}
+
+.faq p {
+  margin-top: 0.5rem;
+  color: var(--ink-soft);
+}
+
+.control {
+  display: grid;
+  gap: 1rem 2rem;
+  margin-top: 0.6rem;
+}
+
+.control h4 {
+  font: 600 0.9375rem var(--sans);
+}
+
+.control ul {
+  margin-top: 0.35rem;
+  padding-left: 1.15rem;
+  color: var(--ink-soft);
+}
+
+.control li::marker {
+  color: var(--accent);
+}
+
+.more {
+  margin-top: 2rem;
 }
 
 .diagram {
@@ -369,42 +427,6 @@ dl {
   fill: var(--accent);
 }
 
-.chain-title {
-  margin-top: 2.75rem;
-  font-size: 1.3125rem;
-}
-
-.chain-intro {
-  max-width: 42em;
-  margin-top: 0.5rem;
-  color: var(--ink-soft);
-}
-
-.chain {
-  margin-top: 1.25rem;
-  border-top: 1px solid var(--rule-strong);
-}
-
-.chain > div {
-  display: grid;
-  grid-template-columns: 10rem 1fr 1fr;
-  gap: 0.25rem 2rem;
-  padding-block: 0.85rem;
-  border-bottom: 1px solid var(--rule);
-}
-
-.chain dt {
-  font-weight: 600;
-}
-
-.chain dd {
-  margin: 0;
-}
-
-.chain dd:last-child {
-  color: var(--ink-soft);
-}
-
 .needs {
   display: grid;
   gap: 1.5rem clamp(1.75rem, 4vw, 3.5rem);
@@ -460,8 +482,15 @@ dl {
   color: var(--ink-soft);
 }
 
+.cards .who {
+  margin: 0 0 0.3rem;
+  color: var(--accent);
+  font: 600 0.875rem var(--sans);
+}
+
 @media (min-width: 46rem) {
   .needs,
+  .faq,
   .cards {
     grid-template-columns: 1fr 1fr;
   }
@@ -470,6 +499,10 @@ dl {
 @media (min-width: 60rem) {
   .ideas {
     grid-template-columns: repeat(3, 1fr);
+  }
+
+  .control {
+    grid-template-columns: 1fr 1fr;
   }
 }
 
@@ -482,10 +515,6 @@ dl {
     display: block;
     max-width: 26rem;
     margin-inline: auto;
-  }
-
-  .chain > div {
-    grid-template-columns: 1fr;
   }
 }
 
@@ -710,6 +739,31 @@ dl {
   background: var(--sheet);
   border: 1.5px solid var(--accent);
   border-radius: 2px;
+}
+
+.prose blockquote {
+  margin: 1.5rem 0 0;
+  padding: 1.35rem clamp(1.15rem, 3vw, 1.75rem);
+  background: var(--sheet);
+  border: 1px solid var(--rule-strong);
+}
+
+.prose blockquote > :first-child {
+  margin-top: 0;
+}
+
+.prose > pre {
+  max-width: none;
+  margin: 1.5rem 0 0;
+  padding: 1.25rem clamp(1rem, 3vw, 1.5rem);
+  white-space: pre-wrap;
+  background: var(--sheet);
+  border: 1px solid var(--rule-strong);
+  font: 0.8125rem/1.65 var(--mono);
+}
+
+.prose > pre code {
+  font: inherit;
 }
 
 /* ---------- Tables ---------- */

@@ -2,9 +2,11 @@
 
 > **Part of the public AI Operating Model blueprint: <https://prothro.site/ai/index.md>.** The other pages: [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
 >
-> When you copy this page into the owner's Notion, title it "Operating Model", leave out this note, and point its links at the owner's own copies of the pages.
+> The last line of this file reads "End of model.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
+>
+> Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model", leave out this note and the last line, and point its links at the owner's own copies of the pages.
 
-Last reviewed: December 18, 2026
+Last reviewed: December 26, 2026
 
 This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households, in which people and AI agents work together with Notion as the record. It is written for people, and it is the only one of the three Operating Model pages that a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on a page of its own rules and its map of areas and databases on its home page.
 
@@ -74,6 +76,12 @@ Transcripts are Confidential by default. Recording laws differ by place, and in 
 
 **What to give your AI:** all three Operating Model pages, as pages or as files. You don't need to read the other two. Your AI builds the structure in your own Notion workspace and works out how the three pages connect.
 
+**Start with the prompt on [the overview page](https://prothro.site/ai/index.md).** It works whether you're starting fresh or already have a Notion workspace. The AI looks at what you have, tells you what to leave alone, and suggests one small first step before it creates or changes anything. The first step can be as small as one page about one job. The setup guide's [Start here](https://prothro.site/ai/setup.md#start-here-assess-first-then-take-one-small-step) section tells the AI how.
+
+On this website, the three pages are [this one](https://prothro.site/ai/model.md), the [setup guide](https://prothro.site/ai/setup.md) and the first part of the [agent guide page](https://prothro.site/ai/agents.md). There are also [samples and best practices](https://prothro.site/ai/examples.md).
+
+The prompts below go further and ask for the full structure. Use one of them when you want that.
+
 **What to say:** choose the prompt that fits, and give it to your assistant together with the three pages.
 
 - **Business:** "Read the three Operating Model pages. Then interview me about how my business works today, and build the structure for me in my Notion by following the setup guide. Ask before you build anything."
@@ -101,3 +109,5 @@ The model works for a household with a few adjustments.
 - **The calendar is the record for scheduled events.** Practices, appointments and school events live in the household's calendar (for example, a shared Google Calendar), and Notion links to them where useful. A date that belongs to a record, such as a passport expiration or a registration renewal, stays on that record in Notion, and an assistant can add a calendar reminder for it when you ask.
 - **Lighter words.** Say "area" for department and "duties" for role if that reads better at home. You will rarely see the registry; your assistant works with it. The structure underneath stays the same.
 - **Privacy.** Share pages with children's information only with the people and agents that need them. An owner's judgment about third parties, such as a teacher or a contractor, is Confidential, as above. A second adult can work straight from the Notion pages, without an assistant at all.
+
+*End of model.md.*

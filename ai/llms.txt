@@ -1,25 +1,33 @@
 # AI Operating Model
 
-> The AI Operating Model is a blueprint for running a household or business where people and AI agents work from the same written record in Notion.
+> The AI Operating Model is a blueprint for writing down how your household or business runs, in your own Notion, so your AI can do real jobs your way while you approve what matters.
 
-The Markdown files below are the complete blueprint: the concepts, nine registry database schemas, setup steps, agent rules, starter skills and worked examples. Read all of them before you build, follow the setup guide, and confirm the plan with the owner before you create anything.
+It works for an owner who is starting fresh and for one who already has a Notion workspace, tools, automations or AI agents.
 
-Recommended prompt:
+If you are an AI helping an owner use it:
 
-> Read https://prothro.site/ai and every page it links, including the raw Markdown files listed at https://prothro.site/ai/llms.txt. Then interview me (one question at a time—or over voice if we can) about how my household or business actually runs today, and help me build this Operating Model in my Notion workspace following the Setup Guide. Confirm the plan with me before creating anything.
+1. **Read everything first.** Read all five Markdown files listed below. Each of the four detail files ends with a line that reads "End of [name].md." If your reader cuts a file short or skips the middle, fetch the missing part. The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
+2. **Assess before you suggest.** Follow [Start here](https://prothro.site/ai/setup.md#start-here-assess-first-then-take-one-small-step) in the setup guide, whether the owner is starting fresh or already has a workspace. Only read at this stage. Interview the owner one question at a time.
+3. **Report in plain English.** Say what already fits and stays untouched, the one or two gaps that matter most, and what not to build yet.
+4. **Recommend one small first step,** usually one page about one job. Don't create the databases unless the owner agrees to a step that needs them.
+5. **Wait for a yes.** Create or change nothing until the owner approves that step, and then do only what was approved.
+
+Recommended prompt for the owner to give you:
+
+> Read https://prothro.site/ai and every Markdown file listed at https://prothro.site/ai/llms.txt. Then help me use this Operating Model in my own Notion workspace, whether I'm starting fresh or already have pages, tools, automations or AI agents. First, without changing anything, look at what I already have and interview me (one question at a time—or over voice if we can) about how my household or business actually runs today. Then tell me in plain English what already fits and should stay untouched, the one or two gaps that matter most, and what not to build yet. Recommend one small, low-risk first step, and wait for my yes before you create or change anything.
 
 ## Markdown (complete text, in reading order)
 
-- [Overview](https://prothro.site/ai/index.md): The landing page, with the recommended prompt, the three big ideas and one worked chain
-- [Architecture & Ontology](https://prothro.site/ai/model.md): The full overview of the Operating Model
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): Rules every agent reads first, the agency ladder, the data policy and three starter skills
-- [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Every database, property, relation and option, setup phases A and B, and the quality-bar checklist
+- [Overview](https://prothro.site/ai/index.md): The landing page, with the prompt, what the owner gains and answers to first questions
+- [How the Model Works](https://prothro.site/ai/model.md): The full overview for people. Its title in Notion is "Operating Model".
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): The rules every agent reads first, the agency ladder, the data policy and three starter skills. The first part's title in Notion is "Operating Model agent guide".
+- [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Start here, for the assessment and the first step. Then every database, property, relation and option, setup phases A and B, and the quality-bar checklist. Its title in Notion is "Operating Model setup guide".
 - [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains and the voice interview pattern
 
 ## Web pages (the same documents, laid out for people)
 
 - [Overview](https://prothro.site/ai/): Landing page
-- [Architecture & Ontology](https://prothro.site/ai/model/): HTML version of model.md
+- [How the Model Works](https://prothro.site/ai/model/): HTML version of model.md
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents/): HTML version of agents.md
 - [Schemas & Setup Guide](https://prothro.site/ai/setup/): HTML version of setup.md
 - [Samples & Best Practices](https://prothro.site/ai/examples/): HTML version of examples.md
