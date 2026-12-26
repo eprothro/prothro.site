@@ -896,6 +896,64 @@ tbody td:first-child {
   min-width: 54rem;
 }
 
+.tools td:first-child {
+  width: 7rem;
+}
+
+@media (max-width: 40rem) {
+  .tools table {
+    min-width: 0;
+  }
+
+  .tools thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .tools tr,
+  .tools td,
+  .tools td:first-child {
+    display: block;
+    width: auto;
+    padding-right: 0;
+  }
+
+  .tools tr {
+    padding-block: 0.75rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .tools tbody tr:first-child {
+    border-top: 0;
+  }
+
+  .tools td {
+    padding-block: 0.3rem;
+    border: 0;
+    font-size: 0.9375rem;
+  }
+
+  .tools td:first-child {
+    font-size: 1.0625rem;
+  }
+
+  .tools td:nth-child(2)::before,
+  .tools td:nth-child(3)::before {
+    font-weight: 600;
+  }
+
+  .tools td:nth-child(2)::before {
+    content: "Good for: ";
+  }
+
+  .tools td:nth-child(3)::before {
+    content: "Watch for: ";
+  }
+}
+
 .schema table {
   min-width: 54rem;
 }

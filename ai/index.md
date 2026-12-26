@@ -27,7 +27,7 @@ flowchart TB
 - **Claude.** Useful for analyzing data and turning it into charts.
 - **Whatever comes next.** When a better AI tool shows up in six months, you plug it into the same brain and don't start over.
 
-These are examples, and you don't need all of them. One AI is enough to start.
+These are examples, and you don't need all of them. One AI is enough to start. It helps to pick tools that can update their own setup from the brain, so you aren't copying every change into each one by hand ([how the main options compare](https://prothro.site/ai/examples.md#choose-the-ai-tools-at-the-edges)).
 
 ### Where the brain lives
 
@@ -55,7 +55,7 @@ The files, in reading order:
 - [How It Works](https://prothro.site/ai/model.md): The full overview for people. Its title in Notion is "Operating Model".
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): The rules every agent reads first, the agency ladder, the data policy and three starter skills. The first part's title in Notion is "Operating Model agent guide".
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Start here, for the assessment and the first step. Then every database, property, relation and option, setup phases A and B, and the quality-bar checklist. Its title in Notion is "Operating Model setup guide".
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains and the voice interview pattern
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains, the voice interview pattern, a comparison of AI tools and two coordinating roles to add later
 
 The manifest is at <https://prothro.site/ai/llms.txt>.
 
@@ -127,7 +127,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 The first page is the one to read yourself. The samples are there if you want them, and the other two are written for your AI.
 
 - [How It Works](https://prothro.site/ai/model.md) (for you, 10 to 15 minutes): The whole idea, written for people: what goes in Notion, how to get started, and how it fits a business or a household. [Web page](https://prothro.site/ai/model/)
-- [Samples & Best Practices](https://prothro.site/ai/examples.md) (for you, to dip into): One sample household's rules, three jobs traced from start to finish, and a ten-minute voice interview for writing down a new one. [Web page](https://prothro.site/ai/examples/)
+- [Samples & Best Practices](https://prothro.site/ai/examples.md) (for you, to dip into): One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview for writing down a new one, and a comparison of the main AI tools. [Web page](https://prothro.site/ai/examples/)
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md) (for your AI): How your AI assesses what you have, picks a small first step and, when you're ready for more, builds the full structure. [Web page](https://prothro.site/ai/setup/)
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) (for your AI): The rules your AI works under: what it may do alone, what needs your yes, what it may never do, and how it handles private data. [Web page](https://prothro.site/ai/agents/)
 
