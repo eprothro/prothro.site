@@ -53,7 +53,7 @@
     button.addEventListener("click", function () {
       copyText(source.textContent.trim()).then(function (ok) {
         if (!ok) selectContents(source);
-        button.textContent = ok ? "Copied" : "Text selected";
+        button.textContent = ok ? "✓ Copied" : "Text selected";
         button.classList.toggle("is-copied", ok);
         status.textContent = ok ? "Copied to clipboard" : "Copy failed. The text is selected, so you can copy it yourself.";
         clearTimeout(timer);

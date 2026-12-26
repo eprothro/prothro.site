@@ -14,6 +14,12 @@ This page is the reference for setting up the operating model described on [Oper
 
 ## Start here: assess first, then take one small step
 
+Help the owner adapt this operating model to their actual life or business. Do not build a template for its own sake.
+
+Start by learning what they are running, what tools and AI apps they already use, and where they keep re-explaining themselves or dropping balls. If you can see any of their existing workspace or files, inspect them first without changing anything.
+
+Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, high-value first step to prove out today. Stay in plain English, and do not create or change anything until they say yes.
+
 This section decides how much of the rest of this page to use, and when. It applies whether the owner is starting fresh or already has a Notion workspace, other tools, automations or agents. The schemas and numbered steps further down describe the complete setup. Don't run them from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, this section and the [setup guardrails](#guardrails) win.
 
 The order is always the same: look, compare, report, agree on one small step, build only that, then try it.

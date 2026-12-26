@@ -32,16 +32,17 @@
 <main id="content">
 <div class="wrap hero">
   <h1>Stop re-explaining yourself to AI</h1>
-  <p class="deck">Write down how your household or business runs, in one place any AI can read. When a better tool comes along, you point it at the same pages and don't start over.</p>
-  <div class="hero-actions">
-    <button class="copy" type="button" data-copy="prompt" hidden>Copy the setup prompt</button>
-    <a class="hero-jump" href="#point">Read the prompt</a>
-  </div>
-  <p class="hero-note">Paste one prompt into ChatGPT, Claude, or Grok to try it in 5 minutes.</p>
-  <div class="hero-more">
-    <p>If you've tried using AI for real, ongoing work, some of this may be familiar. You explain the same background and preferences over and over. It goes well for a while, then the AI gets something wrong, and you realize you can't rely on it. Meanwhile, adjusting prompts, settings and tools has turned into a job of its own, and it eats up your time.</p>
-    <p>What's described here is a practical way around that. You write down how you do what you do, in one organized, readable place that any AI you work with can pick up, explore and follow. The AI apps will keep changing. When a better one comes along, you point it at the same place, and every rule, procedure and decision you've written down is still there.</p>
-  </div>
+  <p class="deck">You keep re-explaining yourself across AI apps, then start over whenever a better tool arrives. Keep how your life or business runs in one plain-language place that any AI can read and follow.</p>
+  <section class="prompt-card" id="point" aria-labelledby="prompt-kicker">
+    <div class="prompt-bar">
+      <p class="prompt-kicker" id="prompt-kicker"><span>Get started</span> Paste into ChatGPT, Claude, or Grok — your AI reads this site and walks you through setup</p>
+      <button class="copy" type="button" data-copy="prompt" hidden>Copy</button>
+    </div>
+    <p class="prompt-text" id="prompt">Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.</p>
+    <noscript>
+      <p class="prompt-fallback">Select the prompt and paste it into your AI.</p>
+    </noscript>
+  </section>
 </div>
 <section class="wrap band" aria-labelledby="hub">
   <div class="band-head">
@@ -105,18 +106,6 @@
     </div>
   </div>
 </section>
-<div class="wrap band">
-  <section class="prompt-box" aria-labelledby="point">
-    <div class="prompt-head">
-      <div>
-        <h2 id="point">Point your AI at this page</h2>
-        <p>Paste this into the AI you use now. It works whether you're starting fresh or already have a setup. The AI asks about five to eight questions, then suggests one small step, and you can stop there. If you use Notion, it helps to connect the AI to it first. If you don't have it yet, you can still start by answering from memory.</p>
-      </div>
-      <button class="copy" type="button" data-copy="prompt" hidden>Copy prompt</button>
-    </div>
-    <blockquote class="prompt-text" id="prompt">Read https://prothro.site/ai and every Markdown file listed at https://prothro.site/ai/llms.txt. Then help me set this up in my own Notion workspace, whether I'm starting fresh or already have pages, tools, automations or AI agents. First, without changing anything, look at what I already have and interview me (one question at a time—or over voice if we can) about how my household or business actually runs today. Then tell me in plain English what already fits and should stay untouched, the one or two gaps that matter most, and what not to build yet. Recommend one small, low-risk first step, and wait for my yes before you create or change anything.</blockquote>
-  </section>
-</div>
 <section class="wrap band" aria-labelledby="ideas">
   <h2 id="ideas">Three big ideas</h2>
   <ol class="ideas">
