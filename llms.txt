@@ -1,0 +1,29 @@
+# AI Operating Model
+
+> The AI Operating Model is a blueprint for running a household or business where people and AI agents work from the same written record in Notion.
+
+The Markdown files below are the complete blueprint: the concepts, nine registry database schemas, setup steps, agent rules, starter skills and worked examples. Read all of them before you build, follow the setup guide, and confirm the plan with the owner before you create anything.
+
+Recommended prompt:
+
+> Read https://prothro.site/ai and every page it links, including the raw Markdown files listed at https://prothro.site/ai/llms.txt. Then interview me (one question at a time—or over voice if we can) about how my household or business actually runs today, and help me build this Operating Model in my Notion workspace following the Setup Guide. Confirm the plan with me before creating anything.
+
+## Markdown (complete text, in reading order)
+
+- [Overview](https://prothro.site/ai/index.md): The landing page, with the recommended prompt, the three big ideas and one worked chain
+- [Architecture & Ontology](https://prothro.site/ai/model.md): The full overview of the Operating Model
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): Rules every agent reads first, the agency ladder, the data policy and three starter skills
+- [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Every database, property, relation and option, setup phases A and B, and the quality-bar checklist
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains and the voice interview pattern
+
+## Web pages (the same documents, laid out for people)
+
+- [Overview](https://prothro.site/ai/): Landing page
+- [Architecture & Ontology](https://prothro.site/ai/model/): HTML version of model.md
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents/): HTML version of agents.md
+- [Schemas & Setup Guide](https://prothro.site/ai/setup/): HTML version of setup.md
+- [Samples & Best Practices](https://prothro.site/ai/examples/): HTML version of examples.md
+
+## Manifest
+
+- [llms.txt](https://prothro.site/ai/llms.txt): This file, also served at https://prothro.site/llms.txt
