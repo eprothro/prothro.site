@@ -1,14 +1,10 @@
 # Stop re-explaining yourself to AI
 
-Write down how your household or business runs, in one place any AI can read. When a better tool comes along, you point it at the same pages and don't start over.
+You keep re-explaining yourself across AI apps, then start over whenever a better tool arrives. Keep how your life or business runs in one plain-language place that any AI can read and follow.
 
-Paste one prompt into ChatGPT, Claude, or Grok to try it in 5 minutes.
+Get started. Paste this into ChatGPT, Claude, or Grok. Your AI reads this site and walks you through setup.
 
-[Read the prompt](https://prothro.site/ai/index.md#point-your-ai-at-this-page)
-
-If you've tried using AI for real, ongoing work, some of this may be familiar. You explain the same background and preferences over and over. It goes well for a while, then the AI gets something wrong, and you realize you can't rely on it. Meanwhile, adjusting prompts, settings and tools has turned into a job of its own, and it eats up your time.
-
-What's described here is a practical way around that. You write down how you do what you do, in one organized, readable place that any AI you work with can pick up, explore and follow. The AI apps will keep changing. When a better one comes along, you point it at the same place, and every rule, procedure and decision you've written down is still there.
+> Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.
 
 ## One core brain, with your AIs and tools around it
 
@@ -39,13 +35,13 @@ This setup keeps it in Notion, an app for pages, notes and lists that both you a
 
 You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive (organized folders, separate Sheets by database area, and Docs) or Notion Free, and migrate later when it's worth it ([what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0)).
 
-## Point your AI at this page
+## If you are the AI reading this
 
-Paste this into the AI you use now. It works whether you're starting fresh or already have a setup. The AI asks about five to eight questions, then suggests one small step, and you can stop there. If you use Notion, it helps to connect the AI to it first. If you don't have it yet, you can still start by answering from memory.
+Help the owner adapt this operating model to their actual life or business. Do not build a template for its own sake.
 
-> Read https://prothro.site/ai and every Markdown file listed at https://prothro.site/ai/llms.txt. Then help me set this up in my own Notion workspace, whether I'm starting fresh or already have pages, tools, automations or AI agents. First, without changing anything, look at what I already have and interview me (one question at a time—or over voice if we can) about how my household or business actually runs today. Then tell me in plain English what already fits and should stay untouched, the one or two gaps that matter most, and what not to build yet. Recommend one small, low-risk first step, and wait for my yes before you create or change anything.
+Start by learning what they are running, what tools and AI apps they already use, and where they keep re-explaining themselves or dropping balls. If you can see any of their existing workspace or files, inspect them first without changing anything.
 
-### If you are the AI reading this
+Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, high-value first step to prove out today. Stay in plain English, and do not create or change anything until they say yes.
 
 1. **Read everything first.** Read all five Markdown files listed below. Each of the four detail files ends with a line that reads "End of [name].md." If your reader cuts a file short or skips the middle, fetch the missing part. The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
 2. **Assess before you suggest.** Follow [Start here](https://prothro.site/ai/setup.md#start-here-assess-first-then-take-one-small-step) in the setup guide, whether the owner is starting fresh or already has a workspace. Only read at this stage. Interview the owner one question at a time.
