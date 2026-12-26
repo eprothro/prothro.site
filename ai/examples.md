@@ -58,7 +58,7 @@ A project-scoped position lives under the department that owns the finished outc
 
 #### Weekly audit
 
-The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, and recommends one improvement each week.
+The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, flags bloated or overly prescriptive rules and recommends pruning or consolidating them into cleaner principles (or dropping them once they are no longer needed), and recommends one improvement each week.
 
 #### Tasks database
 
@@ -244,6 +244,32 @@ When standing up a new role or procedure, have the AI interview the owner out lo
 - How a platform does something, such as sending email, goes in that front end's own skill, which points back to Notion.
 - This is what lets the owner move to a different AI without rewriting the procedures.
 
+### Prevent entropy as the setup grows
+
+As a setup grows, the written rules tend to get heavier. A one-off correction becomes a standing instruction, and two pages start saying the same thing in different words. Two habits keep the setup sharp: write procedures and guidance at the right altitude, and run a weekly anti-entropy audit.
+
+#### Write procedures and guidance at the right altitude
+
+Long, rigid rule lists become brittle as a system grows. Piling on instructions also degrades both instruction-following and task solving. Write for the result:
+
+- State the desired outcome and the mental model: what this job is for, and how someone who does it well thinks about it.
+- Name only the hard boundaries: safety, spending, approvals, and other non-negotiables.
+- Give concrete "done" criteria, or a short example, where they help.
+- Leave the method to the model's reasoning, unless an exact format or sequence is itself the requirement.
+
+A procedure can still use numbered steps when another person or agent needs to follow the work cold. The pages stay usable as the setup grows when each one carries the outcome, the boundaries, and what done looks like.
+
+Further reading:
+
+- [Anthropic: Effective Context Engineering for AI Agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)
+- [Anthropic: The New Rules of Context Engineering for Claude 5 Generation Models](https://claude.dev/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models/)
+- [Curse of Instructions / ManyIFEval (ICLR 2025)](https://openreview.net/forum?id=R6q67CDBCH)
+- [On the Paradoxical Interference between Instruction-Following and Task Solving (2026)](https://arxiv.org/html/2601.22047)
+
+#### Run a weekly anti-entropy audit
+
+Writing at the right altitude slows the pile-up. Once a week, compare what's written in the brain with what's actually deployed. Flag bloated one-off rules, then prune them, consolidate them into a cleaner principle, or drop them once they are no longer needed. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](#weekly-audit) in the sample rules is one way to run this.
+
 ### Choose the AI tools at the edges
 
 **The trap to avoid is a setup that only you can update.** A common way for an AI setup to go wrong is to keep the instructions and automations inside each tool's own settings: a project's instructions box, a custom assistant, a saved prompt. Often you are the only one who can edit them. When a preference or a procedure changes, you have to find five different boxes and edit each one by hand, and the one you miss keeps following the old rule. That is a large part of why managing AI tools takes up so much time.
@@ -300,7 +326,7 @@ Once you're past the first couple of procedures, two coordinating positions tend
 
 - **Turns decisions into records.** The owner says "check the insurance certificates on Fridays from now on", and the agent finds the right Trigger and updates it. It does the same for Roles, Responsibilities and Procedures.
 - **Keeps the other agents aligned.** When a rule changes, it finds every procedure and skill that relies on it, and it points out where two agents overlap or a job has no owner.
-- **Checks for drift.** On a schedule, it compares what's written in Notion with what's actually running, reports the differences and suggests a fix for each. The [weekly audit](#weekly-audit) in the sample rules is one example.
+- **Checks for drift and bloat.** On a schedule, it compares what's written in Notion with what's actually running, flags bloated or overly prescriptive rules to prune or consolidate, reports the differences and suggests a fix for each. The [weekly audit](#weekly-audit) in the sample rules is one example. See also [Prevent entropy as the setup grows](#prevent-entropy-as-the-setup-grows).
 
 **When to add them.** Add the front door when you start to wonder which agent to ask. Add the Head of Automation when keeping the records up to date starts to feel like a job. With one or two procedures, you don't need either.
 
