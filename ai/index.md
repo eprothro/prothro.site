@@ -1,10 +1,14 @@
 # Stop re-explaining yourself to AI
 
+Write down how your household or business runs, in one place any AI can read. When a better tool comes along, you point it at the same pages and don't start over.
+
+Paste one prompt into ChatGPT, Claude, or Grok to try it in 5 minutes.
+
+[Read the prompt](https://prothro.site/ai/index.md#point-your-ai-at-this-page)
+
 If you've tried using AI for real, ongoing work, some of this may be familiar. You explain the same background and preferences over and over. It goes well for a while, then the AI gets something wrong, and you realize you can't rely on it. Meanwhile, adjusting prompts, settings and tools has turned into a job of its own, and it eats up your time.
 
 What's described here is a practical way around that. You write down how you do what you do, in one organized, readable place that any AI you work with can pick up, explore and follow. The AI apps will keep changing. When a better one comes along, you point it at the same place, and every rule, procedure and decision you've written down is still there.
-
-[Go straight to the prompt](https://prothro.site/ai/index.md#point-your-ai-at-this-page)
 
 ## One core brain, with your AIs and tools around it
 
