@@ -111,7 +111,7 @@
 <h4 id="temporary-project-roles">Temporary project roles</h4>
 <p>A project-scoped position lives under the department that owns the finished outcome and carries an explicit closeout and retirement condition. Once the handoff is complete and the agent is retired, its Position, Role, Agent, Procedures and Triggers move to Retired in Notion.</p>
 <h4 id="weekly-audit">Weekly audit</h4>
-<p>The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, flags bloated or overly prescriptive rules and recommends pruning or consolidating them into cleaner principles (or dropping them once they are no longer needed), and recommends one improvement each week.</p>
+<p>The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, and reviews procedures for maintainability and scalability against the right-altitude standard: it spots accumulated micro-rules, patched exceptions, and duplicated instructions across pages, and recommends consolidating them back into clear mental models and hard guardrails (or dropping them once they are no longer needed). It recommends one improvement each week.</p>
 <h4 id="tasks-database">Tasks database</h4>
 <ul>
 <li>The household uses the owner's existing Tasks database for one-time work.</li>
@@ -363,12 +363,12 @@
 <h4 id="write-procedures-and-guidance-at-the-right-altitude">Write procedures and guidance at the right altitude</h4>
 <p>Long, rigid rule lists become brittle as a system grows. Piling on instructions also degrades both instruction-following and task solving. Write for the result:</p>
 <ul>
-<li>State the desired outcome and the mental model: what this job is for, and how someone who does it well thinks about it.</li>
+<li>State the desired outcome, the persona, tone and approach, and the mental model: what this job is for, how someone who does it well thinks about it, and how they come across while doing it.</li>
 <li>Name only the hard boundaries: safety, spending, approvals, and other non-negotiables.</li>
 <li>Give concrete "done" criteria, or a short example, where they help.</li>
 <li>Leave the method to the model's reasoning, unless an exact format or sequence is itself the requirement.</li>
 </ul>
-<p>A procedure can still use numbered steps when another person or agent needs to follow the work cold. The pages stay usable as the setup grows when each one carries the outcome, the boundaries, and what done looks like.</p>
+<p>A procedure can still use numbered steps when another person or agent needs to follow the work cold. The pages stay usable as the setup grows when each one carries the outcome, the persona, tone and approach, the mental model, the hard boundaries, and what done looks like.</p>
 <p>Further reading:</p>
 <ul>
 <li><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Anthropic: Effective Context Engineering for AI Agents</a></li>
@@ -377,7 +377,7 @@
 <li><a href="https://arxiv.org/html/2601.22047">On the Paradoxical Interference between Instruction-Following and Task Solving (2026)</a></li>
 </ul>
 <h4 id="run-a-weekly-anti-entropy-audit">Run a weekly anti-entropy audit</h4>
-<p>Writing at the right altitude slows the pile-up. Once a week, compare what's written in the brain with what's actually deployed. Flag bloated one-off rules, then prune them, consolidate them into a cleaner principle, or drop them once they are no longer needed. Pick one concrete improvement each week, so the setup gets sharper over time. The <a href="#weekly-audit">weekly audit</a> in the sample rules is one way to run this.</p>
+<p>Writing at the right altitude slows the pile-up. Once a week, compare what's written in the brain with what's actually deployed, and review procedures for maintainability and scalability against those prompt-engineering principles. Spot accumulated micro-rules, patched exceptions, and duplicated instructions across pages, then prune them or consolidate them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Pick one concrete improvement each week, so the setup gets sharper over time. The <a href="#weekly-audit">weekly audit</a> in the sample rules is one way to run this.</p>
 <h3 id="choose-the-ai-tools-at-the-edges">Choose the AI tools at the edges</h3>
 <p><strong>The trap to avoid is a setup that only you can update.</strong> A common way for an AI setup to go wrong is to keep the instructions and automations inside each tool's own settings: a project's instructions box, a custom assistant, a saved prompt. Often you are the only one who can edit them. When a preference or a procedure changes, you have to find five different boxes and edit each one by hand, and the one you miss keeps following the old rule. That is a large part of why managing AI tools takes up so much time.</p>
 <p><strong>What to look for in a tool:</strong></p>

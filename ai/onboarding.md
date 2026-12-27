@@ -99,6 +99,8 @@ When a single page is the step, a simple outline like this is often enough:
 - [What must never happen, and what always needs approval]
 ```
 
+Write that page at the right altitude: concrete on the desired outcome, the persona, tone and approach, the mental model, the hard guardrails, and what done looks like. A pile of micro-rules is harder to follow and harder to keep current. See [Write procedures and guidance at the right altitude](https://prothro.site/ai/examples.md#write-procedures-and-guidance-at-the-right-altitude).
+
 A yes covers what you listed, and nothing else. Add beside what they already have. Don't rename, move, merge, or overwrite anything unless they said yes to that exact change. When you finish, say what you made and how to undo it.
 
 Then do the job once with the owner watching, fix the page where it was wrong, and use it for real a few times. Stopping is fine, because each step is useful by itself.
