@@ -43,21 +43,24 @@ Start by learning what they are running, what tools and AI apps they already use
 
 Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, high-value first step to prove out today. Stay in plain English, and do not create or change anything until they say yes.
 
-1. **Read everything first.** Read all five Markdown files listed below. Each of the four detail files ends with a line that reads "End of [name].md." If your reader cuts a file short or skips the middle, fetch the missing part. The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
-2. **Assess before you suggest.** Follow [Start here](https://prothro.site/ai/setup.md#start-here-assess-first-then-take-one-small-step) in the setup guide, whether the owner is starting fresh or already has a workspace. Only read at this stage. Interview the owner one question at a time.
+Read progressively. Do not load every module up front.
+
+1. **Read onboarding first.** Read [Onboarding](https://prothro.site/ai/onboarding.md) before any heavy reference spec. Detail files end with a line that reads "End of [name].md." If your reader cuts a file short or skips the middle, fetch the missing part. The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
+2. **Assess before you suggest.** Follow the onboarding assessment and interview, whether the owner is starting fresh or already has a workspace. Only read at this stage. Interview the owner one question at a time.
 3. **Report in plain English.** Say what already fits and stays untouched, the one or two gaps that matter most, and what not to build yet.
 4. **Recommend one small first step,** usually one page about one job. Don't create the databases unless the owner agrees to a step that needs them.
 5. **Wait for a yes.** Create or change nothing until the owner approves that step, and then do only what was approved.
+6. **Load later modules on demand.** Pull a module only when the owner's flavor and stage actually need it.
 
-The detail files call this setup the "Operating Model". That is the title of its pages in Notion, so keep it when you copy them.
+The files:
 
-The files, in reading order:
-
-- [Overview](https://prothro.site/ai/index.md): The landing page, with the core-brain picture, the prompt, the three main ideas and answers to common questions
-- [How It Works](https://prothro.site/ai/model.md): The full overview for people. Its title in Notion is "Operating Model".
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): The rules every agent reads first, the agency ladder, the data policy and three starter skills. The first part's title in Notion is "Operating Model agent guide".
-- [Schemas & Setup Guide](https://prothro.site/ai/setup.md): Start here, for the assessment and the first step. Then every database, property, relation and option, setup phases A and B, and the quality-bar checklist. Its title in Notion is "Operating Model setup guide".
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): A sample owner's rules page, three worked chains, the voice interview pattern, how to write procedures at the right altitude and run a weekly anti-entropy audit, a comparison of AI tools, the cost tiers with a $0 Google Drive starting option, and two coordinating roles to add later
+- [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors, interview guide, and one-small-step guardrails.
+- [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): **Load when** adding task, project, or meeting management, or structuring a team workspace.
+- [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains. Its title in Notion is "Operating Model".
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing agent operating rules. The first part's title in Notion is "Operating Model agent guide".
+- [Schemas & Setup Guide](https://prothro.site/ai/setup.md): **Load when** building or auditing the full Notion database schemas and relations. Its title in Notion is "Operating Model setup guide".
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details.
+- [Overview](https://prothro.site/ai/index.md): Landing page overview.
 
 The manifest is at <https://prothro.site/ai/llms.txt>.
 
@@ -115,7 +118,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 - Approve what gets sent, until you choose to loosen that
 - Approve every payment, and anything shared outside
 
-[See what your AI's first answer looks like](https://prothro.site/ai/setup.md#report-in-plain-english)
+[See what your AI's first answer looks like](https://prothro.site/ai/onboarding.md#report-in-plain-english)
 
 ## What you need to start
 
@@ -126,11 +129,13 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 
 ## The other pages
 
-The first page is the one to read yourself. The samples are there if you want them, and the other two are written for your AI.
+Onboarding is the first page for you and your AI. The samples are there if you want them. The other modules load when the work actually needs them.
 
-- [How It Works](https://prothro.site/ai/model.md) (for you, 10 to 15 minutes): The whole idea, written for people: what goes in Notion, how to get started, and how it fits a business or a household. [Web page](https://prothro.site/ai/model/)
+- [Onboarding](https://prothro.site/ai/onboarding.md) (start here): The first conversation: learn how things actually run, look without changing anything, and agree on one small first step. [Web page](https://prothro.site/ai/onboarding/)
+- [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md) (load when needed): One connected brain for projects, tasks and meetings, with schema conservatism, team HQ governance, and a maturity path. [Web page](https://prothro.site/ai/tasks/)
+- [How It Works](https://prothro.site/ai/model.md) (for you, 10 to 15 minutes): The whole idea, written for people: roles, responsibilities, procedures, triggers and decisions in one plain-language brain, with Notion as the worked reference. [Web page](https://prothro.site/ai/model/)
 - [Samples & Best Practices](https://prothro.site/ai/examples.md) (for you, to dip into): One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview for writing down a new one, how to keep procedures at the right altitude and prune bloat each week, a comparison of the main AI tools, and what it costs, including a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
-- [Schemas & Setup Guide](https://prothro.site/ai/setup.md) (for your AI): How your AI assesses what you have, picks a small first step and, when you're ready for more, builds the full structure. [Web page](https://prothro.site/ai/setup/)
+- [Schemas & Setup Guide](https://prothro.site/ai/setup.md) (for your AI): The Notion schema and build reference, once onboarding has agreed on a step that needs it. [Web page](https://prothro.site/ai/setup/)
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) (for your AI): The rules your AI works under: what it may do alone, what needs your yes, what it may never do, and how it handles private data. [Web page](https://prothro.site/ai/agents/)
 
 ## How it fits together
