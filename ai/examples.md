@@ -58,7 +58,7 @@ A project-scoped position lives under the department that owns the finished outc
 
 #### Weekly audit
 
-The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, flags bloated or overly prescriptive rules and recommends pruning or consolidating them into cleaner principles (or dropping them once they are no longer needed), and recommends one improvement each week.
+The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, and reviews procedures for maintainability and scalability against the right-altitude standard: it spots accumulated micro-rules, patched exceptions, and duplicated instructions across pages, and recommends consolidating them back into clear mental models and hard guardrails (or dropping them once they are no longer needed). It recommends one improvement each week.
 
 #### Tasks database
 
@@ -252,12 +252,12 @@ As a setup grows, the written rules tend to get heavier. A one-off correction be
 
 Long, rigid rule lists become brittle as a system grows. Piling on instructions also degrades both instruction-following and task solving. Write for the result:
 
-- State the desired outcome and the mental model: what this job is for, and how someone who does it well thinks about it.
+- State the desired outcome, the persona, tone and approach, and the mental model: what this job is for, how someone who does it well thinks about it, and how they come across while doing it.
 - Name only the hard boundaries: safety, spending, approvals, and other non-negotiables.
 - Give concrete "done" criteria, or a short example, where they help.
 - Leave the method to the model's reasoning, unless an exact format or sequence is itself the requirement.
 
-A procedure can still use numbered steps when another person or agent needs to follow the work cold. The pages stay usable as the setup grows when each one carries the outcome, the boundaries, and what done looks like.
+A procedure can still use numbered steps when another person or agent needs to follow the work cold. The pages stay usable as the setup grows when each one carries the outcome, the persona, tone and approach, the mental model, the hard boundaries, and what done looks like.
 
 Further reading:
 
@@ -268,7 +268,7 @@ Further reading:
 
 #### Run a weekly anti-entropy audit
 
-Writing at the right altitude slows the pile-up. Once a week, compare what's written in the brain with what's actually deployed. Flag bloated one-off rules, then prune them, consolidate them into a cleaner principle, or drop them once they are no longer needed. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](#weekly-audit) in the sample rules is one way to run this.
+Writing at the right altitude slows the pile-up. Once a week, compare what's written in the brain with what's actually deployed, and review procedures for maintainability and scalability against those prompt-engineering principles. Spot accumulated micro-rules, patched exceptions, and duplicated instructions across pages, then prune them or consolidate them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](#weekly-audit) in the sample rules is one way to run this.
 
 ### Choose the AI tools at the edges
 
