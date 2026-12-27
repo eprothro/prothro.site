@@ -4,17 +4,17 @@
 >
 > The last line of this file reads "End of setup.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
-> **Before you build anything,** follow [Onboarding](https://prothro.site/ai/onboarding.md): look at what the owner has, report what fits, and agree on one small first step. This page is the Notion schema and build reference. Load it when you are building or auditing that structure.
+> **Before you build anything,** follow [Onboarding](https://prothro.site/ai/onboarding.md): look at what the owner has, report what fits, and agree on one small first step. This page is an adaptable Notion schema blueprint. Load it when someone wants that level of structure.
 >
 > Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model setup guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
 
 Last reviewed: December 26, 2026
 
-This page is the reference for setting up the operating model described on [Operating Model](https://prothro.site/ai/model.md), and for auditing or normalizing a workspace that already uses it. It is written for the AI agent doing that work and for anyone who wants the full specification. Read [Operating Model agent guide](https://prothro.site/ai/agents.md) first; everything here builds on it. Names, options and examples on this page are illustrative; replace them with the owner's own.
+This page is an adaptable reference blueprint for the operating model described on [Operating Model](https://prothro.site/ai/model.md), and for auditing or normalizing a workspace that already uses it. Pull from the schemas and relations when someone wants that level of structure. It is not a compliance checklist everyone has to implement. It is written for the AI agent doing that work and for anyone who wants the full picture. Read [Operating Model agent guide](https://prothro.site/ai/agents.md) first; everything here builds on it. Names, options and examples on this page are illustrative; replace them with the owner's own.
 
 ## Before you build
 
-Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page holds the assessment, interview, starting flavors, and the one-small-step guardrails. This page is the Notion schema and build reference. Don't run the schemas and numbered steps from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, [Onboarding](https://prothro.site/ai/onboarding.md) and the [setup guardrails](#guardrails) win.
+Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page holds the assessment, interview, starting flavors, and the one-small-step guardrails. This page is the Notion schema blueprint to pull from when the approved step needs that structure. Don't run the schemas and numbered steps from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, [Onboarding](https://prothro.site/ai/onboarding.md) and the [setup guardrails](#guardrails) win.
 
 ## Move from one page to one chain
 

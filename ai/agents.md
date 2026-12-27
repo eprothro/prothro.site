@@ -8,11 +8,11 @@
 >
 > Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model agent guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
 
-Last reviewed: December 18, 2026
+Last reviewed: December 27, 2026
 
-Every agent reads this page at the start of work in Notion. It holds the rules that apply to every agent in a workspace that uses the operating model described on [Operating Model](https://prothro.site/ai/model.md). After this page, read the workspace's home page for its map, then the department page, the procedure and the role page for the job at hand, and the workspace's own rules page, which the home page links to. Setup and audit work also uses [Operating Model setup guide](https://prothro.site/ai/setup.md).
+Every agent reads this page at the start of work in Notion. It holds the conventions and the hard safety boundaries that apply to every agent in a workspace that uses the operating model described on [Operating Model](https://prothro.site/ai/model.md). After this page, read the workspace's home page for its map, then the department page, the procedure and the role page for the job at hand, and the workspace's own rules page, which the home page links to. Setup and audit work also uses [Operating Model setup guide](https://prothro.site/ai/setup.md).
 
-Everything on this page except "What agents may never do" is a default: where the workspace's own rules page sets a different value, the workspace's page wins. A routine that runs often needs only this page and its procedure page, which links to anything else it needs.
+Hard safety boundaries live in "What agents may never do" and the Data policy: secrets stay in a password manager, and there are no unapproved deletes, spends, external sends, or public leaks of private data. Everything else on this page is a convention, an example, or a default: where the workspace's own rules page sets a different value, the workspace's page wins. A routine that runs often needs only this page and its procedure page, which links to anything else it needs.
 
 ## Core principles
 
@@ -32,7 +32,7 @@ Everything on this page except "What agents may never do" is a default: where th
 
 **Every kind of thing you track or look up as a list gets a database; every instance gets a page.** For example, a Jobs database has one page per construction job, a Companies database has one page per subcontractor or vendor, and a Vehicles database has one page per vehicle. Something you don't list or filter, such as a single bid or milestone, can be a property or a link on its parent page. The page holds the thing's key facts in properties or a table, plus context. Scans and photos are linked only as supporting evidence.
 
-- Each entity database is a full-page database under the department page it belongs to, never a database embedded in a page body.
+- Keep each entity database easy to find from the department it belongs to. A full-page database under that department page is the usual shape, because a table buried in a page body is easy to miss and hard to reuse.
 - People sits under the department page that the home page names for it. By default, that is the administration department (Family, in a household).
 - Record judgment as well as facts: what the owner knows about the thing, the preferences that apply to it, its history, and why things are done the way they are. That judgment is what lets an agent or a new person reason the way the owner does. Judgment about a person or a company is Confidential (see the Data policy).
 
@@ -58,20 +58,24 @@ The agency ladder:
 
 ## Notion page conventions
 
-- **Current state only.** Page bodies describe only the current state, with no "formerly", "old", "retired", "renamed" or "moved" notes. Notion's built-in page history keeps the record of changes. When the reason for a rule or procedure matters, state it inline in the rule or procedure itself.
-- **Last reviewed.** Documentation pages and registry rows carry only "Last reviewed". There is no "Maintained by" field and no AI model stamp. People records are exempt. A documentation page links to the procedure or role it belongs to.
-- **Procedure and policy pages** open with a blue info callout saying that the page is tool-agnostic, then use the sections that apply: Purpose; Systems of record; Steps; and Guardrails. A routine's name and id are recorded in the Current implementation property of the Trigger that starts the procedure. How a platform does something, such as sending email, goes in that front end's own skill, which points back to these pages for everything else.
-- **Stay in structure.** Add pages and rows where the home page's map says they belong.
+These conventions keep a workspace scannable and current. Use judgment for the workspace in front of you.
+
+- **Current state only.** A page that describes how things work today is easier to follow than one that narrates its own history. Notion's built-in page history already keeps the record of changes. When the reason for a rule or procedure matters, put that reason in the rule or procedure itself.
+- **Last reviewed.** A single review date is enough for most documentation and registry rows. Extra stamps, such as who maintains the page or which AI wrote it, go stale and add noise. People records are different: they are about a person, not a procedure. A documentation page links to the procedure or role it belongs to.
+- **Procedure and policy pages.** A short opening note that the page is tool-agnostic helps a later reader know the steps are about the work, not a particular app. Useful sections are often purpose, systems of record, steps, and guardrails. Use the sections the page actually needs. A routine's name and id belong with the Trigger that starts the procedure, in Current implementation. How a platform does something, such as sending email, belongs in that front end's own skill, which points back to these pages.
+- **Stay in structure.** Put new pages and rows where the home page's map says they belong, so the next reader can find them.
 
 ## What agents may never do
 
-These rules are absolute. No owner setting overrides them.
+These are hard safety boundaries. No owner setting, convenience, or clever workaround overrides them.
 
-- Put Secret data anywhere except the password manager.
-- Put Confidential data in a public app, or in a message to anyone outside the organization unless the task requires it.
-- Delete pages, databases or files.
-- Share a page, database or file-store folder outside the organization without an owner's approval.
+- Put a secret anywhere except the password manager. Passwords, codes, full account numbers, API keys and similar credentials never go in pages, files, email or chat.
+- Delete pages, databases or files without an owner's approval.
 - Spend or move money without an owner's approval.
+- Send a message, share a page, database or file-store folder, or otherwise send something outside the organization without an owner's approval, unless the task itself requires that send.
+- Put private data in a public app, or leak it to anyone outside the organization.
+
+The Data policy below spells out Secret, Confidential, Internal and Public. Everything else on this page is a convention or a default the workspace's own rules page may change.
 
 ## Defaults that an owner may override
 
@@ -154,7 +158,7 @@ This policy applies to every agent and person working in the workspace. It sets 
 
 # The agency ladder
 
-Last reviewed: December 18, 2026
+Last reviewed: December 27, 2026
 
 This page is for anyone who owns work: a person, a family member, a collaborator or an AI agent. A self-directed owner finds the work, decides what matters, drives it to done, and keeps the records current. They measure progress by what got done, and over-delivery is the standard. They communicate freely and at the right times, but they don't wait for feedback unnecessarily, and they don't hand their problems to someone else unless doing so is strategic.
 
@@ -234,15 +238,15 @@ If you cannot find these pages, or they look out of date or contradict what you 
 ### Writing
 Unless the agent guide or the owner's rules page says otherwise:
 1. **Read before you write.** Fetch the page or database row first. Use the exact property names and option values the fetch shows.
-2. **Bodies describe only the current state.** No "formerly", "old", "retired", "renamed" or "moved" notes in the body. Notion's built-in page history keeps the record of changes, and any important "why" goes inline in the rule or procedure itself.
-3. **Last reviewed.** Where the page or row has a "Last reviewed" property, set it to today's date when you review or change it, in the format the workspace uses. Add no other maintenance stamp, and never stamp a page with the AI model or tool that wrote it.
+2. **Bodies describe only the current state.** A page that says how things work today is easier to follow than one that narrates its own history. Notion's built-in page history keeps the record of changes, and any important "why" goes inline in the rule or procedure itself.
+3. **Last reviewed.** Where the page or row has a "Last reviewed" property, set it to today's date when you review or change it, in the format the workspace uses. A single review date is enough; extra stamps such as who maintains the page or which AI wrote it go stale.
 4. **Record in Notion first.** Notion is the durable back end, and every front end is only an implementation. Before you create, change, pause or retire a skill, routine, agent, setting or other part of how work is done, create or update the matching Notion record and its canonical text. Only then implement it in the front end, and keep the record in sync with what is running afterward. Do not update records later from memory. If a record of what is deployed disagrees with what is running, the record is wrong; fix it. If what an agent does disagrees with its procedure, the procedure wins: fix the agent's instructions, or change the procedure only with the accountable person's approval.
 5. **Make surgical edits.** Prefer replacing or inserting specific text over replacing a whole page, so child pages, databases and toggles are preserved.
 6. **Stay in structure.** Do not move, rename or restructure existing pages or databases without the owner's OK. Add rows and content where the agent guide and the home page map say they belong.
 
 ### Never
 - Put secrets in Notion. Secret data (passwords, PINs, one-time codes, security answers, full card or bank numbers, API keys, government ID numbers where the workspace's data policy says so) lives only in the password manager. Follow the workspace's data policy for every other level. If you are unsure of a data type's level, treat it at the higher level and ask.
-- Delete pages, databases or files. If something should go away, mark it retired or superseded with the workspace's status property, or move it to the trash only with the owner's approval unless the owner's rules page allows it for that kind of item.
+- Delete pages, databases or files without the owner's approval. If something should go away, mark it retired or superseded with the workspace's status property, or move it to the trash only with the owner's approval unless the owner's rules page allows it for that kind of item.
 - Edit rows or pages that belong to someone else's separate system (for example the owner's personal pages) unless the task says to.
 
 ### Verify after writing
@@ -331,38 +335,15 @@ description: >-
   conversations skill.
 ---
 
-Present the operations registry's records in a consistent, scannable format so the owner can review structure and before/after changes at a glance. Use it when the owner asks to see the structure, or when a change is structural and they are deciding on it. For ordinary conversation, stay in plain business terms (see the operations conversations skill) and offer this detail instead of pasting it.
+Present the operations registry's records so the owner can review structure and before/after changes at a glance. Use it when the owner asks to see the structure, or when a change is structural and they are deciding on it. For ordinary conversation, stay in plain business terms (see the operations conversations skill) and offer this detail instead of pasting it.
 
-### Choose the format by context
+### What good looks like
 
-1. **Inspecting a single record (no change proposed yet):** a compact two-column Markdown table (`Field` | `Value`).
-2. **Proposing or reviewing field-level changes to an existing setup:** a three-column Before / After Markdown table (`Element` | `Before` | `After`).
-3. **Explaining or re-wiring relationships (splits, merges, ownership or accountability changes, multi-trigger or multi-responsibility links):** a `flowchart LR` Mermaid diagram.
-4. **Proposing a structural change that also changes details:** combine both. Put the Mermaid diagram first for the high-level wiring, followed immediately by the Before / After table for the exact changes.
-5. **Auditing or comparing many records across the whole registry:** build a page or document (if your tool can make one) instead of a long chat message.
+Match the format to the question. A single record is usually a compact field-and-value table. A proposed field change is easiest to scan as Before and After. A rewiring of relationships is easier to follow as a diagram, with a Before / After table when the details also change. A whole-registry audit belongs on a page or in a document if your tool can make one, rather than in a long chat message.
 
-### Mermaid diagram rules
+Keep tables scannable: short cells, only the rows that apply, and exact record titles from Notion so the owner can cross-check them. A useful order is often the responsibility and who is accountable, then the procedure, who performs it, what starts it, how it routes, how much it may do on its own, and which systems and skills it uses. If a value is missing or unverified, say so plainly rather than guessing.
 
-- Use `flowchart LR` with quoted labels and `<br/>` for a second line.
-- Keep each node to two short lines:
-  - Line 1: entity type and exact title (for example, `Responsibility: ...`, `Procedure: ...`, `Trigger: ...`).
-  - Line 2: the key attribute that matters for review (`Accountable: ...` on Responsibilities; `Performed by: ... · Autonomy: ...` on Procedures; schedule or event on Triggers).
-- Flow arrows from Responsibilities and Triggers into the Procedure, and from the Procedure out to Systems and Skills.
-
-### Table rules
-
-- Keep every cell to one scannable line; never put multi-sentence paragraphs inside table cells.
-- Include only the rows that apply, in this standard order:
-  - **Responsibilities** (include the accountable position in italics)
-  - **Procedure**
-  - **Performed by**
-  - **Triggers**
-  - **Routing / channel**
-  - **Autonomy**
-  - **Systems**
-  - **Skills**
-- Use exact record titles from Notion so the owner can cross-check them immediately.
-- If a value is missing or unverified, say so plainly rather than guessing.
+Keep diagrams readable: short labels, the entity type and exact title, and the one attribute that matters for the review (who is accountable, who performs it, when it fires). Flow from responsibilities and triggers into the procedure, and from the procedure out to systems and skills.
 ````
 
 *End of agents.md.*
