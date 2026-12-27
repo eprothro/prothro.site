@@ -6,7 +6,7 @@
 >
 > Read this page first. Run the assessment and interview here before loading the heavier reference modules. Create or change nothing until the owner says yes.
 
-Last reviewed: December 27, 2026
+Last reviewed: December 26, 2026
 
 This is the first conversation. It is written for the AI helping an owner, and for anyone who wants to see how that conversation should go. The job is to fit an operating system to how this household, solo business, or growing team actually runs. Do not install a template for its own sake.
 
@@ -47,7 +47,7 @@ Agree on the right starting flavor for their situation. Don't push a heavier set
 
 | Flavor | When it fits | What you do now |
 | --- | --- | --- |
-| **$0 in Google Drive** | They want to try this with plain docs and folders, or they already live in Drive. | Organized folders, separate Sheets by area, and Docs. Migrate later only if it is worth it. Details: [what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0). |
+| **$0 in Google Drive** | They want to try this with plain docs and folders, or they already live in Drive. | Start with one plain doc for one job. Add organized folders and Sheets only later, once they outgrow one doc. Migrate later only if it is worth it. Details: [what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0). |
 | **Notion Free, 1-page start** | They are willing to try Notion, and one job is enough to prove the idea. | One page about one job. No databases yet. |
 | **Existing workspace, team setup, or AI agent stack** | They already have Notion, Drive, agents, or automations. | Fold into what they have. Leave working tools running. Load later modules only for the gaps that matter. |
 

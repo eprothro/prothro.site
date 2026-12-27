@@ -31,7 +31,7 @@ These are examples, and you don't need all of them. One AI is enough to start. I
 
 ### Where the brain lives
 
-This setup keeps it in Notion, an app for pages, notes and lists that both you and an AI can read and edit. If you haven't used it before, that's fine. A connected AI can do most of the writing, and you read the pages and correct them.
+This setup keeps it in Notion or Google Drive, places for pages, notes and lists that both you and an AI can read and edit. If you haven't used them before, that's fine. A connected AI can do most of the writing, and you read the pages and correct them.
 
 You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive (organized folders, separate Sheets by database area, and Docs) or Notion Free, and migrate later when it's worth it ([what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0)).
 
@@ -56,9 +56,9 @@ The files:
 
 - [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors, interview guide, and one-small-step guardrails.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): **Load when** adding task, project, or meeting management, or structuring a team workspace.
-- [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains. Its title in Notion is "Operating Model".
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing agent operating rules. The first part's title in Notion is "Operating Model agent guide".
-- [Schemas & Setup Guide](https://prothro.site/ai/setup.md): **Load when** building or auditing the full Notion database schemas and relations. Its title in Notion is "Operating Model setup guide".
+- [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains.
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing agent operating rules.
+- [Schemas & Setup Guide](https://prothro.site/ai/setup.md): **Load when** building or auditing the full Notion database schemas and relations.
 - [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details.
 - [Overview](https://prothro.site/ai/index.md): Landing page overview.
 
@@ -122,7 +122,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 
 ## What you need to start
 
-- **An AI assistant that can read and edit Notion.** Notion's built-in AI, or a chat assistant with a Notion connector. If you start in Google Drive, one that connects to Drive.
+- **An AI assistant that can read and edit Notion or Google Drive.** Notion's built-in AI, a chat assistant with a Notion connector, or one that connects to Drive.
 - **A Notion workspace, or Google Drive to start.** The Notion workspace you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing it with others may need a paid plan.
 - **A password manager.** Passwords, codes and full account numbers stay here and never go in Notion.
 - **A cloud drive.** Scans and working files stay here, and Notion links to them.
