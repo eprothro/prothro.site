@@ -1,4 +1,5 @@
-// Progressive enhancement only: buttons ship hidden and appear once this script runs.
+// Progressive enhancement: hero Copy prompt paints immediately; other /ai/ copy
+// buttons still ship hidden and appear once this script runs.
 (function () {
   "use strict";
 
@@ -46,19 +47,19 @@
   document.querySelectorAll("button[data-copy]").forEach(function (button) {
     var source = document.getElementById(button.dataset.copy);
     if (!source) return;
-    var label = button.textContent;
+    var idle = button.innerHTML;
     var timer;
     button.hidden = false;
 
     button.addEventListener("click", function () {
       copyText(source.textContent.trim()).then(function (ok) {
         if (!ok) selectContents(source);
-        button.textContent = ok ? "✓ Copied" : "Text selected";
+        button.textContent = ok ? "Copied" : "Text selected";
         button.classList.toggle("is-copied", ok);
         status.textContent = ok ? "Copied to clipboard" : "Copy failed. The text is selected, so you can copy it yourself.";
         clearTimeout(timer);
         timer = setTimeout(function () {
-          button.textContent = label;
+          button.innerHTML = idle;
           button.classList.remove("is-copied");
           status.textContent = "";
         }, 2200);
