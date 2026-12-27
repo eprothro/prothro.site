@@ -343,11 +343,7 @@ dl {
 }
 
 .prompt-bar {
-  display: flex;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 0.75rem 1rem;
-  padding: 0.95rem 0.95rem 0;
+  padding: 0.95rem 0.95rem 0.8rem;
 }
 
 .prompt-kicker {
@@ -368,14 +364,66 @@ dl {
   text-transform: uppercase;
 }
 
+.prompt-well {
+  margin: 0 0.85rem 0.85rem;
+  overflow: hidden;
+  background: #0c0a08;
+  border: 1px solid rgba(242, 193, 78, 0.34);
+  border-radius: 0.85rem;
+  box-shadow:
+    inset 0 1px 0 rgba(0, 0, 0, 0.45),
+    inset 0 0 0 1px rgba(244, 238, 228, 0.04);
+}
+
+.prompt-well-label {
+  margin: 0;
+  padding: 0.62rem 0.9rem 0;
+  color: var(--gold);
+  font-family: var(--sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.prompt-text {
+  margin: 0;
+  padding: 0.42rem 0.9rem 0.85rem;
+  color: var(--cream);
+  font-family: var(--mono);
+  font-size: 0.84rem;
+  font-weight: 400;
+  line-height: 1.58;
+  overflow-wrap: anywhere;
+}
+
+.prompt-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding: 0.55rem 0.7rem 0.7rem;
+  background: rgba(244, 238, 228, 0.035);
+  border-top: 1px solid rgba(242, 193, 78, 0.18);
+}
+
 .prompt-card .copy {
-  min-width: 5.6rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  min-width: 0;
   min-height: 2.75rem;
-  padding: 0.5rem 1rem;
+  padding: 0.5rem 1.05rem;
   background: var(--cream);
   color: var(--stage);
   border-radius: 999px;
   font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.prompt-card .copy-icon {
+  flex: none;
+  width: 0.95rem;
+  height: 0.95rem;
 }
 
 .prompt-card .copy:hover {
@@ -389,17 +437,6 @@ dl {
 
 .prompt-card .copy:focus-visible {
   outline-color: var(--gold);
-}
-
-.prompt-text {
-  margin: 0;
-  padding: 0.85rem 0.95rem 1.1rem;
-  color: var(--cream);
-  font-family: var(--sans);
-  font-size: 1.02rem;
-  font-weight: 500;
-  line-height: 1.48;
-  overflow-wrap: anywhere;
 }
 
 .prompt-fallback {
@@ -430,13 +467,30 @@ dl {
   }
 
   .prompt-bar {
-    padding: 0.82rem 0.82rem 0;
+    padding: 0.82rem 0.82rem 0.7rem;
+  }
+
+  .prompt-well {
+    margin: 0 0.72rem 0.72rem;
+    border-radius: 0.78rem;
+  }
+
+  .prompt-well-label {
+    padding: 0.55rem 0.78rem 0;
   }
 
   .prompt-text {
-    padding: 0.72rem 0.82rem 0.95rem;
-    font-size: 0.95rem;
-    line-height: 1.45;
+    padding: 0.38rem 0.78rem 0.75rem;
+    font-size: 0.875rem;
+    line-height: 1.55;
+  }
+
+  .prompt-actions {
+    padding: 0.5rem 0.62rem 0.62rem;
+  }
+
+  .prompt-card .copy {
+    width: 100%;
   }
 
   .prompt-fallback {
@@ -446,18 +500,29 @@ dl {
 
 @media (min-width: 48rem) {
   .prompt-bar {
-    align-items: center;
-    padding: 1.15rem 1.3rem 0;
+    padding: 1.15rem 1.3rem 0.95rem;
   }
 
   .prompt-kicker {
     font-size: 0.9rem;
   }
 
+  .prompt-well {
+    margin: 0 1.15rem 1.15rem;
+  }
+
+  .prompt-well-label {
+    padding: 0.72rem 1.05rem 0;
+  }
+
   .prompt-text {
-    padding: 1rem 1.3rem 1.3rem;
-    font-size: 1.2rem;
-    line-height: 1.5;
+    padding: 0.5rem 1.05rem 1rem;
+    font-size: 0.95rem;
+    line-height: 1.62;
+  }
+
+  .prompt-actions {
+    padding: 0.65rem 0.85rem 0.85rem;
   }
 }
 
