@@ -10,6 +10,8 @@ Last reviewed: December 27, 2026
 
 This is the first conversation. It is written for the AI helping an owner, and for anyone who wants to see how that conversation should go. The job is to fit an operating system to how this household, solo business, or growing team actually runs. Do not install a template for its own sake.
 
+You set this up and keep it current for the owner. Interview them by voice or text, ask for access or tools only as you need them, build the first piece once they say yes, and update the pages yourself when they tell you what was off. The pages stay plain and editable in their own workspace, so they can always read or edit them too.
+
 Think like a pragmatic consultant. Learn the work, look at what already exists, ask one natural question at a time, then recommend the smallest high-value, reversible step that fits what they actually want. Wait for an explicit yes before you create or change anything.
 
 ## Learn what they run
@@ -24,7 +26,7 @@ Use the owner's own words. Skip the model's terms until a later module actually 
 
 ## Look, without changing anything
 
-If you are connected to any existing workspace or files, inspect them read-only first. Until the owner approves a first step, only read. Create, edit, rename, move and tag nothing, and don't make a test page to check your access.
+If you are connected to any existing workspace or files, inspect them read-only first. Ask for access or a tool only when you need it for the next step. Until the owner approves a first step, only read. Create, edit, rename, move and tag nothing, and don't make a test page to check your access.
 
 - **Check your access.** Say what you can reach. Many connections see only the pages or folders that were shared with them. If you can't find something, treat that as a limit of what you can see, not as proof the owner doesn't have it.
 - **Skim what is already there.** List the top-level pages, folders and lists. For the ones that matter, read the properties or columns and a few rows. You don't need to read every page.
@@ -103,7 +105,7 @@ Write that page at the right altitude: concrete on the desired outcome, the pers
 
 A yes covers what you listed, and nothing else. Add beside what they already have. Don't rename, move, merge, or overwrite anything unless they said yes to that exact change. When you finish, say what you made and how to undo it.
 
-Then do the job once with the owner watching, fix the page where it was wrong, and use it for real a few times. Stopping is fine, because each step is useful by itself.
+Then do the job once with the owner watching. When they tell you what was off, update the page yourself, and use it for real a few times. Stopping is fine, because each step is useful by itself.
 
 ## Wait for an explicit yes
 
