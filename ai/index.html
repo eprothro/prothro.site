@@ -40,23 +40,19 @@
 <div class="wrap hero">
   <h1>Write it down once.<br><em>Any AI can follow.</em></h1>
   <p class="deck">A free playbook of simple patterns for organizing how your life or business runs—in your own Notion or Google Drive—so any AI you already use can read and follow it without you re-explaining yourself.</p>
+  <div class="prompt-intro">
+    <p class="prompt-kicker" id="prompt-kicker">Get started</p>
+    <p class="prompt-lead">Paste into ChatGPT, Claude, or Grok. Your AI interviews you—voice mode works great—and asks for the access or answers it needs.</p>
+  </div>
   <section class="prompt-card" id="point" aria-labelledby="prompt-kicker">
-    <div class="prompt-bar">
-      <p class="prompt-kicker" id="prompt-kicker"><span>Get started</span> Paste into ChatGPT, Claude, or Grok. Your AI interviews you—voice mode works great—and asks for the access or answers it needs.</p>
-    </div>
-    <div class="prompt-well">
-      <p class="prompt-well-label">Prompt</p>
-      <p class="prompt-text" id="prompt">Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.</p>
-      <div class="prompt-actions">
-        <button class="copy" type="button" data-copy="prompt">
-          <svg class="copy-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
-            <rect x="5.4" y="5.4" width="8.1" height="8.1" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
-            <path d="M10.6 5.4V3.85A1.35 1.35 0 0 0 9.25 2.5H3.85A1.35 1.35 0 0 0 2.5 3.85v5.4A1.35 1.35 0 0 0 3.85 10.6H5.4" fill="none" stroke="currentColor" stroke-width="1.4"/>
-          </svg>
-          <span class="copy-label">Copy prompt</span>
-        </button>
-      </div>
-    </div>
+    <p class="prompt-text" id="prompt">Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.</p>
+    <button class="copy" type="button" data-copy="prompt">
+      <svg class="copy-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
+        <rect x="5.4" y="5.4" width="8.1" height="8.1" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M10.6 5.4V3.85A1.35 1.35 0 0 0 9.25 2.5H3.85A1.35 1.35 0 0 0 2.5 3.85v5.4A1.35 1.35 0 0 0 3.85 10.6H5.4" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      </svg>
+      <span class="copy-label">Copy prompt</span>
+    </button>
     <noscript>
       <style>.prompt-card .copy{display:none}</style>
       <p class="prompt-fallback">Select the prompt and paste it into your AI.</p>
