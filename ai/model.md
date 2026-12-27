@@ -1,6 +1,6 @@
 # Operating Model
 
-> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
+> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Onboarding](https://prothro.site/ai/onboarding.md) · [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
 >
 > The last line of this file reads "End of model.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
@@ -8,16 +8,17 @@
 
 Last reviewed: December 26, 2026
 
-This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households, in which people and AI agents work together with Notion as the record. It is written for people, and it is the only one of the three Operating Model pages that a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on a page of its own rules and its map of areas and databases on its home page.
+This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households. People and AI agents share one plain-language brain: roles, responsibilities, procedures, triggers, and the decisions behind the work. Notion is the worked reference implementation on this site. The same ideas apply if the brain lives in Google Drive or another workspace both people and AI can read. It is written for people, and it is the overview a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on a page of its own rules and its map of areas and databases on its home page.
 
-Two more pages, titled "Operating Model agent guide" and "Operating Model setup guide", complete the model. They are written for the AI. Every agent reads the agent guide at the start of work, and the setup guide holds the full reference and the steps that an AI follows to set the model up.
+Start with [Onboarding](https://prothro.site/ai/onboarding.md) if you are helping someone set this up. Two more pages, titled "Operating Model agent guide" and "Operating Model setup guide", complete the Notion reference. They are written for the AI. Every agent reads the agent guide at the start of work, and the setup guide holds the full Notion schema and the steps that an AI follows to set the model up.
 
+- [Onboarding](https://prothro.site/ai/onboarding.md)
 - [Operating Model agent guide](https://prothro.site/ai/agents.md)
 - [Operating Model setup guide](https://prothro.site/ai/setup.md)
 
 ## Three big ideas
 
-**1. Notion is the durable record, not the engine.** Notion holds the documentation and the data: who does what, how it's done, when it happens, and the facts the work depends on. It doesn't run anything. The work is done by front ends (AI assistants, automations and people), and each one reads Notion to know what to do and writes back what changed. Two tests show whether you have it right:
+**1. The brain is the durable record, not the engine.** One plain-language place holds the documentation and the data: who does what, how it's done, when it happens, and the facts the work depends on. On this site that place is Notion. It doesn't run anything. The work is done by front ends (AI assistants, automations and people), and each one reads the brain to know what to do and writes back what changed. Two tests show whether you have it right:
 
 - You could move from one AI assistant to another without losing any knowledge, because nothing that matters lives only inside the tool. Anything the old platform ran, such as a schedule, is rebuilt from its records.
 - Different front ends can take different responsibilities, depending on what each does best or how each person is best served. For example, one assistant might handle email, another might take voice calls, and a person might work straight from the Notion pages.
@@ -76,7 +77,7 @@ Transcripts are Confidential by default. Recording laws differ by place, and in 
 
 **What to give your AI:** all three Operating Model pages, as pages or as files. You don't need to read the other two. Your AI builds the structure in your own Notion workspace and works out how the three pages connect.
 
-**Start with the prompt on [the overview page](https://prothro.site/ai/index.md).** It works whether you're starting fresh or already have a Notion workspace. The AI looks at what you have, tells you what to leave alone, and suggests one small first step before it creates or changes anything. The first step can be as small as one page about one job. The setup guide's [Start here](https://prothro.site/ai/setup.md#start-here-assess-first-then-take-one-small-step) section tells the AI how.
+**Start with the prompt on [the overview page](https://prothro.site/ai/index.md).** It works whether you're starting fresh or already have a workspace. The AI looks at what you have, tells you what to leave alone, and suggests one small first step before it creates or changes anything. The first step can be as small as one page about one job. [Onboarding](https://prothro.site/ai/onboarding.md) tells the AI how.
 
 On this website, the three pages are [this one](https://prothro.site/ai/model.md), the [setup guide](https://prothro.site/ai/setup.md) and the first part of the [agent guide page](https://prothro.site/ai/agents.md). There are also [samples and best practices](https://prothro.site/ai/examples.md).
 

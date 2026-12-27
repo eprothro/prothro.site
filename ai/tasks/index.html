@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Projects, Tasks &amp; Meetings · prothro.site/ai</title>
+<meta name="description" content="The on-demand playbook for projects, tasks, meetings, schema conservatism, and a shared team workspace.">
+<link rel="canonical" href="https://prothro.site/ai/tasks/">
+<link rel="alternate" type="text/markdown" href="https://prothro.site/ai/tasks.md" title="Raw Markdown">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects, Tasks &amp; Meetings · prothro.site/ai">
+<meta property="og:description" content="The on-demand playbook for projects, tasks, meetings, schema conservatism, and a shared team workspace.">
+<meta property="og:url" content="https://prothro.site/ai/tasks/">
+<meta name="theme-color" content="#f8f4ec">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314110e'/%3E%3Ccircle cx='16' cy='16' r='4.2' fill='%23f2c14e'/%3E%3Cpath d='M16 6.2v5.2M16 20.6v5.2M6.2 16h5.2M20.6 16h5.2M9.1 9.1l3.6 3.6M19.3 19.3l3.6 3.6M22.9 9.1l-3.6 3.6M12.7 19.3l-3.6 3.6' fill='none' stroke='%23f4eee4' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/ai/styles.css">
+<script src="/ai/ui.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-head">
+  <div class="wrap site-head-inner">
+    <a class="site-mark" href="/ai/">AI <span>setup</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="/ai/">Overview</a>
+      <a href="/ai/onboarding/">Onboarding</a>
+      <a href="/ai/tasks/" aria-current="page">Tasks</a>
+      <a href="/ai/model/">Model</a>
+      <a href="/ai/setup/">Setup</a>
+      <a href="/ai/agents/">Agents</a>
+      <a href="/ai/examples/">Samples</a>
+    </nav>
+  </div>
+</header>
+<main id="content">
+<header class="page-head">
+  <div class="wrap">
+    <h1>Projects, Tasks &amp; Meetings</h1>
+    <p class="deck">The on-demand playbook for projects, tasks, meetings, schema conservatism, and a shared team workspace.</p>
+    <p class="meta"><span>Last reviewed: December 27, 2026</span><span>Load when adding task management or a team workspace</span></p>
+  </div>
+</header>
+<div class="wrap layout">
+<details class="toc-shell" open>
+<summary>On this page</summary>
+<nav class="toc short" aria-label="On this page">
+<h2>On this page</h2>
+<ul>
+<li><a href="#one-connected-brain">One connected brain</a></li>
+<li><a href="#projects">Projects</a>
+<ul>
+<li><a href="#default-project-template">Default project template</a></li>
+</ul></li>
+<li><a href="#tasks">Tasks</a></li>
+<li><a href="#meetings">Meetings</a></li>
+<li><a href="#schema-conservatism">Schema conservatism</a>
+<ul>
+<li><a href="#universal-lifecycle-statuses">Universal lifecycle statuses</a></li>
+</ul></li>
+<li><a href="#team-governance">Team governance</a>
+<ul>
+<li><a href="#durable-org-ownership">Durable org ownership</a></li>
+<li><a href="#one-shared-hq">One shared HQ</a></li>
+<li><a href="#department-landing-pages-without-silos">Department landing pages without silos</a></li>
+<li><a href="#visibility-is-ux-not-security">Visibility is UX, not security</a></li>
+<li><a href="#expand-only-after-the-foundation-is-routine">Expand only after the foundation is routine</a></li>
+</ul></li>
+<li><a href="#ai-retrieval-and-synthesis-first">AI retrieval and synthesis first</a></li>
+<li><a href="#common-failure-modes">Common failure modes</a></li>
+<li><a href="#practical-maturity-path">Practical maturity path</a></li>
+</ul>
+</nav>
+</details>
+<article class="prose">
+<p>This page is the on-demand playbook for projects, tasks, and meetings. It is written for an owner or helper, and for the AI they ask to add this layer. Names and examples are generic. Replace them with the owner's own.</p>
+<p>The core brain can live in Notion, Google Drive, or another shared workspace. Notion is the worked reference in several places below. The same ideas apply if the records sit in Sheets, Docs, or another tool both people and AI can read.</p>
+<p>Load this page when the owner says something like "let's add task management" or "let's set up a team workspace". Finish <a href="/ai/onboarding/">Onboarding</a> first. Create or change nothing until the owner says yes.</p>
+<h2 id="one-connected-brain">One connected brain</h2>
+<p>Keep one connected brain, not isolated departmental sites. Three connected core work databases create a durable knowledge graph:</p>
+<ul>
+<li><strong>Projects</strong> hold meaningful outcomes.</li>
+<li><strong>Tasks</strong> hold discrete units of action.</li>
+<li><strong>Meetings</strong> connect conversation to action.</li>
+</ul>
+<p>Together they answer: Which work came out of this meeting? Which tasks move this project forward? What decisions shaped this outcome? What work is active for a team?</p>
+<p>If the owner already has a task list or project list that does its job, keep it and relate it. Don't create a second copy.</p>
+<h2 id="projects">Projects</h2>
+<p>A project is a meaningful outcome with an owner and a lifecycle status. It is larger than a single task, and smaller than a department.</p>
+<p>Useful starting fields:</p>
+<ul>
+<li><strong>Name</strong></li>
+<li><strong>Owner</strong></li>
+<li><strong>Status</strong></li>
+<li><strong>Start and end dates</strong></li>
+<li><strong>Related tasks</strong></li>
+<li><strong>Flexible tags</strong></li>
+</ul>
+<p>Optional department-facing metadata such as <code>Visibility</code> or <code>Relevant to</code> can come later, once filtered views need it. Those tags make views cleaner. They are not an access-control boundary.</p>
+<h3 id="default-project-template">Default project template</h3>
+<p>Give every project a lightweight default template:</p>
+<ul>
+<li>A concise <strong>Description</strong>: the outcome, why it matters, and the constraints.</li>
+<li>An embedded <strong>filtered board view of the single shared Tasks database</strong>, filtered to the current project and grouped by task status.</li>
+</ul>
+<p>That gives every project an execution view without creating a separate task database.</p>
+<h2 id="tasks">Tasks</h2>
+<p>A task is a discrete unit of action.</p>
+<p>Useful starting fields:</p>
+<ul>
+<li><strong>Name</strong></li>
+<li><strong>Assignee</strong></li>
+<li><strong>Status</strong></li>
+<li><strong>Related project</strong></li>
+<li><strong>Related meeting</strong>, when the work came out of a conversation</li>
+<li><strong>Flexible tags</strong></li>
+</ul>
+<p>Add dates only when they drive real behavior. Avoid overlapping concepts such as due date, do date, target date, sprint date, and quarter unless the distinction is clear and consistently maintained.</p>
+<h2 id="meetings">Meetings</h2>
+<p>A meeting record connects conversation to action.</p>
+<p>Useful starting fields:</p>
+<ul>
+<li><strong>Name</strong></li>
+<li><strong>Event time</strong></li>
+<li><strong>Attendees</strong></li>
+<li><strong>Meeting type or tag</strong></li>
+<li><strong>Related tasks</strong></li>
+<li><strong>Notes, summary, or transcript</strong> in the page body</li>
+</ul>
+<p>Recurring meeting templates give consistency without forcing one rigid format. The calendar still holds when the event happens. The meeting record holds what was decided and what work came out of it.</p>
+<h2 id="schema-conservatism">Schema conservatism</h2>
+<p>Before adding any property, pass a 4-question bar:</p>
+<ol>
+<li>Does it support a recurring decision or workflow?</li>
+<li>Is its meaning distinct from an existing field?</li>
+<li>Will a clear owner maintain it?</li>
+<li>Is the value better represented by sorting, a view, a relation, or page content?</li>
+</ol>
+<p>Bias toward fewer structured fields and richer page content. Use open-ended tags for discovery without schema churn.</p>
+<p>Scrutinize Priority fields. Ordering of work is often the most honest priority. A priority label becomes a conflicting queue unless it changes a real decision.</p>
+<h3 id="universal-lifecycle-statuses">Universal lifecycle statuses</h3>
+<p>Use one set of statuses for the whole brain. Don't invent competing per-department vocabularies.</p>
+<p><strong>Projects:</strong> <code>New</code>, <code>Ready</code>, <code>In progress</code>, <code>Paused</code>, <code>Done</code>, <code>Cancelled</code>.</p>
+<p><strong>Tasks:</strong> <code>New</code>, <code>Backlog</code>, <code>Ready</code>, <code>In progress</code>, <code>In review</code>, <code>Blocked</code>, <code>Done</code>, <code>Archived</code>.</p>
+<p>Once the schema is stable, <strong>lock the database</strong> so contributors can add and update records without casually altering properties, views, filters, or sorts. In Notion, that is the Lock database feature. In another tool, use whatever equivalent keeps the structure from drifting. Unlock only for intentional schema changes.</p>
+<h2 id="team-governance">Team governance</h2>
+<p>These rules matter most for organizations and growing teams. A household or solo owner can skip them until more than one person shares the brain.</p>
+<h3 id="durable-org-ownership">Durable org ownership</h3>
+<p>Keep ownership with the organization, not with one person's personal login.</p>
+<ul>
+<li>Use a durable admin identity such as <code>it.root@organization.com</code>.</li>
+<li>Protect it with strong authentication, a password manager, and a backup owner.</li>
+<li>Verify the domain and control the invite link.</li>
+<li>Separate admin ownership from content authorship. People can write pages without owning the workspace.</li>
+</ul>
+<h3 id="one-shared-hq">One shared HQ</h3>
+<p>Make <strong>one shared HQ</strong> the default home, for example <code>Company Name HQ</code>. Separate spaces are the exception. Use them only when information genuinely requires narrower access, such as HR or people, legal, finance, or security. Don't split spaces just to make navigation feel tidy. Avoid intricate page-by-page permissions.</p>
+<h3 id="department-landing-pages-without-silos">Department landing pages without silos</h3>
+<p>Give each department a landing page inside HQ that answers:</p>
+<ul>
+<li>What it owns</li>
+<li>What it is working on now</li>
+<li>How others engage with it</li>
+<li>Where its deeper wiki lives</li>
+</ul>
+<p>Use filtered views of the single shared Projects, Tasks, and Meetings databases. Don't duplicate those databases per department.</p>
+<h3 id="visibility-is-ux-not-security">Visibility is UX, not security</h3>
+<p>A <code>Visibility</code> or <code>Relevant to</code> tag makes filtered views cleaner. It never becomes an access-control boundary. Sensitive material belongs in a genuinely restricted space.</p>
+<h3 id="expand-only-after-the-foundation-is-routine">Expand only after the foundation is routine</h3>
+<p>Add CRM, OKRs, KPIs, leadership artifacts, or hiring and onboarding workflows only with a clear owner, a repeated use case, and a connection back to the core model.</p>
+<h2 id="ai-retrieval-and-synthesis-first">AI retrieval and synthesis first</h2>
+<p>AI creates the most value once information is findable and connected. Start by using <strong>whatever AI you already connect</strong> — Notion AI, Claude, ChatGPT, Grok, or another assistant — for:</p>
+<ul>
+<li>Retrieval</li>
+<li>Summarizing activity</li>
+<li>Synthesizing across projects, tasks, and meetings</li>
+<li>Meeting prep that combines prior decisions, open work, and recent discussion into a briefing</li>
+<li>Lightweight automated meeting capture that preserves decisions and surfaces follow-up tasks</li>
+</ul>
+<p>Build confidence in search, synthesis, and curation before adding autonomous agents or external orchestration. When you do integrate external agents, use scoped credentials, stable boundaries, and reviewable outputs. Standing agent rules live on the <a href="/ai/agents/">agent guide</a>.</p>
+<h2 id="common-failure-modes">Common failure modes</h2>
+<p>Watch for these patterns, and don't build them on purpose:</p>
+<ul>
+<li>A separate teamspace or site per department, which creates silos</li>
+<li>Complex page-by-page permissions everywhere</li>
+<li>Too many properties</li>
+<li>Duplicate date or priority concepts</li>
+<li>A separate task or project database per team</li>
+<li>Visibility used as security</li>
+<li>Automation before conventions</li>
+<li>AI before information hygiene</li>
+</ul>
+<h2 id="practical-maturity-path">Practical maturity path</h2>
+<p>Expand only when the current stage is routine.</p>
+<div aria-label="Table: Practical maturity path" class="table-wrap cols-3" role="region" tabindex="0"><table>
+<thead>
+<tr>
+<th scope="col">Stage</th>
+<th scope="col">Focus</th>
+<th scope="col">Evidence of readiness to expand</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Foundation</strong></td>
+<td>One shared home; the three connected databases; universal statuses; a default project template</td>
+<td>People can find active work, owners, and meeting follow-ups without asking around</td>
+</tr>
+<tr>
+<td><strong>Operating rhythm</strong></td>
+<td>Recurring meetings, weekly review of open tasks, and a habit of writing decisions down</td>
+<td>Follow-ups from meetings land as tasks, and stale work is visible</td>
+</tr>
+<tr>
+<td><strong>Curation</strong></td>
+<td>Tags, filtered views, locked schema, and regular cleanup of duplicates and abandoned records</td>
+<td>Search and synthesis return trustworthy answers; the schema rarely changes</td>
+</tr>
+<tr>
+<td><strong>Business systems</strong></td>
+<td>CRM, OKRs, KPIs, hiring, or other systems with a clear owner and a link back to projects and tasks</td>
+<td>The core model is routine, and the new system has a named owner and a repeated use case</td>
+</tr>
+<tr>
+<td><strong>Intelligent workflows</strong></td>
+<td>AI retrieval, meeting prep, capture, and later scoped agents</td>
+<td>Information hygiene is solid; agent outputs are reviewable; credentials are scoped</td>
+</tr>
+</tbody>
+</table></div>
+<p>Load the <a href="/ai/setup/">setup guide</a> only when you are ready to build or audit the full Notion schemas. Until then, keep this layer as small as the owner's current stage.</p>
+</article>
+</div>
+<div class="wrap">
+  <nav class="next" aria-label="Previous and next page"><a rel="prev" href="/ai/onboarding/">Previous: Onboarding</a><a rel="next" href="/ai/model/">Next: How It Works</a></nav>
+</div>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <h2>For AI assistants</h2>
+    <p class="page-raw"><a href="/ai/tasks.md">Raw Markdown (.md)</a></p>
+    <p>These plain Markdown files hold the complete instructions. Read <a href="/ai/onboarding/">Onboarding</a> first, then load other modules only when the owner's flavor and stage need them. Create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
+    <ul>
+      <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
+      <li><a href="/ai/onboarding.md">https://prothro.site/ai/onboarding.md</a></li>
+      <li><a href="/ai/tasks.md">https://prothro.site/ai/tasks.md</a></li>
+      <li><a href="/ai/model.md">https://prothro.site/ai/model.md</a></li>
+      <li><a href="/ai/setup.md">https://prothro.site/ai/setup.md</a></li>
+      <li><a href="/ai/agents.md">https://prothro.site/ai/agents.md</a></li>
+      <li><a href="/ai/examples.md">https://prothro.site/ai/examples.md</a></li>
+      <li><a href="/ai/llms.txt">https://prothro.site/ai/llms.txt</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

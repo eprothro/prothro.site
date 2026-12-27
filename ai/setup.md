@@ -1,10 +1,10 @@
 # Operating Model setup guide
 
-> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
+> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Onboarding](https://prothro.site/ai/onboarding.md) · [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) · [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
 >
 > The last line of this file reads "End of setup.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
-> **Before you build anything,** follow [Start here](https://prothro.site/ai/setup.md#start-here-assess-first-then-take-one-small-step): look at what the owner has, report what fits, and agree on one small first step. This applies to a fresh start and to an existing workspace.
+> **Before you build anything,** follow [Onboarding](https://prothro.site/ai/onboarding.md): look at what the owner has, report what fits, and agree on one small first step. This page is the Notion schema and build reference. Load it when you are building or auditing that structure.
 >
 > Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model setup guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
 
@@ -12,134 +12,11 @@ Last reviewed: December 26, 2026
 
 This page is the reference for setting up the operating model described on [Operating Model](https://prothro.site/ai/model.md), and for auditing or normalizing a workspace that already uses it. It is written for the AI agent doing that work and for anyone who wants the full specification. Read [Operating Model agent guide](https://prothro.site/ai/agents.md) first; everything here builds on it. Names, options and examples on this page are illustrative; replace them with the owner's own.
 
-## Start here: assess first, then take one small step
+## Before you build
 
-Help the owner adapt this operating model to their actual life or business. Do not build a template for its own sake.
+Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page holds the assessment, interview, starting flavors, and the one-small-step guardrails. This page is the Notion schema and build reference. Don't run the schemas and numbered steps from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, [Onboarding](https://prothro.site/ai/onboarding.md) and the [setup guardrails](#guardrails) win.
 
-Start by learning what they are running, what tools and AI apps they already use, and where they keep re-explaining themselves or dropping balls. If you can see any of their existing workspace or files, inspect them first without changing anything.
-
-Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, high-value first step to prove out today. Stay in plain English, and do not create or change anything until they say yes.
-
-This section decides how much of the rest of this page to use, and when. It applies whether the owner is starting fresh or already has a Notion workspace, other tools, automations or agents. The schemas and numbered steps further down describe the complete setup. Don't run them from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, this section and the [setup guardrails](#guardrails) win.
-
-The order is always the same: look, compare, report, agree on one small step, build only that, then try it.
-
-### Look, without changing anything
-
-Until the owner approves a first step, only read. Create, edit, rename, move and tag nothing, and don't make a test page to check your access.
-
-- **Check your access.** Say what you can reach. Many Notion connections see only the pages that were shared with them, so if you can't find something, say "I can't see it", not "you don't have it". Check from your tool's own description or settings whether you can write, or ask the owner.
-- **Skim the workspace.** List the top-level pages and the databases. For the databases that matter, read the properties and a few rows. You don't need to read every page.
-- **List what runs today.** Ask about other tools, spreadsheets and paper, and about every agent, saved project, automation and scheduled job. Step 1b shows where each one belongs in the model. For now, list them in your assessment, not in Notion.
-- **Interview the owner,** one question at a time, by voice if you can and by text if not. Start with "Which recurring job do you most wish would just get handled?" Then ask how that job went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Five to eight questions are usually enough for a first step. This short interview comes first. The longer one in Step 2 is for a bigger build, and the [voice interview](https://prothro.site/ai/examples.md#interview-the-owner-by-voice-before-writing-a-role-or-procedure) is for writing up one job in detail.
-- **If you can't open the owner's Notion,** say so, and work from what the owner tells you, pastes or shows you in screenshots. You can still give the assessment, and write the first page as text for the owner to paste in. If the owner has no Notion account yet, the page can sit in any document they already use until they create one. They can also [start at $0 in Google Drive](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0), with organized folders, separate Sheets for each database area, and Docs, and migrate to Notion later.
-
-If you come across a serious risk, such as a password on a Notion page, private information on a public page, or an agent that can send messages or spend money without anyone's approval, report it as soon as you see it, even partway through the interview, and repeat it above the assessment. Name the place, and never repeat the secret. Let the owner decide what to do.
-
-### Compare what exists with the model
-
-Judge each thing by the job it does, not by its name or how tidy it is. Something with a different name that already does its job fits.
-
-| What the owner may have | What it is in the model | What to do with it now |
-| --- | --- | --- |
-| A page for an area, client group or topic | A department page | Keep it as it is. Put new pages under it. |
-| A list or database of clients, projects, vehicles or documents | An entity database | Keep its name, properties and rows. Suggest a new property only when a job needs it. |
-| A to-do list or task database | Tasks | Keep using it. Don't create a second one. |
-| A contacts or team list | People | Keep using it if it lists the people who do the work. If it's mostly outside companies, or has columns for something else, leave it alone, and start a short People list only when a later step needs one. |
-| A checklist, how-to or saved process | A procedure | Keep the text. It's the best starting point for the first step. |
-| A calendar, accounting app, job-management tool or working spreadsheet | A system that is already the record | Leave it alone and link to it. Don't copy its data into Notion. |
-| An AI assistant, saved project, custom assistant or bot | An agent holding a position | Leave it running. Note what it does and what it can reach. |
-| An automation or scheduled job | A trigger that starts a procedure | Leave it running. Note when it runs and what it does. |
-| A prompt or instruction file | A procedure, or a skill if two or more procedures use it | Leave it in place. Don't rewrite it until a Notion page holds everything it says and the owner approves. |
-| Nothing written down yet | A fresh start | That's fine. The interview is the starting point. |
-
-A difference from the model is a gap only if it causes a problem the owner recognizes: work gets forgotten, the owner keeps explaining the same thing, only one person knows how something is done, nobody is sure who approves, or an agent acts without clear limits. A missing database is not a gap by itself.
-
-### Report in plain English
-
-Give the owner a short assessment that fits on about one screen. Use the owner's own words for things, and leave out the model's terms (position, role, trigger, registry). Don't score or grade the workspace. Use these five parts:
-
-1. **What you already have that fits,** and what you will leave exactly as it is.
-2. **The one or two gaps that matter most,** each with the everyday problem it causes.
-3. **What not to build yet,** and what would make it worth building later.
-4. **The first step you recommend:** the job, exactly what you would create and where, anything of the owner's that would change, and how to undo it.
-5. **One yes-or-no question** asking for approval of that step.
-
-If the current setup already works, say so. "You don't need to change anything" is a good result. After the owner answers, offer to save the assessment as a page of its own, so that the next conversation can start from it instead of from nothing.
-
-Here is an invented example, for a two-person landscaping company with a messy Notion and one email bot:
-
-> **What already fits.** Your Clients database and your task list both do their jobs, and your invoicing app is the right place for payments. I'd leave all three exactly as they are, and leave your email sorter running.
->
-> **The gaps that matter most.** First, following up on quotes lives in your head, and you told me two slipped last month. Second, nothing says what the email sorter is allowed to do, so neither of you can check it.
->
-> **What not to build yet.** A full org chart, a set of shared instructions or any schedules. They become useful once two or three jobs are written down.
->
-> **The first step.** I'd add one page, "Follow up on quotes", under your Sales page, describing how you do it today. When you ask me to, I'd read the Clients list and draft the follow-ups for you to send. Nothing you have now would change. To undo it, move that one page to the trash.
->
-> **Shall I create that page?**
-
-### Pick the smallest useful step
-
-A good first job comes around often, bothers the owner, is easy to check, and can end in a draft or a list. It uses only tools you can already reach. Don't start with a job that moves money, sends messages on its own or would do real harm if it went wrong.
-
-Recommend the smallest size that does the job. For most owners that is one page.
-
-| Size | What you create | When it fits |
-| --- | --- | --- |
-| **One page** | One procedure page for one job, under a page the owner already uses, or on its own if there is none. If the owner already has a rough page for that job, fill that one in. No databases. | The first step for almost everyone, with or without an existing setup |
-| **One chain** | The five core databases (Departments, Positions, Roles, Responsibilities and Procedures) with only the rows this work needs. Reuse the owner's People list, or create one if there is none. Add Systems, Agents and Triggers when an agent performs the procedure. | Two or three jobs are written down, or more than one person or agent shares the work |
-| **Full setup** | Everything on this page, in the order of Steps 1 to 11 | The owner asks for the whole structure up front, or has grown into it |
-
-For the one-page size, use this outline. It keeps the outcome, the steps and the timing apart, so each line can become its own record later. At this size it replaces the page layout described in the agent guide. If the facts the job needs aren't written down anywhere yet, such as a list of expiration dates, put them in a short table at the bottom of the page. The table can become a database later.
-
-```markdown
-# [Name of the job]
-
-- Area: [the part of the household or business it belongs to]
-- Outcome: [what done looks like, and why it matters]
-- Done by: [a person, or the AI assistant reporting to a named person]
-- Starts when: [on request, at first]
-- Uses: [the lists, pages and tools it needs, with links]
-- What the AI may do: [nothing yet, or prepare drafts for approval]
-- Rules for the AI: [link to the Operating Model agent guide]
-- Last reviewed: [date]
-
-## Steps
-
-1. [How it is done today, in the owner's words]
-
-## Guardrails
-
-- [What must never happen, and what always needs approval]
-```
-
-At this size, don't copy the three Operating Model pages into Notion or install the starter skills yet. Follow the agent guide yourself while you work, and link to it from the page: [Operating Model agent guide](https://prothro.site/ai/agents.md). Copy the pages in (Step 3) when the owner moves to one chain.
-
-### Build only what was approved
-
-- **A yes covers what you listed, and nothing else.** If you find that you need another page, property or database, stop and ask.
-- **Add beside, don't change.** Put new pages next to the owner's own. Don't rename, move, merge, reformat or overwrite anything that was there before you, unless the owner said yes to that exact change.
-- **Name side effects before you act.** A two-way relation to a database the owner already has, such as People or Tasks, also adds a property to that database. List it in the plan.
-- **Settle name clashes in the plan.** Search for the name before you propose it. If the owner already has a rough page for the same job, recommend filling it in: say what you would add, keep the words that still hold, point out any that no longer match what the owner told you, and explain that Notion's page history can undo it. If the owner prefers, use a new page with a different name. Never create a second page or database with the same name.
-- **Say who can see it.** If more than one person needs the page, say so in the plan. The owner shares it, or asks you to.
-- **Say what you made.** When you finish, read the result back and give the owner a link to each thing you created, so that it's easy to undo. The owner can move those items to the trash, or ask you to.
-
-At the one-page and one-chain sizes, check the quality bar in Step 11 only for the things you created. Don't create anything just to pass a check.
-
-### Try it, then decide what's next
-
-Do the job once with the owner watching, fix the page where it was wrong, and use it for real a few times. Then offer one next step, and only one. The usual order is:
-
-1. Let the AI prepare one step of the job as a draft, if it doesn't already.
-2. Write down a second job the same way.
-3. Move the written jobs into one chain.
-4. Add a schedule, once the owner trusts the drafts.
-5. Bring an existing agent or automation into the model, one at a time (Step 1b).
-
-This order is a guide. If the owner asks for something further along, offer that instead. After each step, ask whether to keep going, adjust or stop. Stopping is fine, because each step is useful by itself.
-
-### Move from one page to one chain
+## Move from one page to one chain
 
 When the owner agrees to this step, tell them everything it adds, including any property it adds to a database they already have. Then:
 
@@ -168,7 +45,7 @@ Four points often come up here:
 - **An approver who isn't an owner.** If someone else, such as an office manager, will approve this work, get the owner's yes to that once and write it on the owner's rules page.
 - **Which systems to list.** Listing Notion itself is optional. A tool that only a person uses, such as the owner's phone, belongs in the steps and not in Depends on.
 
-### Notion details that cause trouble
+## Notion details that cause trouble
 
 These apply to most ways an AI connects to Notion. Your own tool's instructions come first where they differ.
 
@@ -323,7 +200,7 @@ These override the steps below whenever the two conflict.
 
 ### Before you start Phase A
 
-Work through [Start here](#start-here-assess-first-then-take-one-small-step) and get the owner's yes to a specific first step. Then use only the steps below that this step needs:
+Work through [Onboarding](https://prothro.site/ai/onboarding.md) and get the owner's yes to a specific first step. Then use only the steps below that this step needs:
 
 - **One page:** none of the databases. Write the page and stop. The steps below are for later.
 - **One chain:** the steps named under [Move from one page to one chain](#move-from-one-page-to-one-chain), creating only the pages, databases and rows that this work needs.
