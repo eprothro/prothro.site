@@ -14,7 +14,7 @@ Think of that place as one core brain in the middle. It holds your rules, proced
 flowchart TB
   A["Your existing AI<br>used as it is"] --- B(("Core brain<br>rules, procedures, roles, facts"))
   D["Docs, Sheets, Slides<br>printables and forms"] --- B
-  B --- G["Grok<br>automation, email and SMS"]
+  B --- G["Grok Bot<br>automation, email and SMS"]
   B --- C["Claude<br>analysis and charts"]
   B -.- N["Whatever comes next<br>same brain, new tool"]
 ```
@@ -23,7 +23,7 @@ flowchart TB
 
 - **Your existing AI, as it is.** Keep using whatever AI you already use. Once it's connected to the brain, it reads that first, so you aren't re-explaining yourself in every chat, and there's one place to keep up to date.
 - **Google Docs, Sheets and Slides.** Useful for things you print, fill in or share, such as checklists and forms. When your setup changes, you make a fresh copy from the brain and don't have to re-tool everything.
-- **Grok.** Useful for automation, where an AI agent carries out a recurring job, including drafting emails and text messages.
+- **Grok Bot.** Useful for automation, where an AI agent carries out a recurring job, including drafting emails and text messages.
 - **Claude.** Useful for analyzing data and turning it into charts.
 - **Whatever comes next.** When a better AI tool shows up in six months, you plug it into the same brain and don't start over.
 
