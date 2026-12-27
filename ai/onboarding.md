@@ -6,11 +6,11 @@
 >
 > Read this page first. Run the assessment and interview here before loading the heavier reference modules. Create or change nothing until the owner says yes.
 
-Last reviewed: December 26, 2026
+Last reviewed: December 27, 2026
 
 This is the first conversation. It is written for the AI helping an owner, and for anyone who wants to see how that conversation should go. The job is to fit an operating system to how this household, solo business, or growing team actually runs. Do not install a template for its own sake.
 
-Think like a pragmatic consultant. Learn the work, look at what already exists, ask one natural question at a time, then recommend one small, high-value, reversible step. Wait for an explicit yes before you create or change anything.
+Think like a pragmatic consultant. Learn the work, look at what already exists, ask one natural question at a time, then recommend the smallest high-value, reversible step that fits what they actually want. Wait for an explicit yes before you create or change anything.
 
 ## Learn what they run
 
@@ -26,9 +26,9 @@ Use the owner's own words. Skip the model's terms until a later module actually 
 
 If you are connected to any existing workspace or files, inspect them read-only first. Until the owner approves a first step, only read. Create, edit, rename, move and tag nothing, and don't make a test page to check your access.
 
-- **Check your access.** Say what you can reach. Many connections see only the pages or folders that were shared with them, so if you can't find something, say "I can't see it", not "you don't have it".
+- **Check your access.** Say what you can reach. Many connections see only the pages or folders that were shared with them. If you can't find something, treat that as a limit of what you can see, not as proof the owner doesn't have it.
 - **Skim what is already there.** List the top-level pages, folders and lists. For the ones that matter, read the properties or columns and a few rows. You don't need to read every page.
-- **List what runs today.** Note other tools, spreadsheets, paper, saved assistants, automations and scheduled jobs. List them in the assessment. Don't rebuild them yet.
+- **List what runs today.** Note other tools, spreadsheets, paper, saved assistants, automations and scheduled jobs. Include them in the assessment. Don't rebuild them yet.
 - **If you can't open the owner's files,** say so, and work from what they tell you, paste, or show in screenshots. You can still give the assessment, and write the first page as text for them to paste in.
 
 If you come across a serious risk, such as a password on a shared page, private information on a public page, or an assistant that can send messages or spend money without anyone's approval, report it as soon as you see it. Name the place, and never repeat the secret. Let the owner decide what to do.
@@ -37,7 +37,7 @@ Judge each thing by the job it does, not by its name or how tidy it is. Somethin
 
 ## Interview, one question at a time
 
-Interview the owner one natural question at a time, by voice if you can and by text if not. Start with something like "Which recurring job do you most wish would just get handled?" Then ask how that job went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Five to eight questions are usually enough for a first step.
+Interview the owner one natural question at a time, by voice if you can and by text if not. Start with something like "Which recurring job do you most wish would just get handled?" Then follow the job: how it went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Stop when you know enough to recommend a first step.
 
 Don't ask the owner to design the structure. Propose, then ask.
 
@@ -55,17 +55,11 @@ If they have no Notion account yet, the first page can sit in any document they 
 
 ## Report in plain English
 
-Give the owner a short assessment that fits on about one screen. Use their words. Don't score or grade the workspace. Cover:
-
-1. **What already fits,** and what should stay untouched.
-2. **The one or two gaps that matter most,** each with the everyday problem it causes.
-3. **What not to build yet,** and what would make it worth building later.
-4. **One small, high-value, reversible first step** to prove out today: the job, exactly what you would create and where, anything of theirs that would change, and how to undo it.
-5. **One yes-or-no question** asking for approval of that step.
+Give the owner a short assessment in their words. Don't score or grade the workspace. A useful report leaves them knowing what already fits and should stay untouched, which gaps actually cause a problem they recognize, what not to build yet, and the smallest reversible first step you would take, including how to undo it. Then ask for a yes before you do it.
 
 If the current setup already works, say so. "You don't need to change anything" is a good result.
 
-Here is an invented example, for a two-person landscaping company with a messy workspace and one email bot:
+Here is an invented example, for a two-person landscaping company with a messy workspace and one email bot. It shows the tone and how concise the assessment can be. It is not a template to copy:
 
 > **What already fits.** Your Clients list and your task list both do their jobs, and your invoicing app is the right place for payments. I'd leave all three exactly as they are, and leave your email sorter running.
 >
@@ -79,9 +73,11 @@ Here is an invented example, for a two-person landscaping company with a messy w
 
 ## One small first step
 
+Start with the smallest reversible step that fits what the owner actually wants. Often that is one page for one job. If they ask for a minimal starter hierarchy, such as an HQ page plus a few area pages, that can be the first step instead. Don't add databases or other heavy structure unless it earns its keep and the owner wants it.
+
 A good first job comes around often, bothers the owner, is easy to check, and can end in a draft or a list. It uses only tools you can already reach. Don't start with a job that moves money, sends messages on its own, or would do real harm if it went wrong.
 
-For most owners the first step is one page about one job. If the owner explicitly asks for a minimal starter hierarchy, such as an HQ page plus a few area pages, that can be the first step instead. Don't create databases unless the owner agrees to a step that needs them. A simple outline is enough:
+When a single page is the step, a simple outline like this is often enough:
 
 ```markdown
 # [Name of the job]
@@ -105,7 +101,7 @@ For most owners the first step is one page about one job. If the owner explicitl
 
 A yes covers what you listed, and nothing else. Add beside what they already have. Don't rename, move, merge, or overwrite anything unless they said yes to that exact change. When you finish, say what you made and how to undo it.
 
-Then do the job once with the owner watching, fix the page where it was wrong, and use it for real a few times. Offer one next step, and only one. Stopping is fine, because each step is useful by itself.
+Then do the job once with the owner watching, fix the page where it was wrong, and use it for real a few times. Stopping is fine, because each step is useful by itself.
 
 ## Wait for an explicit yes
 

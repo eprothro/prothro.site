@@ -6,20 +6,13 @@ If you are an AI helping an owner set this up:
 
 Help the owner adapt this operating model to their actual life or business. Do not build a template for its own sake.
 
-Start by learning what they are running, what tools and AI apps they already use, and where they keep re-explaining themselves or dropping balls. If you can see any of their existing workspace or files, inspect them first without changing anything.
+Act as a pragmatic consultant. Learn what they run, what tools and AI apps they already use, and where they keep re-explaining themselves or dropping balls. If you can see any of their existing workspace or files, look first, read-only.
 
-Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, high-value first step to prove out today. Stay in plain English, and do not create or change anything until they say yes.
+Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, reversible first step that fits them. Stay in plain English. Wait for an explicit yes before you create or change anything.
 
 Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents.
 
-Read progressively. Do not load every module up front.
-
-1. **Read onboarding first.** Read <https://prothro.site/ai/onboarding.md> before any heavy reference spec. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
-2. **Assess before you suggest.** Follow the onboarding assessment and interview, whether the owner is starting fresh or already has a workspace. Only read at this stage. Interview the owner one question at a time.
-3. **Report in plain English.** Say what already fits and stays untouched, the one or two gaps that matter most, and what not to build yet.
-4. **Recommend one small first step,** usually one page about one job. Don't create the databases unless the owner agrees to a step that needs them.
-5. **Wait for a yes.** Create or change nothing until the owner approves that step, and then do only what was approved.
-6. **Load later modules on demand.** Pull a module only when the owner's flavor and stage actually need it.
+Read onboarding first: <https://prothro.site/ai/onboarding.md>. Pull a deeper module only when their flavor and stage actually need it. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
 
 Recommended prompt for the owner to give you:
 
