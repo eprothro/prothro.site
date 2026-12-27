@@ -1,8 +1,8 @@
 # Write it down once. Any AI can follow.
 
-Stop re-explaining yourself across AI apps, and stop starting over when a better tool arrives. Keep how your life or business runs in one plain-language place any AI can read and follow.
+A free playbook of simple patterns for organizing how your life or business runs—in your own Notion or Google Drive—so any AI you already use can read and follow it without you re-explaining yourself.
 
-Get started. Paste this into ChatGPT, Claude, or Grok. Your AI reads this site and walks you through setup.
+Paste into ChatGPT, Claude, or Grok — your AI reads these patterns and helps organize your own workspace.
 
 > Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.
 
