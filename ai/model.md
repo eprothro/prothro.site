@@ -75,19 +75,11 @@ Transcripts are Confidential by default. Recording laws differ by place, and in 
 
 **What you need:** an AI assistant that can read and write your Notion workspace (for example, Notion's built-in AI, or a chat assistant with a Notion connector), a password manager and a cloud drive. A first agent that drafts emails also needs access to your email, and to your calendar (for example, Google Calendar or Outlook) if it should check your availability or propose events. To capture meetings, you can add a recorder or a meeting-notes tool whenever you want (see "Meetings and transcripts"); none is needed to start. Check your Notion plan, because sharing a workspace between people and some built-in AI features may need a paid plan. Later, and only if you want it, you can add an assistant that runs tasks on a schedule.
 
-**What to give your AI:** all three Operating Model pages, as pages or as files. You don't need to read the other two. Your AI builds the structure in your own Notion workspace and works out how the three pages connect.
+**What to give your AI:** this one-line setup prompt.
 
-**Start with the prompt on [the overview page](https://prothro.site/ai/index.md).** It works whether you're starting fresh or already have a workspace. The AI looks at what you have, tells you what to leave alone, and suggests one small first step before it creates or changes anything. The first step can be as small as one page about one job. [Onboarding](https://prothro.site/ai/onboarding.md) tells the AI how.
+> Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.
 
-On this website, the three pages are [this one](https://prothro.site/ai/model.md), the [setup guide](https://prothro.site/ai/setup.md) and the first part of the [agent guide page](https://prothro.site/ai/agents.md). There are also [samples and best practices](https://prothro.site/ai/examples.md).
-
-The prompts below go further and ask for the full structure. Use one of them when you want that.
-
-**What to say:** choose the prompt that fits, and give it to your assistant together with the three pages.
-
-- **Business:** "Read the three Operating Model pages. Then interview me about how my business works today, and build the structure for me in my Notion by following the setup guide. Ask before you build anything."
-- **Household:** "Read the three Operating Model pages, especially the section on adapting the model to a household. Then interview me about how our household runs today, and build the structure for us in my Notion by following the setup guide. Ask before you build anything."
-- **Already running agents:** "Read the three Operating Model pages. Then list the agents, routines and instruction files that I already run, and show me how they map onto the model before you change anything. Follow the setup guide, and ask before you build anything."
+It works whether you're starting fresh or already have a workspace. The AI looks at what you have, tells you what to leave alone, and suggests one small first step before it creates or changes anything. The first step can be as small as one page about one job. [Onboarding](https://prothro.site/ai/onboarding.md) tells the AI how to run that first conversation.
 
 Expect one sitting for the first interview. It works well by voice; if your assistant can't reach Notion by voice, interview by voice and build by text. The assistant documents how things run today first, and then proposes one or two steps for an agent. To load documents quickly, photograph them and ask the assistant to fill in the page, after you check your AI provider's data-retention settings. Your first agent can run when you ask; no schedule is needed.
 

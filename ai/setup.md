@@ -21,7 +21,7 @@ Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page hold
 When the owner agrees to this step, tell them everything it adds, including any property it adds to a database they already have. Then:
 
 1. **Choose the home page.** Use the page the owner opens most as the home page, even if an older one is called Home. Link to area pages that live elsewhere. Don't move them.
-2. **Copy in the three Operating Model pages** (Step 3), and add a short map to the home page (Step 9). Add a page for the owner's own rules (Step 10) if they have any.
+2. **Add a short map to the home page** (Step 9). Add a page for the owner's own rules (Step 10) if they have any.
 3. **Create the core databases** (Step 5), with a People list if there isn't one to reuse, and Systems, Agents and Triggers if an agent does any of the work (Step 7). Relate the owner's task list to them only if an agent will add tasks to it.
 4. **Turn each page into records:**
 
@@ -37,6 +37,8 @@ When the owner agrees to this step, tell them everything it adds, including any 
 | A table of facts, if there is one | An entity database under its area page (Step 4) |
 
 5. **Retire the old page.** Check that the new records say everything the page said, and then ask the owner whether to move the page to the trash. The old page and the new procedure can share a name until then.
+
+Copy in the three Operating Model pages only in a full setup that the owner has explicitly approved (Step 3). A one-page or one-chain step does not copy those pages.
 
 Four points often come up here:
 
@@ -118,7 +120,7 @@ These are compact starting schemas to adapt, and the select options shown are ex
 | Procedures | Autonomy (select: Draft for approval, Act then inform, Read only); the page body holds Purpose, Systems of record, numbered Procedure steps and Guardrails | Creates: Fulfills (to Responsibilities); Performed by (to Positions); Depends on (to Systems); and, once a procedure needs them, Consulted and Informed (to Positions). Derived: Accountable position; Performing agent | Skills used (from Skills.Used by procedures); Triggers (from Triggers.Starts) |
 | Triggers | Type (select: Schedule, Email on arrival, On request, Other event); Schedule or event (text); Current implementation (text); Status adds the option Broken | Creates: Starts (to Procedures). Derived: Performing agent and Systems touched (rollups through Starts) | None |
 | Skills | When to use (text); Canonical text (URL); Implementations (text); Status is a select with the options Draft, Active and Retired | Creates: Used by procedures (to Procedures). Derived: Performing agents (rollup through Used by procedures) | None |
-| Tasks (the workspace's existing database, or a new one at the top level if there is none) | Keep the existing properties; a new database has Name, Status (Not started, In progress, Done) and Due date | Creates: a relation to Agents or to Positions (for example, Raised by agent) and, in a project-based business, a relation to Jobs | A reverse on Agents or Positions, and on Jobs |
+| Tasks (the workspace's existing database, or a new one at the top level if there is none) | An existing task list keeps its own statuses and other properties. A new solo or starter list can use Name, Status (Not started, In progress, Done) and Due date. Growing teams adopt the full lifecycle set: New, Backlog, Ready, In progress, In review, Blocked, Done, Archived. | Creates: a relation to Agents or to Positions (for example, Raised by agent) and, in a project-based business, a relation to Jobs | A reverse on Agents or Positions, and on Jobs |
 
 **Derived values are best-effort.** A formula can read a property of a related page directly (for example, prop("Reports to").map(current.prop("Name"))), so most derived values need no helper rollup. If Notion does not let a formula read a value that passes through two relations, add a helper rollup or formula on the database in between. If a formula can't be built or fails (for example, because it refers back to itself), leave the property out and have the agent follow the chain by reading Reports to, Position and Performed by. Record that choice on the workspace's own rules page.
 
@@ -204,7 +206,7 @@ Work through [Onboarding](https://prothro.site/ai/onboarding.md) and get the own
 
 - **One page:** none of the databases. Write the page and stop. The steps below are for later.
 - **One chain:** the steps named under [Move from one page to one chain](#move-from-one-page-to-one-chain), creating only the pages, databases and rows that this work needs.
-- **Full setup:** all of the steps, in order.
+- **Full setup:** all of the steps, in order, including copying in the three Operating Model pages. Do this only when the owner has explicitly approved a full setup.
 
 Steps 5 and 7 give the order for creating relations, and don't repeat every property. Take the full list of properties and options for each database from [Starting schemas](#starting-schemas).
 

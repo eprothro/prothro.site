@@ -292,7 +292,7 @@ Writing at the right altitude slows the pile-up. Once a week, compare what's wri
 
 You don't have to pick only one, and the one you already use is a fine place to start. Whichever you use, keep the rules in Notion and give each tool a short pointer to them. A change is then made once, and a new tool starts from the same pages.
 
-### What it costs — and how to start for $0
+### What it costs and how to start for $0
 
 Most of the benefit comes from pairing one readable brain with the best tools at the edges (Notion, Grok, Claude, Google), not from putting everything inside one vendor's AI, and you can test the whole pattern for $0 before you commit to a new tool or pay for anything.
 

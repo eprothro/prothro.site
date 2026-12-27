@@ -233,13 +233,32 @@ a:hover {
     flex-wrap: nowrap;
     justify-content: space-between;
     gap: 0.04rem;
-    overflow: visible;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
   }
 
   .site-nav a {
     min-height: 2.2rem;
     padding: 0.28rem 0.28rem;
     font-size: 0.72rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-head-inner {
+    padding-inline: 0.35rem;
+  }
+
+  .site-nav {
+    gap: 0;
+  }
+
+  .site-nav a {
+    padding: 0.24rem 0.14rem;
+    font-size: 0.64rem;
   }
 }
 

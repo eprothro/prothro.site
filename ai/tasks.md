@@ -6,9 +6,11 @@
 >
 > Load this page when the owner says something like "let's add task management" or "let's set up a team workspace". Finish [onboarding](https://prothro.site/ai/onboarding.md) first. Create or change nothing until the owner says yes.
 
-Last reviewed: December 27, 2026
+Last reviewed: December 26, 2026
 
 This page is the on-demand playbook for projects, tasks, and meetings. It is written for an owner or helper, and for the AI they ask to add this layer. Names and examples are generic. Replace them with the owner's own.
+
+**Start small.** If you are helping a team that already keeps separate to-do lists, work incrementally. Keep the existing lists untouched at first. Align on one shared Tasks list and one status set as the first step. Add Projects, Meetings, templates, and HQ governance only when the team is ready.
 
 The core brain can live in Notion, Google Drive, or another shared workspace. Notion is the worked reference in several places below. The same ideas apply if the records sit in Sheets, Docs, or another tool both people and AI can read.
 
@@ -98,6 +100,8 @@ Use one set of statuses for the whole brain. Don't invent competing per-departme
 **Projects:** `New`, `Ready`, `In progress`, `Paused`, `Done`, `Cancelled`.
 
 **Tasks:** `New`, `Backlog`, `Ready`, `In progress`, `In review`, `Blocked`, `Done`, `Archived`.
+
+An existing task list keeps its own statuses. A solo or starter list can use a 3-state subset: `Not started`, `In progress`, `Done`. Growing teams adopt the full lifecycle set above.
 
 Once the schema is stable, **lock the database** so contributors can add and update records without casually altering properties, views, filters, or sorts. In Notion, that is the Lock database feature. In another tool, use whatever equivalent keeps the structure from drifting. Unlock only for intentional schema changes.
 
