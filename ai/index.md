@@ -14,8 +14,8 @@ Think of that place as one core brain in the middle. It holds your rules, proced
 flowchart TB
   A["Your existing AI<br>used as it is"] --- B(("Core brain<br>rules, procedures, roles, facts"))
   D["Docs, Sheets, Slides<br>printables and forms"] --- B
-  B --- G["Grok Bot<br>automation, email and SMS"]
-  B --- C["Claude<br>analysis and charts"]
+  B -.- G["Grok Bot<br>automation, email and SMS"]
+  B -.- C["Claude<br>analysis and charts"]
   B -.- N["Whatever comes next<br>same brain, new tool"]
 ```
 
@@ -27,7 +27,7 @@ flowchart TB
 - **Claude.** Useful for analyzing data and turning it into charts.
 - **Whatever comes next.** When a better AI tool shows up in six months, you plug it into the same brain and don't start over.
 
-These are examples, and you don't need all of them. One AI is enough to start. It helps to pick tools that can update their own setup from the brain, so you aren't copying every change into each one by hand ([how the main options compare](https://prothro.site/ai/examples.md#choose-the-ai-tools-at-the-edges)).
+These are examples, and you don't need all of them. One AI is enough to start. If you already use an AI and Google Workspace, you don't need a single new app—just these conventions to make what you already have more effective; add other tools only when a job calls for them. It helps to pick tools that can update their own setup from the brain, so you aren't copying every change into each one by hand ([how the main options compare](https://prothro.site/ai/examples.md#choose-the-ai-tools-at-the-edges)).
 
 ### Where the brain lives
 
