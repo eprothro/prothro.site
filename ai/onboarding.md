@@ -81,7 +81,7 @@ Here is an invented example, for a two-person landscaping company with a messy w
 
 A good first job comes around often, bothers the owner, is easy to check, and can end in a draft or a list. It uses only tools you can already reach. Don't start with a job that moves money, sends messages on its own, or would do real harm if it went wrong.
 
-For most owners the first step is one page about one job. Don't create databases unless the owner agrees to a step that needs them. A simple outline is enough:
+For most owners the first step is one page about one job. If the owner explicitly asks for a minimal starter hierarchy, such as an HQ page plus a few area pages, that can be the first step instead. Don't create databases unless the owner agrees to a step that needs them. A simple outline is enough:
 
 ```markdown
 # [Name of the job]
@@ -111,8 +111,8 @@ Then do the job once with the owner watching, fix the page where it was wrong, a
 
 Create or change nothing until the owner says yes to that step, and then do only what was approved. After the assessment, load another module only when their flavor and stage actually need it:
 
-- [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) when they want task, project, or meeting management, or a team workspace.
-- [Operating model](https://prothro.site/ai/model.md) when you are designing roles, responsibilities, procedures, triggers, and accountability.
+- [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) when they want task, project, or meeting management, or to lay out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos.
+- [Operating model](https://prothro.site/ai/model.md) when you are designing roles, responsibilities, procedures, triggers, and accountability, or how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent guide](https://prothro.site/ai/agents.md) when you are connecting AI agents or setting standing agent rules.
 - [Setup guide](https://prothro.site/ai/setup.md) when you are building or auditing the full Notion database schemas and relations.
 - [Samples and best practices](https://prothro.site/ai/examples.md) for worked examples, the voice-interview pattern, anti-entropy practices, or $0 starter details.
