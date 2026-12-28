@@ -1801,6 +1801,7 @@ dl {
 .prose .guide-visual,
 .prose .handoff,
 .prose .later-split,
+.prose .optional-fold,
 .prose hr {
   max-width: none;
 }
@@ -2921,6 +2922,112 @@ details pre {
   text-transform: uppercase;
 }
 
+.meeting-ask {
+  margin-top: 0.85rem;
+  padding: 0.1rem 0 0.1rem 0.95rem;
+  border-left: 2px solid var(--gold);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(1.14rem, 1.04rem + 0.45vw, 1.32rem);
+  font-weight: 560;
+  letter-spacing: -0.025em;
+  line-height: 1.35;
+}
+
+.prose h2 + .meeting-ask {
+  margin-top: 1.05rem;
+}
+
+.meeting-ask + .meeting-ask {
+  margin-top: 0.7rem;
+}
+
+.meeting-ask + p {
+  margin-top: 1.2rem;
+}
+
+.optional-fold {
+  margin-top: 2.6rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--rule-strong);
+  font-size: inherit;
+}
+
+.optional-fold > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "kicker action"
+    "title action";
+  gap: 0.28rem 0.85rem;
+  align-items: start;
+  cursor: pointer;
+  list-style: none;
+  padding: 0.15rem 0 0.2rem;
+  color: var(--ink);
+}
+
+.optional-fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.optional-fold > summary::marker {
+  content: "";
+}
+
+.optional-fold .optional-kicker {
+  grid-area: kicker;
+  margin: 0;
+}
+
+.optional-fold > summary h2 {
+  grid-area: title;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: clamp(1.55rem, 1.3rem + 0.9vw, 1.95rem);
+}
+
+.optional-fold > summary::after {
+  content: "Open";
+  grid-area: action;
+  align-self: center;
+  color: var(--ink-faint);
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+.optional-fold[open] > summary::after {
+  content: "Hide";
+}
+
+.optional-fold > summary:hover::after,
+.optional-fold > summary:focus-visible::after {
+  color: var(--ink);
+}
+
+.optional-fold > :not(summary) {
+  max-width: var(--prose);
+}
+
+.optional-fold > .table-wrap {
+  max-width: none;
+}
+
+.optional-fold[open] > :nth-child(2) {
+  margin-top: 0.95rem;
+}
+
+.toc-optional-subs {
+  display: none;
+}
+
+.layout:has(.optional-fold[open]) .toc-optional-subs {
+  display: block;
+}
+
 .for-teams {
   display: inline-block;
   margin: 0 0 0.45rem;
@@ -3134,8 +3241,13 @@ details pre {
 }
 
 @media print {
-  .sample-fold > summary::after {
+  .sample-fold > summary::after,
+  .optional-fold > summary::after {
     display: none;
+  }
+
+  .optional-fold > :not(summary) {
+    display: block;
   }
 
   .site-head,
