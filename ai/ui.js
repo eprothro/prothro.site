@@ -130,22 +130,75 @@
   }
 
   var shells = document.querySelectorAll("details.toc-shell");
-  if (!shells.length) return;
-
   var desktop = window.matchMedia("(min-width: 64rem)");
 
-  function sync() {
+  function syncToc() {
     shells.forEach(function (shell) {
       if (desktop.matches) shell.open = true;
     });
   }
 
-  if (!desktop.matches) {
-    shells.forEach(function (shell) {
-      shell.open = false;
-    });
+  if (shells.length) {
+    if (!desktop.matches) {
+      shells.forEach(function (shell) {
+        shell.open = false;
+      });
+    }
+    if (desktop.addEventListener) desktop.addEventListener("change", syncToc);
+    else desktop.addListener(syncToc);
   }
 
-  if (desktop.addEventListener) desktop.addEventListener("change", sync);
-  else desktop.addListener(sync);
+  var folds = document.querySelectorAll("details.sample-fold");
+  if (!folds.length) return;
+
+  function foldFor(node) {
+    while (node && node !== document.body) {
+      if (node.matches && node.matches("details.sample-fold")) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+
+  function openFoldForHash() {
+    var id = (location.hash || "").replace(/^#/, "");
+    if (!id) return;
+    var target = document.getElementById(id);
+    if (!target) return;
+    var fold = foldFor(target);
+    if (fold) fold.open = true;
+  }
+
+  function syncFolds() {
+    folds.forEach(function (fold) {
+      fold.open = desktop.matches;
+    });
+    if (!desktop.matches) openFoldForHash();
+  }
+
+  function keepDesktopOpen(event) {
+    if (desktop.matches) event.currentTarget.open = true;
+  }
+
+  syncFolds();
+  folds.forEach(function (fold) {
+    fold.addEventListener("toggle", keepDesktopOpen);
+  });
+
+  if (desktop.addEventListener) desktop.addEventListener("change", syncFolds);
+  else desktop.addListener(syncFolds);
+
+  window.addEventListener("hashchange", openFoldForHash);
+  window.addEventListener("beforeprint", function () {
+    folds.forEach(function (fold) {
+      fold.open = true;
+    });
+  });
+  document.addEventListener("click", function (event) {
+    var link = event.target.closest && event.target.closest('a[href^="#"]');
+    if (!link) return;
+    var id = (link.getAttribute("href") || "").replace(/^#/, "");
+    var target = id ? document.getElementById(id) : null;
+    var fold = target ? foldFor(target) : null;
+    if (fold) fold.open = true;
+  });
 })();

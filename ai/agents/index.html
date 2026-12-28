@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-9">
-<script src="/ai/ui.js?v=20261228-9" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-11">
+<script src="/ai/ui.js?v=20261228-11" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -54,7 +54,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <header class="page-head">
   <div class="wrap">
     <h1>Agents</h1>
-    <p class="deck">How work is owned: the agency ladder, hard safety boundaries, real position names, and the scaling layer for several cooperating agents.</p>
+    <p class="deck">You stay in charge. Here is how much an AI does on its own, and what it may never do.</p>
     <p class="meta"><span>Last reviewed: December 28, 2026</span></p>
     <p class="spec-link">For your AI: <a href="/ai/agents.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
@@ -71,17 +71,15 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><a href="#private-data">Private data</a></li>
 <li><a href="#real-position-names">Real position names</a></li>
 <li><a href="#the-front-door-and-the-specialists">The front door and the specialists</a></li>
-<li><a href="#two-tier-comms">Two-tier comms</a></li>
+<li><a href="#two-tier-comms">How notes reach you</a></li>
 <li><a href="#the-operations-automation-role">The Operations / Automation role</a></li>
 <li><a href="#when-unowned-work-needs-a-new-role">When unowned work needs a new role</a></li>
 </ul>
 </nav>
 </details>
 <article class="prose">
-<p>This page is for people. It explains how work is owned once an AI is helping. One AI reading one Shared Brain is enough to start. The front door, specialist routing, and two-tier comms are the scaling layer for later, when several agents cooperate. Your AI reads the full agent spec, including starter skills and standing operating policies.</p>
 <h2 id="one-ai-is-enough-to-start">One AI is enough to start</h2>
 <p>The Shared Brain holds the rules, procedures, roles and facts. The AI you already use reads that place and writes back what changed. You stay accountable. By default the AI prepares drafts and you approve them. You can loosen that later, one procedure at a time, on your Operating policies page.</p>
-<p>Hard safety boundaries stay separate from helpful conventions. Secrets stay in a password manager. There are no unapproved deletes, no unapproved spending, and no unapproved external sends or public leaks of confidential data.</p>
 <h2 id="the-agency-ladder">The agency ladder</h2>
 <p>A self-directed owner finds the work, decides what matters, drives it to done, and keeps the records current. Asking for a nudge is fine. Handing the problem to someone else is not.</p>
 <div aria-label="Table: The agency ladder" class="table-wrap cols-2 ladder" role="region" tabindex="0"><table>
@@ -126,23 +124,44 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </ul>
 <p>If a data type is unclear, it is treated at the higher level. Meeting recordings and transcripts are confidential. Judgment about a contractor, client or teacher stays in the private workspace.</p>
 <h2 id="real-position-names">Real position names</h2>
-<p>An agent holds a real, domain-aware position: Records Manager, Finance Manager, House Manager, Compliance Coordinator. The short name can be a plain noun for the work, such as Records or Scheduling. Fun or persona names do not scale, because agents route by name. Generic labels such as Helper or Bot 1 hide who owns the work.</p>
-<p>In messages to anyone outside its own chat, an agent signs so a recipient can see that an AI wrote it. Procedures still refer to positions, not to persona names.</p>
+<p>An agent holds a real position, such as Records Manager or Compliance Coordinator. The short name can be a plain noun for the work, such as Records or Scheduling. Fun names do not scale, because agents route by name.</p>
+<p>In messages to anyone outside its own chat, an agent signs so a recipient can see that an AI wrote it. Procedures still refer to positions, not to nicknames.</p>
+<p class="later-split">Later: several agents working together</p>
 <h2 id="the-front-door-and-the-specialists">The front door and the specialists</h2>
-<p>This is the multi-agent scaling layer. A single AI reading one workspace does not need it. Use it when you grow into several cooperating agents, for example on a multi-agent platform such as Grok Bot. The rules themselves stay tool-agnostic.</p>
-<p>The organization runs on RACI: the right positions do the right things across every domain. Once you have more than one specialist, one generalist assistant holds your main everyday channel and acts as the front door. You talk to one place. The front door knows who owns what.</p>
+<p>This is the later layer for several cooperating agents. A single AI reading one workspace does not need it. Use it when you grow into several agents, for example on a platform such as Grok Bot. The rules themselves stay the same whichever tool you use.</p>
+<p>The right positions do the right things across every area. Once you have more than one specialist, one generalist assistant holds your main everyday channel and acts as the front door. You talk to one place. The front door knows who owns what.</p>
 <p><strong>Inbound.</strong> The front door consults the owning specialists on plans and delegates execution to them. That covers domain work and structural changes, such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off.</p>
-<p>Each specialist's always-loaded instructions carry a short list of the outcomes it owns, and the routing contract: consult or hand off work outside its area, and send owner-facing recommendations through the front door. The full procedure still lives in the workspace.</p>
-<h2 id="two-tier-comms">Two-tier comms</h2>
-<p>The contract runs in both directions. A specialist's own workspace or chat is its working desk and record. It may keep full audit notes, check details and status logs there, with no assumption that you will see or answer them.</p>
-<p>The front door is the escalation path to you. Anything that needs your attention, decision or action goes to the front door as a concise brief. The front door decides if, when and how to surface it, distilled to what actually needs an answer. You hear what needs a decision, not a pile of background notes.</p>
+<p>Each specialist keeps a short list of the outcomes it owns in the instructions it always has in view, plus the handoff rule: consult or pass on work outside its area, and send recommendations for you through the front door. The full procedure still lives in the workspace.</p>
+<h2 id="two-tier-comms">How notes reach you</h2>
+<p>A specialist's own workspace or chat is its working desk and record. It may keep full notes, check details and status logs there, with no assumption that you will see or answer them.</p>
+<figure class="guide-visual comms-visual">
+  <div class="comms-board" role="img" aria-labelledby="comms-visual-title comms-visual-desc">
+    <p class="sr-only" id="comms-visual-title">How a specialist's notes reach you</p>
+    <p class="sr-only" id="comms-visual-desc">The specialist's working desk keeps full notes that are not assumed seen. The front door decides if, when and how to surface something. You see only what needs your decision.</p>
+    <div class="comms-node">
+      <strong>Specialist's working desk</strong>
+      <span>full notes, not assumed seen</span>
+    </div>
+    <span class="comms-arrow" aria-hidden="true"></span>
+    <div class="comms-node comms-door">
+      <strong>Front door</strong>
+      <span>decides if, when and how</span>
+    </div>
+    <span class="comms-arrow" aria-hidden="true"></span>
+    <div class="comms-node">
+      <strong>You</strong>
+      <span>only what needs your decision</span>
+    </div>
+  </div>
+</figure>
+<p>The front door is the path to you. Anything that needs your attention, decision or action goes there as a concise brief. The front door decides if, when and how to surface it. You hear what needs a decision, not a pile of background notes.</p>
 <h2 id="the-operations-automation-role">The Operations / Automation role</h2>
-<p>The Operations / Automation role, or position, is your own IT guy. It owns keeping the operating system healthy and current. The weekly or periodic anti-entropy audit is one of its procedures. The audit itself is not "the IT guy."</p>
-<p>In a multi-agent front end such as Grok Bot, a dedicated specialist can staff that role. In a single-AI setup, your one AI wears that role when it runs the audit procedure.</p>
-<p>During each audit, the agent or person in this role compares what is written with what is actually running, prunes bloat, and reads <a href="/ai/changelog.md">/ai/changelog.md</a>. It evaluates new architectural recommendations against your actual setup. High-confidence, low-risk improvements that your autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in its own workspace. Lower-confidence or consequential questions go to the front door as a concise brief in plain language, or to you directly when one AI is wearing the role.</p>
-<p>The household sample and the weekly-audit practice on <a href="/ai/examples/#run-a-weekly-anti-entropy-audit">Samples</a> show one way to run this.</p>
+<p>The Operations / Automation role, or position, is your own IT guy. It owns keeping the operating system healthy and current. The weekly check that keeps the setup from getting heavier is one of its procedures. The role is the seat; the weekly check is one job that seat does.</p>
+<p>In a setup with several agents, a dedicated specialist can staff that role. With one AI, that same AI wears the role when it runs the check.</p>
+<p>The household sample on <a href="/ai/examples/#weekly-audit">Samples</a> shows the weekly audit in full.</p>
 <h2 id="when-unowned-work-needs-a-new-role">When unowned work needs a new role</h2>
 <p>When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed. It consults the position that owns operations and automation, together with the relevant domain owners, to design it. Nothing is created or changed until you say yes.</p>
+<p class="handoff">Next: <a href="/ai/examples/">Samples</a>, which shows one household's choices and three jobs traced from start to finish.</p>
 </article>
 </div>
 <div class="wrap">
