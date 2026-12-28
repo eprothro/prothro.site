@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-8">
-<script src="/ai/ui.js?v=20261228-8" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-9">
+<script src="/ai/ui.js?v=20261228-9" defer></script>
 <script src="/ai/copy.js?v=20261227-3" defer></script>
 </head>
 <body>
@@ -106,38 +106,46 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       </div>
       <figcaption>Your AI toolbox: start with one, pull out others when you need them.</figcaption>
     </figure>
-    <div class="edges">
-      <h3>What goes at the edges</h3>
-      <ul class="spokes">
-        <li><strong>Your current AI (like ChatGPT)</strong> <span>Easy to use, and already on hand. Keep using whatever AI you already chat with. Once it can read the Shared Brain, it looks there first, so you aren't explaining yourself again in every chat.</span></li>
-        <li><strong>Claude</strong> <span>Useful for visuals, data analysis, and charts, when a job needs that kind of work.</span></li>
-        <li><strong>Grok Bot</strong> <span>Useful for automation, recurring jobs, and email and SMS, when you want a job to keep running without starting from scratch each time.</span></li>
-        <li><strong>Docs &amp; Sheets</strong> <span>Optional. Handy for printable checklists and shareable files, when a specific job calls for something you can print, fill in, or send.</span></li>
-        <li><strong>Whatever comes next</strong> <span>Optional. When a better tool shows up later, you plug it into the same brain and don't start over.</span></li>
-      </ul>
-      <p>These are examples, and you don't need all of them. The AI you already use, plus Google Drive or Notion, is enough to start. Add another tool only when a job actually calls for it. It helps to pick tools that can update themselves from the brain, so you aren't copying every change by hand (<a href="/ai/examples/#choose-the-ai-tools-at-the-edges">how the main options compare</a>).</p>
-    </div>
-    <div class="brain-home">
-      <h3>Where the brain lives</h3>
-      <p>This setup keeps it in Notion or Google Drive, places for pages, notes and lists that both you and an AI can read and edit. If you haven't used them before, that's fine. Your AI writes and updates the pages as you talk through changes, and you can always open and read or edit them yourself.</p>
-      <p>You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive with one plain doc for one job, or with Notion Free, and migrate later when it's worth it. Organized folders and separate Sheets come later, once you outgrow one doc (<a href="/ai/examples/#what-it-costs-and-how-to-start-for-0">what it costs and how to start for $0</a>).</p>
+    <div class="hub-note">
+      <p>Start for $0 with one plain doc in Google Drive or Notion Free (<a href="/ai/examples/#what-it-costs-and-how-to-start-for-0">what it costs and how to start for $0</a>).</p>
+      <p>Add or swap tools later without starting over (<a href="/ai/examples/#choose-the-ai-tools-at-the-edges">how the main options compare</a>).</p>
     </div>
   </div>
+</section>
+<section class="wrap band" aria-labelledby="control">
+  <h2 id="control">What your AI does, and what you still control</h2>
+  <div class="control">
+    <div>
+      <h3>Your AI</h3>
+      <ul>
+        <li>Interviews you</li>
+        <li>Builds and updates pages</li>
+        <li>Drafts work</li>
+      </ul>
+    </div>
+    <div>
+      <h3>You</h3>
+      <ul>
+        <li>Approve before anything is created, changed, sent, or spent</li>
+      </ul>
+    </div>
+  </div>
+  <p class="more"><a href="/ai/onboarding/#report-in-plain-english">See what your AI's first answer looks like</a></p>
 </section>
 <section class="wrap band" aria-labelledby="ideas">
   <h2 id="ideas">Three big ideas</h2>
   <ol class="ideas">
     <li>
       <h3>One Shared Brain</h3>
-      <p>Keep how your life or business runs in one place you and any AI can read: your Notion or Google Drive. The AI apps will keep changing. What you write down stays yours, so you stop explaining yourself again in every chat.</p>
+      <p>Keep how your life or business runs in one place you and any AI can read. What you write down stays yours, so you stop explaining yourself in every chat.</p>
     </li>
     <li>
       <h3>Right tool for the job, no lock-in</h3>
-      <p>Start with the AI you already use. Add Claude, Grok Bot, Docs and Sheets, or whatever comes next only when a job actually needs it. Your pages stay in the Shared Brain, so switching tools does not mean starting over.</p>
+      <p>Start with the AI you already use, and add another only when a job actually needs it. Your pages stay put, so switching tools does not mean starting over.</p>
     </li>
     <li>
       <h3>Start small, add as needed</h3>
-      <p>Write down one job that keeps coming back. Use it for real, tell your AI what felt off, then add the next piece when you are ready. You do not have to set up everything at once.</p>
+      <p>Write down one job that keeps coming back, then use it for real. Tell your AI what felt off, and add the next piece when you are ready.</p>
     </li>
   </ol>
 </section>
@@ -145,71 +153,26 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
   <h2 id="questions">Fair questions</h2>
   <div class="faq">
     <div>
-      <h3>What if a better AI comes out in six months?</h3>
-      <p>One probably will. You connect it to your Notion, and it reads the same pages the old one did. Your rules, procedures and decisions are all there, so you don't start over. A few things do belong to the old app, such as its schedules and connections, and those you set up again. Most of your effort goes into your own pages, so it keeps adding up whichever AI you use.</p>
+      <h3>Do I have to throw out my Notion, spreadsheets, or tools?</h3>
+      <p>No. Your pages, spreadsheets, and apps stay where they are. The AI looks at what you have and suggests what to add. Nothing is moved or renamed unless you agree.</p>
     </div>
     <div>
       <h3>What happens when it gets something wrong?</h3>
-      <p>It will sometimes. By default the AI prepares drafts and you approve them, so you can catch a mistake before it goes out. Tell your AI what was off—it updates the page for you so it gets it right next time (and you can always open and edit the page yourself too).</p>
-    </div>
-    <div>
-      <h3>Why not just use a chat?</h3>
-      <p>For a one-off question, a chat is fine. For a job that comes back every week, you often end up explaining it again. When the steps, preferences and past decisions are on a page, the AI can read them before it starts, and so can anyone else who helps.</p>
-    </div>
-    <div>
-      <h3>Do I have to throw out my Notion, spreadsheets or tools?</h3>
-      <p>No. Your pages, spreadsheets and apps stay where they are. The AI looks at what you have and suggests what to add. Nothing is moved or renamed unless you agree to it.</p>
-    </div>
-    <div>
-      <h3>What if I already run AI agents or automations?</h3>
-      <p>They can keep running. The AI notes what each one does, what already fits and what's missing. You can bring them in later, one at a time.</p>
+      <p>It will sometimes. By default it drafts and you approve, so you can catch a mistake before it goes out. Tell your AI what was off, and it updates the page so it gets it right next time.</p>
     </div>
     <div>
       <h3>How small can the first step be?</h3>
-      <p>One page about one job. Say you keep forgetting to follow up on quotes. The AI asks how you do it today and writes that down. Next time you ask, it reads the page and drafts the follow-ups for you to send. You don't need any databases or schedules for that.</p>
+      <p>One page about one job. Your AI asks how you do it today, writes that down, and next time drafts the work for you to send. You do not need databases or schedules for that.</p>
     </div>
     <div>
-      <h3>What does my AI do, and what do I still control?</h3>
-      <div class="control">
-        <div>
-          <h4>Your AI</h4>
-          <ul>
-            <li>Interviews you, by voice or chat, and asks for what it needs</li>
-            <li>Builds and updates the pages for you</li>
-            <li>Drafts work for your approval, then reports back</li>
-          </ul>
-        </div>
-        <div>
-          <h4>You</h4>
-          <ul>
-            <li>Say yes before anything is created or changed</li>
-            <li>Approve what gets sent, until you choose to loosen that</li>
-            <li>Approve every payment, and anything shared outside</li>
-          </ul>
-        </div>
-      </div>
+      <h3>What if I outgrow one AI later (or already run automations)?</h3>
+      <p>One AI is enough to start. If you later add specialists, or already run automations, they can keep going. The <a href="/ai/agents/">Agents</a> page covers that later path in plain English.</p>
     </div>
   </div>
-  <p class="more"><a href="/ai/onboarding/#report-in-plain-english">See what your AI's first answer looks like</a></p>
-</section>
-<section class="wrap band" aria-labelledby="later">
-  <div class="band-head">
-    <h2 id="later">If you later add specialists</h2>
-    <p>One AI reading one Shared Brain is enough to start. If you later grow into several cooperating agents, the Agents page covers the scaling layer: RACI and front-door routing, two-tier comms, and the Operations / Automation role that keeps the operating system healthy.</p>
-  </div>
-</section>
-<section class="wrap band" aria-labelledby="need">
-  <h2 id="need">What you need to start</h2>
-  <ul class="needs">
-    <li><strong>An AI assistant that can read and edit Notion or Google Drive</strong> <span>Notion's built-in AI, or a chat assistant that can open Notion or Drive.</span></li>
-    <li><strong>A Notion workspace, or Google Drive to start</strong> <span>The Notion workspace you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing it with others may need a paid plan.</span></li>
-    <li><strong>A password manager</strong> <span>Passwords, codes and full account numbers stay here and never go in Notion.</span></li>
-    <li><strong>A cloud drive</strong> <span>Scans and working files stay here, and Notion links to them.</span></li>
-  </ul>
 </section>
 <section class="wrap band" aria-labelledby="explore">
   <div class="band-head">
-    <h2 id="explore">The other pages</h2>
+    <h2 id="explore">Keep reading</h2>
     <p>Get Started is the first page to read. The rest are here when you want how it works, tasks, agents, samples, or a later growth path.</p>
   </div>
   <ul class="cards">
@@ -244,26 +207,6 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <p>A short, dated note of playbook changes and why they matter if you are using it.</p>
     </li>
   </ul>
-</section>
-<section class="wrap band" aria-labelledby="fit">
-  <div class="band-head">
-    <h2 id="fit">How a job is filed</h2>
-    <p>You don't have to learn these words. Your AI uses them so that every job has someone responsible, a set of steps, and something that starts it. Trace any job upward and you reach a person.</p>
-  </div>
-  <ol class="ideas">
-    <li>
-      <h3>A real seat owns the work</h3>
-      <p>A bookkeeper, an estimator, a house manager. Each seat has a small, clear set of duties and answers to a person. Generic labels such as Helper or Bot 1 hide who owns the work.</p>
-    </li>
-    <li>
-      <h3>The steps stay apart from the start</h3>
-      <p>How a job is done lives with the procedure. When it runs, on request or on a schedule, can change without rewriting the steps, and so can which AI does it.</p>
-    </li>
-    <li>
-      <h3>See one job traced through</h3>
-      <p>The <a href="/ai/model/">How It Works</a> page explains the model. The <a href="/ai/examples/#chain-1-a-subcontractor-insurance-check-small-business">subcontractor insurance check</a> walks one job from the area it belongs to, through the seat that owns it, to the steps and what starts them.</p>
-    </li>
-  </ol>
 </section>
 </main>
 <footer class="site-foot">
