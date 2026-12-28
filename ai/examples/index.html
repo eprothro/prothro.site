@@ -109,7 +109,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><strong>Area: Administration.</strong> Contracts, insurance, licenses, and compliance. The builder holds the Owner position and heads every area. The companies list, one page per subcontractor or vendor, lives under Administration. Jobs live under the area that runs the work, such as Construction.</li>
 <li><strong>Seat: Compliance Coordinator.</strong> Held by the Compliance agent. It reports to Owner. The builder stays accountable, because accountability always traces up to a person.</li>
 <li><strong>Outcome.</strong> Every subcontractor on an active job has a current certificate of insurance on file. An uninsured subcontractor exposes the business to claims and can delay a draw. Done looks like this: before coverage lapses, the owner has a drafted request to that company, and no one starts work without coverage on file.</li>
-<li><strong>Steps.</strong> List the companies on active jobs. Read each company’s insurance expiration. For any that expire within 30 days, or are missing, draft a request to the company’s contact. Create a task for each gap, related to the job. Report the results. Send nothing without approval. Until the agent performs the check, the Owner position does it by hand. Once the agent does it, it prepares drafts for approval.</li>
+<li><strong>Steps.</strong> List the companies on active jobs. Read each company’s insurance expiration. For any that expire within 30 days, or are missing, draft a request to the company’s contact. Create a task for each gap, related to the job. Report the results. Send nothing without approval. Until the agent performs the check, the Owner position does it by hand. Once the agent does it, it makes recommendations and waits for the owner's approval.</li>
 <li><strong>What starts it.</strong> The owner asks, “run the insurance check.” Once the owner trusts the output, it can also run every Monday at 7:00 AM. Changing when it runs does not rewrite the steps.</li>
 </ol>
 <p>The outcome names no tool. Another person or AI could follow the steps cold. The facts live on the companies and jobs pages.</p>
@@ -138,7 +138,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <h3 id="start-small">Start small</h3>
 <ul>
 <li>Document how things work today before automating anything. Writing it down changes nothing about how the work gets done.</li>
-<li>Hand one or two steps to an AI first, as drafts you approve, and run them on request. Add a schedule only once you trust the output.</li>
+<li>Hand one or two steps to an AI first, with the AI making recommendations for you to approve, and run them on request. Add a schedule only once you trust the output.</li>
 <li>Build only the records the first procedure touches. Keep the area, the role, and the outcome even when there is only one of each, so the setup can grow without being rebuilt.</li>
 </ul>
 <h3 id="keep-platform-mechanics-out-of-procedures">Keep tool settings out of the steps</h3>
@@ -176,13 +176,13 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </tr>
 <tr>
 <td><strong>Claude</strong></td>
-<td data-label="Good for">Analyzing data, making charts, reasoning through complicated questions, and writing clearly. It connects to Notion, and can run scheduled tasks on paid plans.</td>
+<td data-label="Good for">Analyzing data, making charts, reasoning through complicated questions, and writing clearly. It connects to Notion and Google Docs and Sheets, and can run scheduled tasks on paid plans.</td>
 <td data-label="Watch for">Project instructions have usually needed more upkeep by hand. Keep them to a short pointer to the brain.</td>
 </tr>
 <tr>
 <td><strong>ChatGPT</strong></td>
 <td data-label="Good for">General chat and voice. Many people already know it, so it is a good place to start if it is what you use. It can connect to Notion and run scheduled tasks.</td>
-<td data-label="Watch for">You edit a project’s instructions by hand, so they easily become a silo. If you have no live connector, see <a href="/ai/onboarding/#day-2-without-a-connector">picking up again in a fresh chat</a>.</td>
+<td data-label="Watch for">You edit a project’s instructions by hand, so they easily become a silo. Whether it can edit your Google Drive or Notion depends on your plan and connection.</td>
 </tr>
 <tr>
 <td><strong>Notion AI</strong></td>
@@ -191,7 +191,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </tr>
 </tbody>
 </table></div>
-<p>You do not have to pick only one, and the one you already use is a fine place to start. Keep the rules in the Shared Brain and give each tool a short pointer to them.</p>
+<p>You do not have to pick only one, and the one you already use is a fine place to start, as long as it can read and edit your Google Drive or Notion. Keep the rules in the Shared Brain and give each tool a short pointer to them.</p>
 <h3 id="what-it-costs-and-how-to-start-for-0">What it costs, and a $0 start</h3>
 <p>Most of the benefit comes from pairing one readable brain with the tools you already use. You can test the whole pattern for $0 before you commit to a new tool or pay for anything.</p>
 <p>These prices are a snapshot from December 2026, in US dollars before tax, for one person. Check the current ones before you subscribe.</p>
@@ -207,7 +207,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <tbody>
 <tr>
 <td><strong>Start for $0</strong></td>
-<td data-label="What you use">One plain Google Doc for one job, or Notion Free if it is only you, plus Claude Free or ChatGPT Free.</td>
+<td data-label="What you use">One plain Google Doc for one job, or Notion Free if it is only you, plus Claude Free.</td>
 <td data-label="Cost">$0/mo</td>
 <td data-label="What you get">A way to test the brain idea and write down your first job, with no commitment. A new one-person Notion Free account is capped at 5,000 blocks. Google Drive avoids that limit.</td>
 </tr>
@@ -225,7 +225,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </tr>
 </tbody>
 </table></div>
-<p>Notion Plus is priced per member, so a second member adds to the cost. Among the free plans, Claude can connect to both Google Drive and Notion. ChatGPT Free is more limited there, so you may need to paste text in or upload files. <a href="/ai/onboarding/#day-2-without-a-connector">Get Started</a> shows how to pick up again in a fresh chat.</p>
+<p>Notion Plus is priced per member, so a second member adds to the cost. To start for free, use Claude Free. It can read and edit Notion pages and Google Docs and Sheets. If you use Google Drive, turn on the Google Docs and Google Sheets connectors along with Google Drive.</p>
 <h4 id="starting-in-google-drive-before-paying-for-notion">Starting and growing in Google Drive</h4>
 <p>Day 1 is one plain Google Doc for one job: how you do it today, what done looks like, and what must never happen without your approval.</p>
 <p>When you outgrow that doc, your AI adds a Sheet for your lists and Docs for procedures and meeting notes. Your AI follows the links between them, and you can keep using Google Drive for as long as it works for you.</p>
@@ -240,12 +240,12 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </ul>
 <h2 id="sample-operating-policies">Operating policies: a household with several agents</h2>
 <p>This is a more advanced example, for when your setup has grown beyond a few jobs. Any household or organization can keep its own choices on an Operating policies page. Where that page differs from a default on the <a href="/ai/agents/">Agents</a> page, the owner’s page wins. The sample below is one household’s page.</p>
-<p>This owner chose to let agents send some messages without asking first. That is this household’s choice. Unless you decide otherwise, your agents only prepare drafts.</p>
+<p>This owner chose to let agents send some messages without asking first. That is this household’s choice. Unless you decide otherwise, your agents make recommendations, and you decide before they act.</p>
 <div class="sheet">
 <h3 id="operating-policies-household-sample">Operating policies (household sample)</h3>
 <p>This page holds this household’s own choices. Where a rule here differs from a default, this page wins for this workspace.</p>
 <h4 id="sending-email-and-messages">Sending email and messages</h4>
-<p>When an agent is highly confident that it is following the owner’s intent, even if the owner did not spell it out, it acts and sends rather than handing over a draft. When it is not highly confident, it drafts and asks. Agents send from Owner 1’s email. They never label, archive, or delete the owner’s email. The agent whose position owns a subject, such as the Records Manager for household documents, owns what the message says.</p>
+<p>When an agent is highly confident that it is following the owner’s intent, even if the owner did not spell it out, it acts and sends rather than handing over a draft message. When it is not highly confident, it writes a draft message and asks. This replaces the default that outgoing messages are drafts for this household only. Agents send from Owner 1’s email. They never label, archive, or delete the owner’s email. The agent whose position owns a subject, such as the Records Manager for household documents, owns what the message says.</p>
 <details class="sample-fold" open>
 <summary id="notifications">Notifications</summary>
 <p>This household keeps a specialist’s own chat as its working desk and record. It may keep routine notes, check details, and status logs there, with no assumption that the owner will see or answer them.</p>

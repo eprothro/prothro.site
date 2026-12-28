@@ -86,17 +86,11 @@ Give the AI a standing instruction that points to the home Doc, for example: "Be
 
 Start at the home Doc, then follow its links to the Sheet and the Docs. Search Drive by words to find a meeting or a note, and use the Meetings tab to gather every meeting about one project or topic, because search results depend on the connector. If a file comes back cut short, read the missing part before acting on it.
 
-## When you can read but not write
+## Checking your connection to Drive
 
-Before the first approved change, check what your connection can do. Don't create a test file just to check access. If you can read and write, make the approved changes yourself.
+Before the first approved change, confirm that you can read and edit the owner's Google Docs and Sheets, as described in [Onboarding](https://prothro.site/ai/onboarding.md#connect-to-the-owners-google-drive-or-notion). Don't create a test file to check access. Make approved changes yourself.
 
-Some connections can read Drive but can't write to it, and some can edit only files they created or can't move, rename or share files. In that case:
-
-- Read the current files, and give the owner the exact update to apply: which file, which tab, which record by ID and name, and which cells or section to change, with the new text or values ready to copy.
-- Ask the owner to tell you when it's done, then read the file again to confirm.
-- If a new file would solve it and you can create files, you may offer to create one, but don't split the owner's records across duplicate files without their agreement.
-
-If you have no connection at all, use the Day 2 loop in [Onboarding](https://prothro.site/ai/onboarding.md#day-2-without-a-connector). Ask the owner to attach the home Doc and the files the job uses.
+Some connections can only read Drive, can edit only files they created, or can't move, rename or share files. If your connection can't do what the approved work needs, tell the owner and get a connection that can do it before you start. Don't split the owner's records across duplicate files to work around a connection limit.
 
 ## If the owner considers moving to Notion
 

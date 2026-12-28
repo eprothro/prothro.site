@@ -12,7 +12,7 @@ This page is the on-demand playbook for projects, tasks, and meetings. It is wri
 
 **Start small.** If you are helping a team that already keeps separate to-do lists, work incrementally. Keep the existing lists untouched at first. Align on one shared Tasks list and one status set as the first step. Add Projects, Meetings, templates, and HQ governance only when the team is ready.
 
-The core brain can live in Notion, Google Drive, or another shared workspace. In Google Drive, Projects, Tasks and Meetings are three tabs in one Sheet. Each task row holds the ID of its project and, when relevant, its meeting, and each meeting row links to a Doc with its notes or transcript. See [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). Passages below that name Notion describe Notion specifically.
+The core brain can live in Notion, Google Drive, or another shared workspace that both people and AI can read and edit. In Google Drive, Projects, Tasks and Meetings are three tabs in one Sheet. Each task row holds the ID of its project and, when relevant, its meeting, and each meeting row links to a Doc with its notes or transcript. See [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). Passages below that name Notion describe Notion specifically.
 
 ## One connected brain
 

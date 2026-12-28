@@ -4,7 +4,7 @@
 >
 > The last line of this file reads "End of setup.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
-> **Before you build anything,** follow [Onboarding](https://prothro.site/ai/onboarding.md): look at what the owner has, report what fits, and agree on one small first step. This page is an adaptable Notion schema blueprint. Load it when someone wants that level of structure. If the owner's Shared Brain is in Google Drive, use [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) to build it. Use this page only as a reference for what each kind of record holds.
+> **Before you build anything,** follow [Onboarding](https://prothro.site/ai/onboarding.md): understand the owner's situation, leave what works alone, and recommend one useful next step for the owner to approve. This page is an adaptable Notion schema blueprint. Load it when someone wants that level of structure. If the owner's Shared Brain is in Google Drive, use [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) to build it. Use this page only as a reference for what each kind of record holds.
 >
 > Copy this page into the owner's Shared Brain only when the setup guide calls for it. When you do, title it "Operating Model setup guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
 
@@ -14,7 +14,7 @@ This page is an adaptable reference blueprint for the operating model described 
 
 ## Before you build
 
-Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page holds the assessment, interview, starting flavors, and the one-small-step guardrails. This page is the Notion schema blueprint to pull from when the approved step needs that structure. Don't run the schemas and numbered steps from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, [Onboarding](https://prothro.site/ai/onboarding.md) and the [setup guardrails](#guardrails) win. For a Shared Brain in Google Drive, build with [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): each database becomes a Sheet tab, each row a record with a stable ID, each relation an ID or file link, and each page body a linked Doc.
+Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page holds the interview, starting flavors, guidance for recommending a first step, and the one-small-step guardrails. This page is the Notion schema blueprint to pull from when the approved step needs that structure. Don't run the schemas and numbered steps from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, [Onboarding](https://prothro.site/ai/onboarding.md) and the [setup guardrails](#guardrails) win. For a Shared Brain in Google Drive, build with [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): each database becomes a Sheet tab, each row a record with a stable ID, each relation an ID or file link, and each page body a linked Doc.
 
 ## Move from one page to one chain
 
@@ -210,7 +210,7 @@ Work through [Onboarding](https://prothro.site/ai/onboarding.md) and get the own
 
 Steps 5 and 7 give the order for creating relations, and don't repeat every property. Take the full list of properties and options for each database from [Starting schemas](#starting-schemas).
 
-Confirming write access in Step 1 means checking your tool's permissions or asking the owner, not creating a test page.
+Confirming write access in Step 1 means checking your tool's permissions or asking the owner, not creating a test page. If you don't have write access, get a connection that has it before you build, as described in [Onboarding](https://prothro.site/ai/onboarding.md#connect-to-the-owners-google-drive-or-notion).
 
 ### Phase A: document how things work today
 
@@ -257,13 +257,12 @@ Then seed the records: the owners' positions, the departments, and, for each pro
 
 ### Phase B: bring in one or two agent steps
 
-**Step 6. Pick the agent steps.** Propose one or two steps in today's procedures that an agent could take, each as a draft the owner approves. Ask, leading each question with your recommendation:
+**Step 6. Pick the agent steps.** Propose one or two steps in today's procedures that an agent could take, each as a recommendation the owner approves. Ask, leading each question with your recommendation:
 
 1. Which step should the agent take first? From the answer, draft the role, responsibility, procedure steps, trigger and systems, and show them back as one yes-or-no question.
 2. Which front end does it, and in which position? Recommended: start with the assistant the owner is talking to, performing the procedure on request and acting in a new position that reports to the owner's position. Set up a dedicated front end (a saved project, a custom assistant or a bot with the standing instruction) once the owner wants the agent to run on its own or to hold the position for good. Don't let one general-purpose assistant stand in for several narrow positions as the setup grows. Once the owner has several specialist agents, recommend an Executive Assistant as a single front door as an option: one generalist agent holds the owner's main everyday channel, handles quick asks itself and routes specialized work to the right specialist, while each specialist keeps its own narrow position.
 3. How far may the agent go without asking? Recommended: Draft for approval.
 4. When should it run? Recommended: On request at first, with a schedule only once the owner trusts the output.
-5. Where should drafts land, and how will the owner approve them from a phone?
 
 **Step 7. Add the agent-phase databases.** Create each at the top level of the workspace, in this order, with relations created once as in Step 5.
 

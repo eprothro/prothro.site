@@ -18,7 +18,7 @@ Everything here is illustrative. Names of people are replaced with positions (Ow
 
 The [Operating Model](https://prothro.site/ai/model.md) is written for any household or organization. Each workspace keeps its own choices on an Operating policies page, linked from its home page. Where a rule on that page differs from a default on the [Operating Model agent guide](https://prothro.site/ai/agents.md), the owner's page wins for that workspace. The sample below is one household's page. This household keeps its Shared Brain in Notion; a household in Google Drive keeps the same choices in Docs and Sheets.
 
-This owner chose to let agents send some messages without asking first. That is this household's choice, not the default. Unless you decide otherwise, your agents only prepare drafts.
+This owner chose to let agents send some messages without asking first. That is this household's choice, not the default. Unless you decide otherwise, your agents make recommendations, and you decide before they act.
 
 ---
 
@@ -28,7 +28,7 @@ This page holds this household's own choices for the operating model described o
 
 #### Sending email and messages
 
-**Our policy:** when an agent is highly confident that it is following the owner's delegation intent, even if the owner did not spell it out, it acts and sends rather than handing over a draft. When it is not highly confident, it drafts and asks. This replaces the general default on Operating Model agent guide (drafts first) for this workspace only.
+**Our policy:** when an agent is highly confident that it is following the owner's delegation intent, even if the owner did not spell it out, it acts and sends rather than handing over a draft message. When it is not highly confident, it writes a draft message and asks. This replaces the default for outgoing messages on [Operating Model agent guide](https://prothro.site/ai/agents.md#sending-email-and-messages) for this workspace only.
 
 - **Content owner:** the agent whose position owns a subject (for example, the Records Manager for household documents) owns what the message says.
 - **Sending account:** agents send from Owner 1's email. A routine sends only when its saved instructions explicitly say to send.
@@ -235,7 +235,7 @@ When standing up a new role or procedure, have the AI interview the owner out lo
 ### Start small
 
 - Document how things work today before automating anything. Writing it down changes nothing about how the work gets done.
-- Hand one or two steps to an agent first, as drafts the owner approves, and run them on request. Add a schedule only once the owner trusts the output.
+- Hand one or two steps to an agent first, with the agent making recommendations for the owner to approve, and run them on request. Add a schedule only once the owner trusts the output.
 - Build only the records the first procedure touches. Keep Department, Role and Responsibility even when there is only one of each, so the setup can grow without being rebuilt.
 
 ### Keep platform mechanics out of procedures
@@ -290,11 +290,11 @@ Once a week, compare what's written in the brain with what's actually deployed, 
 | Tool | Good for | Watch for |
 | --- | --- | --- |
 | **Grok Bot** | Setting itself up from a conversation. It can create and update its own skills, routines and schedules from what's written in the Shared Brain. It suits recurring work, work that starts when something arrives, and drafting emails and text messages, and several bots can hand work to each other. | It needs a paid plan, and there is no permanent free tier. After you change a procedure, ask it to update itself, or give it a routine that checks the Shared Brain for changes. |
-| **Claude** | Analyzing data, making charts, reasoning through complicated questions and writing clearly. It connects to Notion, can help write its own skills, and can run scheduled tasks on paid plans. | Project instructions and custom setups have usually needed more upkeep by hand. Keep them to a short pointer to the Shared Brain. |
-| **ChatGPT** | General chat and voice. Many people already know it, so it's a good place to start if it's what you use. It can connect to Notion and run scheduled tasks. | You edit a project's instructions by hand in its settings, so they easily become a silo. Custom GPTs were retired for most accounts in December 2026, and instructions kept only there had to be moved. |
+| **Claude** | Analyzing data, making charts, reasoning through complicated questions and writing clearly. It connects to Notion and Google Docs and Sheets, can help write its own skills, and can run scheduled tasks on paid plans. | Project instructions and custom setups have usually needed more upkeep by hand. Keep them to a short pointer to the Shared Brain. |
+| **ChatGPT** | General chat and voice. Many people already know it, so it's a good place to start if it's what you use. It can connect to Notion and run scheduled tasks. | You edit a project's instructions by hand in its settings, so they easily become a silo. Custom GPTs were retired for most accounts in December 2026, and instructions kept only there had to be moved. Whether it can edit your Google Drive or Notion depends on your plan and connection. |
 | **Notion AI** | Quick edits, summaries and questions, right inside the brain, with nothing to connect. | Regular use needs a Business or Enterprise plan. On those plans its custom agents can run on a schedule and handle email, but text messages and work that mostly happens in other apps usually fit better elsewhere. |
 
-You don't have to pick only one, and the one you already use is a fine place to start. Whichever you use, keep the rules in the Shared Brain and give each tool a short pointer to them. A change is then made once, and a new tool starts from the same pages.
+You don't have to pick only one, and the one you already use is a fine place to start, as long as it can read and edit your Google Drive or Notion. Whichever you use, keep the rules in the Shared Brain and give each tool a short pointer to them. A change is then made once, and a new tool starts from the same pages.
 
 ### What it costs and how to start for $0
 
@@ -304,18 +304,17 @@ These prices are a snapshot from December 2026, in US dollars before tax, for on
 
 | Setup | What you use | Cost | What you get |
 | --- | --- | --- | --- |
-| **Start for $0** | One plain Google Doc for one job, or Notion Free (if it's only you), plus Claude Free or ChatGPT Free. | $0/mo | A way to test the brain idea and write down your first job, with no commitment. A new one-person Notion Free account is capped at 5,000 blocks (1,000 if you add a second workspace member). Each paragraph, list item or table row counts as a block. Google Drive avoids that limit. A Sheet with tabs and linked Docs is the later growth shape in Google Drive, added only once the owner outgrows one doc. |
+| **Start for $0** | One plain Google Doc for one job, or Notion Free (if it's only you), plus Claude Free. | $0/mo | A way to test the brain idea and write down your first job, with no commitment. A new one-person Notion Free account is capped at 5,000 blocks (1,000 if you add a second workspace member). Each paragraph, list item or table row counts as a block. Google Drive avoids that limit. A Sheet with tabs and linked Docs is the later growth shape in Google Drive, added only once the owner outgrows one doc. |
 | **Everyday solo setup** | Google Docs and Sheets, or Notion Plus ($10/mo billed yearly, $12 monthly), plus Claude Pro ($20/mo, or $17/mo billed yearly) or ChatGPT Plus ($20/mo). | About $20/mo with Google Drive, or about $27–$32/mo with Notion Plus | Scheduled tasks and stronger analysis and visuals with either one. Notion Plus also gives you unlimited Notion blocks, with each project's tasks, meeting notes and history together on its page. |
 | **Full multi-agent setup** | Notion Plus ($10/mo billed yearly), plus Grok Premium ($30/mo, or $25/mo billed yearly), plus Google Docs and Sheets. Claude Pro ($20/mo) is optional, for deep analysis and charts. | About $35–$60/mo, or about $95–$130/mo if heavy use of several bots moves you up to Grok Super ($100/mo, or $84/mo billed yearly) | Bots that set themselves up and can keep their own skills and routines in step with the Shared Brain, bots that hand work to each other, easier email and text message workflows, and each tool doing what it's best at. |
 
-Notion Plus is priced per member, so a second member adds to the cost. Among the free plans, Claude can connect to both Google Drive and Notion. ChatGPT Free is more limited there, so you may need to paste text in or upload files.
+Notion Plus is priced per member, so a second member adds to the cost. To start for free, use Claude Free. It can read and edit Notion pages and Google Docs and Sheets. If you use Google Drive, turn on the Google Docs and Google Sheets connectors along with Google Drive.
 
 #### Starting and growing in Google Drive
 
 - **Day 1 is one plain doc for one job.** Starting for $0 in Google Drive means one Google Doc that describes one job: how it is done today, what done looks like, and what must never happen without the owner's approval. Do not open with organized folders or Sheets.
 - **Growing in Google Drive.** When the owner outgrows one doc, follow [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). The usual shape is one folder with a home Doc, a Sheet with one tab per list, and linked Docs for procedures and meeting notes. The owner can keep running the whole Shared Brain this way.
 - **What Notion adds.** In Notion, opening a project shows its tasks, meeting notes and history together. In Google Drive, the AI follows links between a Sheet and several Docs to bring the same information together.
-- **No live connector, or a connection that only reads.** If the owner has no live Drive or Notion connector, use the Day 2 loop on [Onboarding](https://prothro.site/ai/onboarding.md#day-2-without-a-connector). If the AI can read Drive but not write, it reads the files and gives the owner the exact update to apply.
 - **Moving later is optional.** If connected records become hard to manage and the owner chooses Notion, an AI can read those Sheets and Docs and move them into Notion. The owner keeps everything they wrote down.
 
 ### Two seats to add as you grow

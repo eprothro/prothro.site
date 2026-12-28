@@ -8,7 +8,7 @@
 
 Last reviewed: December 28, 2026
 
-This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households. People and AI agents share one plain-language brain: roles, responsibilities, procedures, triggers, and the decisions behind the work. The Shared Brain can live in Notion or Google Drive, or in another workspace both people and AI can read. If it lives in Google Drive, read [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) to see how these ideas translate to Docs and Sheets. It is written for people, and it is the overview a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on an Operating policies page and its map of areas and databases on its home page.
+This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households. People and AI agents share one plain-language brain: roles, responsibilities, procedures, triggers, and the decisions behind the work. The Shared Brain can live in Notion or Google Drive, or in another workspace both people and AI can read and edit. If it lives in Google Drive, read [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) to see how these ideas translate to Docs and Sheets. It is written for people, and it is the overview a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on an Operating policies page and its map of areas and databases on its home page.
 
 Start with [Onboarding](https://prothro.site/ai/onboarding.md) if you are helping someone set this up. Two more pages, titled "Operating Model agent guide" and "Operating Model setup guide", complete the instructions for the AI. They are written for the AI. Every agent reads the agent guide at the start of work, and the setup guide holds the full Notion schema and the steps that an AI follows to set the model up in Notion.
 
@@ -69,7 +69,7 @@ A meeting is treated like any other thing you look up. Each meeting gets a recor
 
 Capture can be as light or as automatic as you like, and the model doesn't depend on any one tool. A builder might carry a pocket AI recorder on site walkthroughs. An organization might use Notion's AI meeting notes, or a meeting-notes service such as Fireflies alongside Zoom, Microsoft Teams or Google Meet. Typing or pasting notes by hand works too. These are examples, not requirements.
 
-Once a transcript is in the Shared Brain, an agent can do the follow-up: draft the decisions, propose a task for each action item, propose updates to records (for example, a punch list or a change order from a walkthrough) and draft a follow-up message, all for you to approve. Because the transcript is kept with the records it concerns, you can ask later what was said ("what did the client decide about the tile?") and the assistant can answer from it.
+Once a transcript is in the Shared Brain, an agent can do the follow-up: propose the decisions to record, propose a task for each action item, propose updates to records (for example, a punch list or a change order from a walkthrough) and draft a follow-up message, all for you to approve. Because the transcript is kept with the records it concerns, you can ask later what was said ("what did the client decide about the tile?") and the assistant can answer from it.
 
 Transcripts are Confidential by default. Recording laws differ by place, and in many places everyone in the conversation must agree to be recorded, so tell participants before you record.
 
@@ -81,7 +81,7 @@ Transcripts are Confidential by default. Recording laws differ by place, and in 
 
 > Read https://prothro.site/ai/llms.txt and help me set this up for my life or business.
 
-It works whether you're starting fresh or already have a workspace. The AI looks at what you have, tells you what to leave alone, and suggests one small first step before it creates or changes anything. The first step can be as small as one page about one job. [Onboarding](https://prothro.site/ai/onboarding.md) tells the AI how to run that first conversation.
+It works whether you're starting fresh or already have a workspace. The AI learns how things run, leaves what works alone, and recommends one useful next step before it creates or changes anything. The first step can be as small as one page about one job. [Onboarding](https://prothro.site/ai/onboarding.md) tells the AI how to run that first conversation.
 
 Expect one sitting for the first interview. It works well by voice; if your assistant can't reach the Shared Brain by voice, interview by voice and build by text. The assistant documents how things run today first, and then proposes one or two steps for an agent. To load documents quickly, photograph them and ask the assistant to fill in the page, after you check your AI provider's data-retention settings. Your first agent can run when you ask; no schedule is needed.
 
@@ -89,7 +89,7 @@ Expect one sitting for the first interview. It works well by voice; if your assi
 
 ## What day to day looks like
 
-Nothing acts on its own until you say so. By default, the AI prepares drafts and you approve them. When you and your AI set up work that produces drafts, decide then where those drafts land (for example, your email drafts folder or a "Waiting for my OK" view in the Shared Brain) and how you approve them, such as from your phone. To run a procedure, ask the assistant ("run the insurance check"). To change something, tell the assistant, and it updates the Shared Brain. You don't have to edit the registry by hand.
+Nothing acts on its own until you say so. By default, the AI makes recommendations and waits for your decision before it acts for you. To run a procedure, ask the assistant ("run the insurance check"). To change something, tell the assistant, and it updates the Shared Brain. You don't have to edit the registry by hand.
 
 Once you have several specialist agents, give one generalist Executive Assistant your main everyday channel, such as texting or your default chat. It becomes a single front door, so you don't have to remember which specialist to message: it handles quick asks itself and passes specialized work to the right specialist.
 

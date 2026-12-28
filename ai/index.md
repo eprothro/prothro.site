@@ -2,7 +2,7 @@
 
 A free playbook for keeping how your life or business runs in one Shared Brain: a portable, structured workspace in your own Notion or Google Drive that any AI can read and operate, so you stop re-explaining yourself.
 
-Paste into ChatGPT, Claude, or Grok. Your AI interviews you—voice mode works great—and asks for the access or answers it needs.
+Paste into ChatGPT, Claude, or Grok. Your AI needs to be able to read and edit your Google Drive or Notion. It interviews you—voice mode works great—and asks for that access or the answers it needs.
 
 > Read https://prothro.site/ai/llms.txt and help me set this up for my life or business.
 
@@ -41,9 +41,9 @@ Help the owner adapt this operating model to their actual life or business. Do n
 
 Act as a pragmatic consultant. Learn what they run, what tools and AI apps they already use, and where they keep re-explaining themselves or dropping balls. If you can see any of their existing workspace or files, look first, read-only.
 
-Align with them on the right starting flavor for their situation (for example, $0 in Google Drive as one plain doc for one job, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, reversible first step that fits them. Stay in plain English. Wait for an explicit yes before you create or change anything. If they have no live Notion or Google Drive connector, use the Day 2 loop on onboarding.
+Once you understand their situation, leave what works alone and recommend, in a few sentences, one useful, reversible next step and the right starting flavor (for example, $0 in Google Drive as one plain doc for one job, Notion Free, or expanding an existing Notion setup and AI agents). Stay in plain English. Wait for an explicit yes before you create or change anything. This setup requires an AI that can read and edit the owner's Shared Brain. Get a connection to their chosen Google Drive or Notion working before you build anything, as described in [Onboarding](https://prothro.site/ai/onboarding.md#connect-to-the-owners-google-drive-or-notion).
 
-Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents. One AI reading that workspace is enough to start. Multi-agent routing lives on the Agent Guide, and only when the owner grows into several cooperating agents.
+Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents. One AI working with that workspace is enough to start. Multi-agent routing lives on the Agent Guide, and only when the owner grows into several cooperating agents.
 
 The `.md` files, `/ai/llms.txt`, and `/ai/changelog.md` are the authoritative AI spec. The HTML pages are the human guide. Read the Markdown files. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." If you can't open a file, tell the owner which one. Don't fill the gap from memory.
 
@@ -51,8 +51,8 @@ Read onboarding first: [Onboarding](https://prothro.site/ai/onboarding.md). Pull
 
 The files:
 
-- [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors ($0 Google Drive as one plain doc for one job, Notion Free, existing workspace), interview guide, one-small-step guardrails, and the Day 2 no-connector loop.
-- [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): **Load when** the owner's Shared Brain is in Google Drive and grows past one doc: home Doc, one Sheet tab per list, stable IDs and file links, linked Docs for procedures and transcripts, careful edits, existing sheets, and read-only connections.
+- [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors ($0 Google Drive as one plain doc for one job, Notion Free, existing workspace), interview guide, one-small-step guardrails, and connecting to Google Drive or Notion.
+- [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): **Load when** the owner's Shared Brain is in Google Drive and grows past one doc: home Doc, one Sheet tab per list, stable IDs and file links, linked Docs for procedures and transcripts, careful edits, existing sheets, and checking the connection.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing operating policies. The multi-agent scaling layer lives here, for a visitor who grows into several cooperating agents.
@@ -75,7 +75,7 @@ Picture the place fully staffed: a bookkeeper, an estimator, a house manager. Th
 
 ### 3. It isn't all-or-nothing
 
-Talk through how one job works today, even by voice. Your AI writes it down and runs a step as a draft you approve. Refine it together, then add the next job when you trust the first. The rest can stay as it is.
+Talk through how one job works today, even by voice. Your AI writes it down and recommends what to do for one step, then waits for your approval. Refine it together, then add the next job when you trust the first. The rest can stay as it is.
 
 ## Fair questions
 
@@ -85,7 +85,7 @@ One probably will. You connect it to your Shared Brain, in Notion or Google Driv
 
 ### What happens when it gets something wrong?
 
-It will sometimes. By default the AI prepares drafts and you approve them, so you can catch a mistake before it goes out. Tell your AI what was off—it updates the page for you so it gets it right next time (and you can always open and edit the page yourself too).
+It will sometimes. By default the AI makes recommendations and you decide before anything happens, so you can catch a mistake before it goes out. Tell your AI what was off—it updates the page for you so it gets it right next time (and you can always open and edit the page yourself too).
 
 ### Why not just use a chat?
 
@@ -97,7 +97,7 @@ No. Your pages, spreadsheets and apps stay where they are. The AI looks at what 
 
 ### What if I already run AI agents or automations?
 
-They can keep running. The AI notes what each one does, what already fits and what's missing. You can bring them in later, one at a time.
+They can keep running. The AI learns what each one does and leaves the ones that work as they are. You can bring them in later, one at a time.
 
 ### How small can the first step be?
 
@@ -109,7 +109,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 
 - Interviews you, by voice or chat, and asks for what it needs
 - Builds and updates the pages for you
-- Drafts work for your approval, then reports back
+- Recommends what to do, waits for your decision, then reports back
 
 **You**
 
@@ -117,7 +117,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 - Approve what gets sent, until you choose to loosen that
 - Approve every payment, and anything shared outside
 
-[See what your AI's first answer looks like](https://prothro.site/ai/onboarding.md#report-in-plain-english)
+[See an example of what your AI recommends](https://prothro.site/ai/onboarding.md#recommend-one-useful-next-step)
 
 ## What you need to start
 
@@ -131,7 +131,7 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 Onboarding is the first page to read. The rest are here when the work needs them.
 
 - [Onboarding](https://prothro.site/ai/onboarding.md) (start here): The first conversation: your AI interviews you, looks without changing anything, and agrees on one small first step. [Web page](https://prothro.site/ai/onboarding/)
-- [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): **Load when** the owner's Shared Brain is in Google Drive and grows past one doc: home Doc, one Sheet tab per list, stable IDs and file links, linked Docs for procedures and transcripts, careful edits, existing sheets, and read-only connections.
+- [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): **Load when** the owner's Shared Brain is in Google Drive and grows past one doc: home Doc, one Sheet tab per list, stable IDs and file links, linked Docs for procedures and transcripts, careful edits, existing sheets, and checking the connection.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): One connected Shared Brain for projects, tasks and meetings, with a light structure, team headquarters, and a maturity path. [Web page](https://prothro.site/ai/tasks/)
 - [How It Works](https://prothro.site/ai/model.md): The whole idea: roles, responsibilities, procedures, triggers and decisions in one Shared Brain, in Notion or Google Drive. [Web page](https://prothro.site/ai/model/)
 - [Samples & Best Practices](https://prothro.site/ai/examples.md): One sample household's operating policies, three jobs traced from start to finish, a ten-minute voice interview, the weekly audit, a comparison of the main AI tools, and a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
