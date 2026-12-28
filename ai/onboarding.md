@@ -150,4 +150,17 @@ Create or change nothing until the owner says yes to that step, and then do only
 - [Setup guide](https://prothro.site/ai/setup.md) when you are building or auditing the full Notion database schemas and relations.
 - [Samples and best practices](https://prothro.site/ai/examples.md) for worked examples, the voice-interview pattern, anti-entropy practices, or $0 starter details.
 
+## When to add a recurring audit
+
+A first page or doc for one job needs no recurring audit. The owner and the AI are working directly with that job and can correct the page as they use it. Don't add an audit or a schedule to the first page or doc by default.
+
+As the setup grows, look for signs that written instructions and the actual work could drift apart without the owner noticing. These are judgment signals, not thresholds. One strong signal can be enough, and several together make a recurring audit more important:
+
+- **Several jobs are written down.** Instructions can start to overlap or contradict each other, and the owner is less likely to read every page.
+- **Work runs on a schedule or acts on its own.** An automated job can keep following an outdated instruction when no one is watching, so a regular audit becomes especially important.
+- **More than one person or AI edits the Shared Brain.** Different editors can record the same information in different places or make changes that conflict.
+- **The structure is growing.** More pages, files, lists, databases, or agents mean more links, records, and copies of instructions to keep consistent.
+
+When the setup reaches this point and has no recurring audit, recommend setting up a weekly audit, explain why it would help this setup, and let the owner decide. The audit includes reading <https://prothro.site/ai/changelog.md> for new architectural recommendations, as described in [Run a weekly anti-entropy audit](https://prothro.site/ai/examples.md#run-a-weekly-anti-entropy-audit). A single AI can run the audit itself. If the owner prefers a different interval, follow their choice.
+
 *End of onboarding.md.*

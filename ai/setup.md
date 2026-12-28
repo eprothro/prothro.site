@@ -47,6 +47,8 @@ Four points often come up here:
 - **An approver who isn't an owner.** If someone else, such as an office manager, will approve this work, get the owner's yes to that once and write it on the owner's Operating policies page.
 - **Which systems to list.** Listing Notion itself is optional. A tool that only a person uses, such as the owner's phone, belongs in the steps and not in Depends on.
 
+When the owner adds structure or hands work to an agent, check whether a recurring audit would now help, using [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit).
+
 ## Notion details that cause trouble
 
 These apply to most ways an AI connects to Notion. Your own tool's instructions come first where they differ.
@@ -263,6 +265,8 @@ Then seed the records: the owners' positions, the departments, and, for each pro
 2. Which front end does it, and in which position? Recommended: start with the assistant the owner is talking to, performing the procedure on request and acting in a new position that reports to the owner's position. Set up a dedicated front end (a saved project, a custom assistant or a bot with the standing instruction) once the owner wants the agent to run on its own or to hold the position for good. Don't let one general-purpose assistant stand in for several narrow positions as the setup grows. Once the owner has several specialist agents, recommend an Executive Assistant as a single front door as an option: one generalist agent holds the owner's main everyday channel, handles quick asks itself and routes specialized work to the right specialist, while each specialist keeps its own narrow position.
 3. How far may the agent go without asking? Recommended: Draft for approval.
 4. When should it run? Recommended: On request at first, with a schedule only once the owner trusts the output.
+
+When an agent takes on work, especially work that will run on a schedule, check whether to recommend a recurring audit, using [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit).
 
 **Step 7. Add the agent-phase databases.** Create each at the top level of the workspace, in this order, with relations created once as in Step 5.
 

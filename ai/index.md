@@ -47,7 +47,7 @@ Think of the place you are helping them build as one core brain, with different 
 
 The `.md` files, `/ai/llms.txt`, and `/ai/changelog.md` are the authoritative AI spec. The HTML pages are the human guide. Read the Markdown files. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." If you can't open a file, tell the owner which one. Don't fill the gap from memory.
 
-Read onboarding first: [Onboarding](https://prothro.site/ai/onboarding.md). Pull a deeper module only when their flavor and stage actually need it. If this setup is already in place, the Operations / Automation role's weekly audit procedure reads [the changelog](https://prothro.site/ai/changelog.md), applies high-confidence, low-risk improvements within the owner's autonomy rules, and escalates lower-confidence or consequential questions through the front door.
+Read onboarding first: [Onboarding](https://prothro.site/ai/onboarding.md). Pull a deeper module only when their flavor and stage actually need it. If this setup is already in place and has a weekly audit, the Operations / Automation role's weekly audit procedure reads [the changelog](https://prothro.site/ai/changelog.md), applies high-confidence, low-risk improvements within the owner's autonomy rules, and escalates lower-confidence or consequential questions through the front door. If the setup is growing and has no recurring audit, use [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit) to decide whether to recommend one.
 
 The files:
 
