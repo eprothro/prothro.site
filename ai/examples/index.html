@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-10">
-<script src="/ai/ui.js?v=20261228-10" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-11">
+<script src="/ai/ui.js?v=20261228-11" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -103,7 +103,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </details>
 <details class="sample-fold" open>
 <summary id="org-chart">Who sits where</summary>
-<p>Owner 1 and Owner 2 each hold an owner position. Every position held by an agent reports to Owner 1. The seats use real, domain-aware names:</p>
+<p>Owner 1 and Owner 2 each hold an owner position. Every position held by an agent reports to Owner 1. The seats use real names that match the work:</p>
 <ul class="seat-list">
 <li><strong>Finance Manager</strong> <span>held by Finances</span></li>
 <li><strong>Records Manager</strong> <span>held by Records</span></li>
@@ -118,7 +118,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <details class="sample-fold" open>
 <summary id="weekly-audit">Weekly audit</summary>
 <p>The Operations / Automation role is this household’s IT guy. It owns keeping the operating system healthy and current. In this sample, the Automation Manager position, held by the Automation agent, staffs that role. The weekly audit is one of its procedures.</p>
-<p>Every Monday around 8:00 AM, it compares what is written with what is running, reviews procedures against the right-altitude standard, and reads <a href="/ai/changelog.md">the changelog</a> for new architectural recommendations. High-confidence, low-risk improvements that the owner’s autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in the Automation agent’s own workspace. Lower-confidence or consequential questions go to the Executive Assistant, the front door, as a concise brief in plain language. It recommends one improvement each week.</p>
+<p>Every Monday around 8:00 AM, it compares what is written with what is running, reviews procedures to see whether they still write for the result, and reads <a href="/ai/changelog.md">the changelog</a> for new architectural recommendations. High-confidence, low-risk improvements that the owner’s autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in the Automation agent’s own workspace. Lower-confidence or consequential questions go to the Executive Assistant, the front door, as a concise brief in plain language. It recommends one improvement each week.</p>
 </details>
 <details class="sample-fold" open>
 <summary id="data-and-files">Data and files</summary>
@@ -208,8 +208,8 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <h3 id="keep-platform-mechanics-out-of-procedures">Keep tool settings out of the steps</h3>
 <p>A procedure says what to do and names the records it uses. It does not name a routine, a bot setting, or a platform feature. How a schedule runs, and how an assistant is wired, live with that assistant. That is what lets you move to a different AI without rewriting the steps.</p>
 <h3 id="prevent-entropy-as-the-setup-grows">Keep the setup from getting heavier</h3>
-<p>As a setup grows, the written rules tend to get heavier. A one-off correction becomes a standing instruction, and two pages start saying the same thing in different words. Two habits keep the setup sharp: write at the right altitude, and run a weekly audit.</p>
-<h4 id="write-procedures-and-guidance-at-the-right-altitude">Write procedures and guidance at the right altitude</h4>
+<p>As a setup grows, the written rules tend to get heavier. A one-off correction becomes a standing instruction, and two pages start saying the same thing in different words. Two habits keep the setup sharp: write for the result, and run a weekly audit.</p>
+<h4 id="write-procedures-and-guidance-at-the-right-altitude">Write procedures and guidance for the result</h4>
 <p>Long, rigid rule lists become brittle as a system grows. Write for the result:</p>
 <ul>
 <li>State the desired outcome, how the work should come across, and how someone who does it well thinks about it.</li>
@@ -289,7 +289,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </tr>
 </tbody>
 </table></div>
-<p>Notion Plus is priced per member, so a second member adds to the cost. Among the free plans, Claude can connect to both Google Drive and Notion. ChatGPT Free is more limited there, so you may need to paste text in or upload files. <a href="/ai/onboarding/#day-2-without-a-connector">Picking up again in a fresh chat</a> is on Get Started.</p>
+<p>Notion Plus is priced per member, so a second member adds to the cost. Among the free plans, Claude can connect to both Google Drive and Notion. ChatGPT Free is more limited there, so you may need to paste text in or upload files. <a href="/ai/onboarding/#day-2-without-a-connector">Get Started</a> shows how to pick up again in a fresh chat.</p>
 <h4 id="starting-in-google-drive-before-paying-for-notion">Starting in Google Drive before paying for Notion</h4>
 <p><strong>Day 1 is one plain doc for one job.</strong> Starting for $0 in Google Drive means one Google Doc that describes one job: how you do it today, what done looks like, and what must never happen without your approval. That is enough to prove the idea.</p>
 <p><strong>How it maps, later.</strong> Organized folders and separate Sheets are the later growth shape, added only once you outgrow one doc. Folders can then serve as the hierarchy. Separate Sheets can hold separate areas, such as projects and tasks apart from operations. Docs can hold the written rules. That shape is useful. It is not the Day 1 start.</p>

@@ -2130,6 +2130,7 @@ tbody td:first-child {
 
 .prose .spotlight {
   max-width: none;
+  margin-top: 1.15rem;
 }
 
 .spotlight p {
@@ -2603,6 +2604,10 @@ details pre {
   padding-left: 1.05rem;
 }
 
+.prose .chain-run-wrap .chain-runs {
+  padding-left: 0;
+}
+
 .prose .chain-owns li + li,
 .prose .chain-runs li + li,
 .prose .trace-step + .trace-step {
@@ -2640,6 +2645,14 @@ details pre {
   display: none;
 }
 
+.chain-trigger-start {
+  margin: 0.05rem 0 0.2rem;
+  color: var(--gold-deep);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
 .lists-board {
   display: grid;
   gap: 0.15rem;
@@ -2660,18 +2673,60 @@ details pre {
   line-height: 1.35;
 }
 
-.lists-link {
+.lists-link,
+.comms-arrow {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 1.35rem;
-  color: var(--gold-deep);
-  font-size: 1.05rem;
-  line-height: 1;
+  min-height: 1.55rem;
+  color: var(--gold);
+}
+
+.lists-link {
+  width: 0.9rem;
+  height: 1.45rem;
+  margin-inline: auto;
+  background: linear-gradient(var(--gold), var(--gold)) center / 2.5px 100% no-repeat;
+}
+
+.lists-link::before,
+.lists-link::after,
+.comms-arrow::after,
+.chain-trigger-join::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
 }
 
 .lists-link::before {
-  content: "↕";
+  top: 0;
+  border-left: 0.38rem solid transparent;
+  border-right: 0.38rem solid transparent;
+  border-bottom: 0.48rem solid var(--gold);
+}
+
+.lists-link::after {
+  bottom: 0;
+  border-left: 0.38rem solid transparent;
+  border-right: 0.38rem solid transparent;
+  border-top: 0.48rem solid var(--gold);
+}
+
+.comms-arrow,
+.chain-trigger-join {
+  width: 0.9rem;
+  height: 1.45rem;
+  margin-inline: auto;
+  background: linear-gradient(var(--gold), var(--gold)) center / 2.5px 100% no-repeat;
+}
+
+.comms-arrow::after {
+  bottom: 0;
+  border-left: 0.38rem solid transparent;
+  border-right: 0.38rem solid transparent;
+  border-top: 0.48rem solid var(--gold);
 }
 
 .comms-board {
@@ -2700,20 +2755,6 @@ details pre {
   color: var(--cream-soft);
 }
 
-.comms-arrow {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 1.45rem;
-  color: var(--gold-deep);
-  font-size: 1.15rem;
-  line-height: 1;
-}
-
-.comms-arrow::before {
-  content: "↓";
-}
-
 .trace-steps {
   display: grid;
   gap: 0;
@@ -2727,7 +2768,7 @@ details pre {
 .trace-steps::before {
   content: "";
   position: absolute;
-  left: 0.42rem;
+  left: calc(0.5rem - 0.75px);
   top: 0.7rem;
   bottom: 0.7rem;
   width: 1.5px;
@@ -2745,18 +2786,18 @@ details pre {
   position: absolute;
   left: -1.15rem;
   top: 0.48rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 1.15rem;
-  height: 1.15rem;
+  display: grid;
+  place-items: center;
+  width: 1.2rem;
+  height: 1.2rem;
   color: var(--stage);
   background: var(--gold);
   border-radius: 50%;
   font-family: var(--sans);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   font-weight: 600;
   line-height: 1;
+  padding: 0;
 }
 
 .handoff {
@@ -2840,16 +2881,40 @@ details pre {
   .lists-board,
   .comms-board {
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
-    align-items: center;
-    gap: 0.45rem 0.55rem;
+    align-items: start;
+    gap: 0.45rem 0.7rem;
+  }
+
+  .lists-link,
+  .comms-arrow {
+    width: 1.7rem;
+    height: 0.9rem;
+    min-height: 0.9rem;
+    margin-top: 0.32rem;
+    background: linear-gradient(var(--gold), var(--gold)) center / 100% 2.5px no-repeat;
   }
 
   .lists-link::before {
-    content: "↔";
+    top: 50%;
+    left: 0;
+    border: 0;
+    border-top: 0.38rem solid transparent;
+    border-bottom: 0.38rem solid transparent;
+    border-right: 0.48rem solid var(--gold);
+    transform: translateY(-50%);
   }
 
-  .comms-arrow::before {
-    content: "→";
+  .lists-link::after,
+  .comms-arrow::after {
+    top: 50%;
+    right: 0;
+    bottom: auto;
+    left: auto;
+    border: 0;
+    border-top: 0.38rem solid transparent;
+    border-bottom: 0.38rem solid transparent;
+    border-left: 0.48rem solid var(--gold);
+    transform: translateY(-50%);
   }
 }
 
@@ -2885,12 +2950,35 @@ details pre {
 
   .chain-owns li:not(:last-child)::after,
   .chain-runs li:not(:last-child)::after {
-    content: "→";
+    content: "";
     position: absolute;
-    right: -0.72rem;
-    top: 1.15rem;
-    color: var(--gold-deep);
-    font-size: 0.95rem;
+    right: -0.78rem;
+    top: 1.22rem;
+    width: 0.95rem;
+    height: 0.7rem;
+    background: linear-gradient(var(--gold), var(--gold)) left center / 0.55rem 2.5px no-repeat;
+  }
+
+  .chain-owns li:not(:last-child)::after,
+  .chain-runs li:not(:last-child)::after {
+    box-shadow: none;
+  }
+
+  .chain-owns li:not(:last-child)::before,
+  .chain-runs li:not(:last-child)::before {
+    display: block;
+    content: "";
+    left: auto;
+    right: -0.78rem;
+    top: 1.18rem;
+    width: 0;
+    height: 0;
+    border: 0;
+    border-top: 0.32rem solid transparent;
+    border-bottom: 0.32rem solid transparent;
+    border-left: 0.42rem solid var(--gold);
+    border-radius: 0;
+    background: transparent;
   }
 
   .chain-run-wrap {
@@ -2907,37 +2995,54 @@ details pre {
     text-align: center;
   }
 
+  .chain-trigger-start {
+    display: none;
+  }
+
   .chain-trigger-join {
-    display: block;
-    color: var(--gold-deep);
-    font-size: 1.15rem;
-    line-height: 1;
-    text-align: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.7rem;
+    height: 0.9rem;
+    min-height: 0.9rem;
+    background: linear-gradient(var(--gold), var(--gold)) center / 100% 2.5px no-repeat;
+  }
+
+  .chain-trigger-join::after {
+    top: 50%;
+    left: 0;
+    border: 0;
+    border-top: 0.38rem solid transparent;
+    border-bottom: 0.38rem solid transparent;
+    border-right: 0.48rem solid var(--gold);
+    transform: translateY(-50%);
   }
 
   .trace-steps {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0.7rem;
-    padding: 1.35rem 0 0;
+    padding: 1.5rem 0 0;
   }
 
   .trace-steps::before {
-    left: 8%;
-    right: 8%;
-    top: 0.52rem;
+    left: 12.5%;
+    right: 12.5%;
+    top: 0.54rem;
     bottom: auto;
     width: auto;
-    height: 1.5px;
+    height: 2px;
   }
 
   .trace-step {
-    padding: 0.85rem 0.25rem 0.15rem;
+    padding: 0.9rem 0.25rem 0.15rem;
     text-align: center;
   }
 
   .trace-step::before {
     left: 50%;
-    top: -1.35rem;
+    top: -1.5rem;
     transform: translateX(-50%);
   }
 }
