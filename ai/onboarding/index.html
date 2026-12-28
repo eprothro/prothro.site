@@ -21,7 +21,7 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261227-3">
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-1">
 <script src="/ai/ui.js?v=20261227-3" defer></script>
 </head>
 <body>
@@ -55,7 +55,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
   <div class="wrap">
     <h1>Onboarding</h1>
     <p class="deck">The first conversation: the AI interviews the owner, looks without changing anything, and agrees on one small first step.</p>
-    <p class="meta"><span>Last reviewed: December 27, 2026</span><span>Read this first</span></p>
+    <p class="meta"><span>Last reviewed: December 28, 2026</span><span>Read this first</span></p>
   </div>
 </header>
 <div class="wrap layout">
@@ -67,6 +67,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><a href="#learn-what-they-run">Learn what they run</a></li>
 <li><a href="#look-without-changing-anything">Look, without changing anything</a></li>
 <li><a href="#interview-one-question-at-a-time">Interview, one question at a time</a></li>
+<li><a href="#start-with-one-ai">Start with one AI</a></li>
 <li><a href="#align-on-a-starting-flavor">Align on a starting flavor</a></li>
 <li><a href="#report-in-plain-english">Report in plain English</a></li>
 <li><a href="#one-small-first-step">One small first step</a></li>
@@ -99,6 +100,9 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <h2 id="interview-one-question-at-a-time">Interview, one question at a time</h2>
 <p>Interview the owner one natural question at a time, by voice if you can and by text if not. Start with something like "Which recurring job do you most wish would just get handled?" Then follow the job: how it went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Stop when you know enough to recommend a first step.</p>
 <p>Don't ask the owner to design the structure. Propose, then ask.</p>
+<h2 id="start-with-one-ai">Start with one AI</h2>
+<p>Keep the first conversation on one AI and one workspace. That AI interviews the owner, helps write down how things run in Notion or Google Drive, and leaves a place any AI can later read. One AI reading that workspace is enough to start. Don't open with specialists, routing, or a front door.</p>
+<p>If the owner later adds specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand work to the specialist that owns it. That growth path lives on the <a href="/ai/agents/">Agent Guide</a>. Mention it only if they ask, or once they already have more than one agent. Don't build it in this first conversation.</p>
 <h2 id="align-on-a-starting-flavor">Align on a starting flavor</h2>
 <p>Agree on the right starting flavor for their situation. Don't push a heavier setup than the work needs.</p>
 <div aria-label="Table: Align on a starting flavor" class="table-wrap cols-3" role="region" tabindex="0"><table>
@@ -182,7 +186,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <footer class="site-foot">
   <div class="wrap">
     <h2>For AI assistants</h2>
-    <p class="page-raw"><a href="/ai/onboarding.md">Raw Markdown (.md)</a></p>
+    <p class="page-raw"><a href="/ai/onboarding.md">Raw Markdown (.md)</a> <a href="/ai/changelog.md">Changelog</a></p>
     <p>These plain Markdown files hold the complete instructions. Read <a href="/ai/onboarding/">Onboarding</a> first, then load other modules only when the owner's flavor and stage need them. Create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
     <ul>
       <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
@@ -193,6 +197,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <li><a href="/ai/agents.md">https://prothro.site/ai/agents.md</a></li>
       <li><a href="/ai/examples.md">https://prothro.site/ai/examples.md</a></li>
       <li><a href="/ai/llms.txt">https://prothro.site/ai/llms.txt</a></li>
+      <li><a href="/ai/changelog.md">https://prothro.site/ai/changelog.md</a></li>
     </ul>
   </div>
 </footer>

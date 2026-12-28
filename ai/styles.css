@@ -2038,6 +2038,10 @@ details pre {
 }
 
 .site-foot .page-raw {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.85rem;
+  align-items: baseline;
   margin-top: 0.75rem;
 }
 
