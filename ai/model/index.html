@@ -21,7 +21,7 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-14">
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-16">
 <script src="/ai/ui.js?v=20261228-14" defer></script>
 </head>
 <body>
@@ -66,9 +66,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <h2>On this page</h2>
 <ul>
 <li><a href="#who-does-what">Who does what</a></li>
-<li><a href="#what-day-to-day-looks-like">What a normal day looks like</a></li>
 <li><a href="#three-questions">Three questions every job answers</a></li>
-<li><a href="#keeping-up-with-renewals">Keeping up with renewals</a></li>
 <li><a href="#what-goes-in-the-brain">What goes in the brain</a></li>
 <li><a href="#meetings-and-transcripts">Meetings and transcripts</a></li>
 <li><a href="#how-your-ai-organizes-it">How your AI organizes it</a></li>
@@ -104,17 +102,13 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
     </div>
   </div>
 </figure>
-<h2 id="what-day-to-day-looks-like">What a normal day looks like</h2>
-<p>Ask your AI, approve the draft, and tell your AI when something should change. Before the first AI step runs, decide where its drafts land, such as your email drafts folder or a “Waiting for my OK” view, and how you approve them from your phone. You do not have to edit the structure by hand. You can always open and edit the pages yourself.</p>
-<p>One AI reading one Shared Brain is enough to start. If you later add specialists, see <a href="/ai/agents/">Agents</a>.</p>
+<p id="what-day-to-day-looks-like">Pick where your AI’s drafts land, such as your email drafts folder, and how you’ll approve them. You can always open and edit the pages yourself. One AI reading one Shared Brain is enough to start. If you later add specialists, see <a href="/ai/agents/">Agents</a>.</p>
 <h2 id="three-questions">Three questions every job answers</h2>
-<p>Every job answers three questions: who handles it, how it's done, and when it happens.</p>
-<h2 id="keeping-up-with-renewals">Keeping up with renewals</h2>
-<p>Keeping up with renewals is one everyday job, whether it is a passport, a car registration, or a business license.</p>
-<figure class="guide-visual renew-visual">
+<p>Every job answers three questions: who handles it, how it’s done, and when it happens. Keeping up with renewals, such as a passport, a car registration, or a business license, is one everyday example.</p>
+<figure class="guide-visual renew-visual" id="keeping-up-with-renewals">
   <div class="renew-board" role="img" aria-labelledby="renew-visual-title renew-visual-desc">
     <p class="sr-only" id="renew-visual-title">Keeping up with renewals, traced up to you</p>
-    <p class="sr-only" id="renew-visual-desc">You are the person in charge. Who handles it: you, or your AI once you trust it with the check. How it's done: look up each renewal date, remind you before it expires, and draft what you need to renew it. When it happens: when you ask, or ahead of each expiration date.</p>
+    <p class="sr-only" id="renew-visual-desc">You are the person in charge. Who handles it: you, or your AI once you trust it with the check. How it’s done: look up each renewal date, remind you before it expires, and draft what you need to renew it. When it happens: when you ask, or ahead of each expiration date.</p>
     <div class="renew-you">
       <strong>You</strong>
       <span>the person in charge</span>
@@ -126,7 +120,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
         <strong>You, or your AI once you trust it with the check</strong>
       </li>
       <li>
-        <span class="renew-kind">How it's done</span>
+        <span class="renew-kind">How it’s done</span>
         <strong>Look up each renewal date, remind you before it expires, and draft what you need to renew it</strong>
       </li>
       <li>
@@ -138,26 +132,23 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
   <figcaption>Trace any job upward and you reach a person.</figcaption>
 </figure>
 <h2 id="what-goes-in-the-brain">What goes in the brain</h2>
-<p>Most people find it hard to picture what they would put in the Shared Brain. Start with the knowledge that only you hold: which mechanic you trust, how you like a bill handled, or which contractor is worth a higher price. That judgment is why you are the only one who can make certain decisions.</p>
-<p>Write that judgment next to the facts. An AI or a new helper can then reason the way you do. Record facts, and also judgment, preferences, history, and why you do things the way you do. Judgment about a person or a company is confidential. It stays in your private workspace and is never quoted to the party it describes.</p>
+<p>Your AI can make calls the way you would once it knows what only you know: which mechanic you trust, how you like a bill handled, or which contractor is worth a higher price. Write that judgment next to the facts, along with your preferences, history, and reasons. Judgment about a person or company is confidential and is never quoted to the party it describes.</p>
 <h2 id="meetings-and-transcripts">Meetings and transcripts</h2>
-<p>Much of what an organization knows is said out loud and never written down: a walkthrough of a job site, a call with a client, a planning meeting. Capturing meetings, even partly, puts their decisions, promises, and details into the record instead of someone’s memory.</p>
-<p>A meeting is treated like any other thing you look up. Each meeting gets a page with its date, who attended, what it was about, a summary, the decisions, and the transcript. The calendar says when a meeting is scheduled. The meeting’s page says what happened.</p>
-<p>Capture can be as light or as automatic as you like. A builder might carry a pocket recorder on site walkthroughs. An organization might use meeting notes inside Notion, or a notes service alongside Zoom, Teams, or Google Meet. Typing or pasting notes by hand works too. These are examples.</p>
-<p>Once a transcript is in the brain, an AI can do the follow-up: draft the decisions, propose a task for each action item, propose updates to records, and draft a follow-up message, all for you to approve. Because the transcript is kept with the records it concerns, you can ask later what was said, and the assistant can answer from it.</p>
-<p>Transcripts are confidential by default. Recording laws differ by place, and in many places everyone in the conversation must agree to be recorded, so tell participants before you record.</p>
+<p>What did the client say about pricing back in May? How has this topic progressed across all our meetings?</p>
+<p>Meeting notes and transcripts are saved in the Shared Brain, and your AI can search them and prepare follow-ups for you to approve.</p>
+<p>Tell participants before you record, since recording laws differ by place.</p>
 <p class="optional-kicker">Optional reading</p>
 <h2 id="how-your-ai-organizes-it">How your AI organizes it</h2>
-<p>A position is a seat, a role is its duties, a responsibility is an outcome, a procedure is the steps, and a trigger is what starts them. You'll rarely need to look at this. Your AI works with it.</p>
+<p>You’ll rarely need this section. Your AI works with it. A position is a seat, a role is its duties, a responsibility is an outcome, a procedure is the steps, and a trigger is what starts them.</p>
 <div id="three-big-ideas">
-<p><strong>The Shared Brain is the durable record.</strong> One plain-language place holds who does what, how it is done, when it happens, and the facts the work depends on. People and AI read it and write back what changed. You can switch tools without losing that knowledge.</p>
-<p><strong>Think in real position names.</strong> A position is a seat, such as estimator or house manager. A role is the duties of that seat. Give each AI a real name that matches the work. Labels such as Helper or Bot 1 hide who owns the work.</p>
-<p><strong>It is not all-or-nothing.</strong> Write down how things work today, pick one or two spots to bring in an AI, and grow from there. Talking it through by voice works especially well.</p>
+<p>The Shared Brain is the durable record of who does what, how, when, and the facts the work depends on, so you can switch tools without losing that knowledge.</p>
+<p>Give each AI a real position name, such as estimator or house manager. Labels like Helper or Bot 1 hide who owns the work.</p>
+<p>It’s not all-or-nothing. Write down how things work today, bring in an AI for one or two spots, and grow from there. Talking it through by voice works well.</p>
 <p>Each workspace keeps its own choices on an Operating policies page.</p>
 </div>
 <h3 id="how-the-workspace-is-organized">How the workspace is organized</h3>
-<p>The workspace is organized the way the organization is: by department, or by area if that word fits better at home. Each area has its own page. That page is the home for its reference notes, its policies, and the lists of real-world things, such as jobs, clients, vehicles, or documents. Anyone, person or AI, can find something by asking which part of the organization it belongs to.</p>
-<p>A separate set of records describes who does the work, how, and when. A procedure does not copy what an area knows. It links to that area’s pages and says what to do with them. Write each procedure for the result: the outcome you want, how the work should come across, how someone who does it well thinks about it, the boundaries that must not be crossed, and what done looks like. See <a href="/ai/examples/#prevent-entropy-as-the-setup-grows">Keep the setup from getting heavier</a>.</p>
+<p>The workspace is organized by department, or by area at home. Each area page holds its notes, policies, and lists of things, such as jobs, clients, vehicles, or documents.</p>
+<p>A separate set of records covers who does the work, how, and when. A procedure links to the area’s pages instead of copying them. It describes the outcome, how the work should come across, the boundaries, and what done looks like. See <a href="/ai/examples/#prevent-entropy-as-the-setup-grows">Keep the setup from getting heavier</a>.</p>
 <div aria-label="Table: How the workspace is organized" class="table-wrap cols-3 stack" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -184,23 +175,20 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </tr>
 </tbody>
 </table></div>
-<p>Two kinds of records stay where they already are.</p>
-<p><strong>The calendar.</strong> Your calendar app holds scheduled events: appointments, inspections, site visits, meetings, and practices. It is the record of when and where an event happens and who is invited. The Shared Brain holds what the calendar cannot: what an event is about, linked to the job, client, or person, and what came of it. A date that belongs to a record, such as an insurance expiration, a renewal, or a due date, stays on that record. An assistant can read your calendar to see when you are free, and it proposes events for you to approve.</p>
-<p><strong>Apps that are already the record.</strong> An app that is already the record for something, such as accounting or job-management software, stays the record. The brain lists it and links to it. Files live in the drive. Secrets live only in a password manager.</p>
+<p><strong>The calendar.</strong> Your calendar holds scheduled events. The Shared Brain holds what an event was about and what came of it. A date that belongs to a record, such as a renewal, stays on that record. Your AI can check when you’re free and propose events for you to approve.</p>
+<p><strong>Apps that are already the record.</strong> An app that is already the record, such as accounting software, stays the record, and the brain links to it. Files live in the drive. Secrets live only in a password manager.</p>
 <h3 id="project-based-businesses">Project-based businesses</h3>
-<p>If your work runs as jobs or projects, the job is the central real-world thing. Give it a jobs list and link everything you look up about a job to its page: the client, the bid, permits, milestones, payments, the meetings and walkthroughs, and the companies working on it. Make a separate list only for what you work with as a list, such as the companies. A single bid, permit, or milestone can sit on the job’s page. People go in a people list, and firms go in a companies list. If job-management software already holds the job, keep the brain’s job page thin: a link to the job there, plus what that software does not hold, such as your judgment, your decisions, and the facts an AI needs.</p>
-<p>Procedures that run once per job, such as preparing a bid, requesting a draw, or closing out a job, start when you ask or when something happens, such as “a milestone is complete.” One-time work for a job goes on the task list, related to the job. Good first AI steps run on request: check certificates of insurance before a draw, draft the weekly client update, list the permits due this week, or turn a recorded site walkthrough into a punch list.</p>
-<p>A sole proprietor is a complete case. If you work alone, you hold every person-held position, and the areas still show where things live and which seat each AI fills. Create an outside position only for an outside party who performs a step in one of your procedures, such as your bookkeeper. Numbered seats, such as Estimator 1 and Estimator 2, matter only once more than one person does the same job.</p>
+<p>If your work runs as jobs, the job is the center. Link everything about a job to its page: the client, bid, permits, milestones, payments, meetings, and companies. Make a separate list only for what you work with as a list, such as companies. If job-management software already holds the job, keep the brain’s job page to a link plus what the software doesn’t hold, such as your judgment and decisions.</p>
+<p>Work that repeats for each job, such as preparing a bid or requesting a draw, starts when you ask or when something happens, such as a completed milestone. One-time work goes on the task list, linked to the job. Good first AI steps: check insurance certificates before a draw, draft the weekly client update, or list permits due this week.</p>
+<p>If you work alone, you hold every position. Add an outside position only for an outside party who does a step, such as your bookkeeper.</p>
 <h3 id="adapting-this-to-a-household">Adapting this to a household</h3>
-<p>The model works for a household with a few adjustments.</p>
 <ul>
-<li><strong>More than one owner.</strong> Both adults can be owners, each with a position of their own. The household’s Operating policies page says who approves what.</li>
-<li><strong>Areas.</strong> Start with three or four area pages, for example Money, Home, Family, and Records. People sits under Family.</li>
-<li><strong>Lists of things.</strong> Create one for each kind of thing you look up often: documents and IDs with expiration dates, vehicles, homes with their systems and maintenance, accounts with no secret data, activities, and meetings if you keep notes of conversations such as a contractor walkthrough or a school conference.</li>
-<li><strong>First AI tasks.</strong> Good first steps run on request: “What’s expiring or due in the next 90 days?”, a renewal reminder, or a maintenance check. Each creates a task only when something needs action.</li>
-<li><strong>The calendar.</strong> Your calendar app stays the record for scheduled events, as described under <a href="#how-the-workspace-is-organized">how the workspace is organized</a>.</li>
+<li><strong>More than one owner.</strong> Both adults can be owners, each with a position of their own. The Operating policies page says who approves what.</li>
+<li><strong>Areas.</strong> Start with three or four, such as Money, Home, Family, and Records.</li>
+<li><strong>Lists.</strong> Documents and IDs with expiration dates, vehicles, homes, accounts with no secret data, activities, and meetings.</li>
+<li><strong>First AI tasks.</strong> “What’s expiring or due in the next 90 days?”, a renewal reminder, or a maintenance check. Each creates a task only when something needs action.</li>
 <li><strong>Lighter words.</strong> Say “area” for department and “duties” for role if that reads better at home.</li>
-<li><strong>Privacy.</strong> Share pages with children’s information only with the people and AIs that need them. An owner’s judgment about a teacher or a contractor is confidential. A second adult can work straight from the pages, without an assistant at all.</li>
+<li><strong>Privacy.</strong> Share pages with children’s information only with the people and AIs that need them. A second adult can work straight from the pages.</li>
 </ul>
 <p class="handoff">When plain pages stop being enough, <a href="/ai/tasks/">Tasks</a> shows how projects, tasks and meetings connect.</p>
 </article>

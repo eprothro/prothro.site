@@ -2648,26 +2648,65 @@ details pre {
 }
 
 @media (max-width: 40rem) {
-  .renew-questions {
-    padding-top: 0.7rem;
+  .renew-board {
+    justify-items: stretch;
   }
 
+  .renew-you {
+    width: 100%;
+    padding-left: 2.5rem;
+    text-align: left;
+  }
+
+  .renew-stem {
+    justify-self: start;
+    height: 1.35rem;
+    margin: 0.12rem 0 -0.42rem calc(1.25rem - 0.75px);
+  }
+
+  .renew-questions,
   .prose .renew-questions {
-    padding-top: 0.7rem;
+    display: grid;
+    gap: 1.05rem;
+    width: 100%;
+    padding: 0;
   }
 
-  .renew-questions::before {
-    top: 0;
-  }
-
+  .renew-questions::before,
   .renew-questions::after {
+    content: none;
+    display: none;
+  }
+
+  .renew-questions li {
+    position: relative;
+    padding: 0 0 0 2.5rem;
+  }
+
+  .renew-questions li::before {
+    left: calc(1.25rem - 0.24rem);
+    top: 0.28rem;
+  }
+
+  .renew-questions li::after {
     content: "";
     position: absolute;
+    left: calc(1.25rem - 0.75px);
     top: 0;
-    left: 0.28rem;
-    width: calc(50% - 0.28rem);
-    height: 1.5px;
+    width: 1.5px;
+    height: calc(100% + 1.05rem);
     background: var(--gold-deep);
+    z-index: 0;
+  }
+
+  .renew-questions li:first-child::after {
+    top: 0.52rem;
+    height: calc(100% - 0.52rem + 1.05rem);
+  }
+
+  .renew-questions li:last-child::after {
+    top: 0;
+    height: 0.52rem;
   }
 }
 
@@ -2695,6 +2734,12 @@ details pre {
 
 .prose .renew-questions {
   padding-left: 1.15rem;
+}
+
+@media (max-width: 40rem) {
+  .prose .renew-questions {
+    padding-left: 0;
+  }
 }
 
 .prose .trace-step + .trace-step,
