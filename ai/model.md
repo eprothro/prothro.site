@@ -89,7 +89,7 @@ Expect one sitting for the first interview. It works well by voice; if your assi
 
 ## What day to day looks like
 
-Nothing acts on its own until you say so. Before the first agent runs, decide where its drafts land (for example, your email drafts folder or a "Waiting for my OK" view in the Shared Brain) and how you approve them from your phone. To run a procedure, ask the assistant ("run the insurance check"). To change something, tell the assistant, and it updates the Shared Brain. You don't have to edit the registry by hand.
+Nothing acts on its own until you say so. By default, the AI prepares drafts and you approve them. When you and your AI set up work that produces drafts, decide then where those drafts land (for example, your email drafts folder or a "Waiting for my OK" view in the Shared Brain) and how you approve them, such as from your phone. To run a procedure, ask the assistant ("run the insurance check"). To change something, tell the assistant, and it updates the Shared Brain. You don't have to edit the registry by hand.
 
 Once you have several specialist agents, give one generalist Executive Assistant your main everyday channel, such as texting or your default chat. It becomes a single front door, so you don't have to remember which specialist to message: it handles quick asks itself and passes specialized work to the right specialist.
 
