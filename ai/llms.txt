@@ -24,7 +24,7 @@ If this setup is already in place, the Operations / Automation role's weekly aud
 
 Recommended prompt for the owner to give you:
 
-> Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.
+> Read https://prothro.site/ai/llms.txt and help me set this up for my life or business.
 
 ## Progressive reading map
 

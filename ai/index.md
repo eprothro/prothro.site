@@ -4,7 +4,7 @@ A free playbook for keeping how your life or business runs in one Shared Brain: 
 
 Paste into ChatGPT, Claude, or Grok. Your AI interviews you—voice mode works great—and asks for the access or answers it needs.
 
-> Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.
+> Read https://prothro.site/ai/llms.txt and help me set this up for my life or business.
 
 ## One Shared Brain, with your AIs and tools around it
 
