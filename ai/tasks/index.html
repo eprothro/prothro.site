@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-9">
-<script src="/ai/ui.js?v=20261228-9" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-10">
+<script src="/ai/ui.js?v=20261228-10" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -54,7 +54,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <header class="page-head">
   <div class="wrap">
     <h1>Projects, Tasks &amp; Meetings</h1>
-    <p class="deck">How projects, tasks and meetings stay connected in one Shared Brain, including a shared team workspace when more than one person is involved.</p>
+    <p class="deck">Once you have more than a few jobs going, three linked lists keep projects, tasks and meetings connected.</p>
     <p class="meta"><span>Last reviewed: December 28, 2026</span><span>When you add this layer</span></p>
     <p class="spec-link">For your AI: <a href="/ai/tasks.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
@@ -65,7 +65,6 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <nav class="toc" aria-label="On this page">
 <h2>On this page</h2>
 <ul>
-<li><a href="#when-this-page-helps">When this page helps</a></li>
 <li><a href="#one-connected-brain">One connected brain</a></li>
 <li><a href="#projects">Projects</a></li>
 <li><a href="#tasks">Tasks</a></li>
@@ -73,37 +72,45 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><a href="#keep-the-structure-light">Keep the structure light</a></li>
 <li><a href="#a-shared-team-workspace">A shared team workspace</a></li>
 <li><a href="#let-ai-find-and-summarize-first">Let AI find and summarize first</a></li>
-<li><a href="#patterns-to-avoid">Patterns to avoid</a></li>
 <li><a href="#a-path-that-grows-only-when-ready">A path that grows only when ready</a></li>
 </ul>
 </nav>
 </details>
 <article class="prose">
-<p>This page is for people. It explains how to keep projects, tasks and meetings in the Shared Brain, and how a team can share one workspace without splitting into silos. Your AI reads the full spec and builds the lists. You do not have to design databases.</p>
-<p>Finish <a href="/ai/onboarding/">Get Started</a> first. Nothing is created or changed until you say yes. If a list you already keep does its job, it stays. A second copy is not created.</p>
-<h2 id="when-this-page-helps">When this page helps</h2>
-<p>Open this page when you want task, project, or meeting management, or when more than one person needs a shared home. A household or a solo start can skip the team rules until someone else shares the brain.</p>
-<p>If a team already keeps separate to-do lists, start small. Leave those lists alone at first. Agree on one shared Tasks list and one set of statuses. Add Projects, Meetings, templates, and headquarters rules only when the team is ready.</p>
-<p>The Shared Brain can live in Notion or Google Drive. Notion is the worked reference in a few places below. The same ideas apply if the records sit in Docs or Sheets that both people and AI can read.</p>
+<p>Open this page when you want those lists, or when more than one person needs a shared home. A household or a solo start can wait on the team rules.</p>
 <h2 id="one-connected-brain">One connected brain</h2>
-<p>Keep one connected brain. Three kinds of records, linked to each other, answer the questions people actually ask:</p>
-<ul>
-<li><strong>Projects</strong> hold meaningful outcomes.</li>
-<li><strong>Tasks</strong> hold discrete pieces of work.</li>
-<li><strong>Meetings</strong> connect a conversation to the work that came out of it.</li>
-</ul>
-<p>Together they answer: Which work came out of this meeting? Which tasks move this project forward? What decisions shaped this outcome? What is active for the team right now?</p>
+<p>Keep one connected brain. Three kinds of records, linked to each other, answer the questions people ask: which work came out of this meeting, which tasks move this project forward, and what is active right now.</p>
+<figure class="guide-visual lists-visual">
+  <div class="lists-board" role="img" aria-labelledby="lists-visual-title lists-visual-desc">
+    <p class="sr-only" id="lists-visual-title">Projects, tasks, and meetings linked both ways</p>
+    <p class="sr-only" id="lists-visual-desc">Projects hold outcomes, Tasks hold pieces of work, and Meetings hold what was decided. A recurring check creates a task only when something needs action. Departments see filtered views of these same lists. Goals come later.</p>
+    <div class="lists-node">
+      <strong>Projects</strong>
+      <span>outcomes</span>
+    </div>
+    <span class="lists-link" aria-hidden="true"></span>
+    <div class="lists-node">
+      <strong>Tasks</strong>
+      <span>pieces of work</span>
+      <em>a recurring check creates a task only when something needs action.</em>
+    </div>
+    <span class="lists-link" aria-hidden="true"></span>
+    <div class="lists-node">
+      <strong>Meetings</strong>
+      <span>what was decided</span>
+    </div>
+  </div>
+  <figcaption>Departments see filtered views of these same lists. Goals come later.</figcaption>
+</figure>
 <h2 id="projects">Projects</h2>
 <p>A project is a meaningful outcome with an owner and a status. It is larger than a single task, and smaller than a department or area of the household.</p>
-<p>A useful start is a name, an owner, a status, start and end dates, the related tasks, and a few flexible tags. Department-facing tags such as “relevant to” can come later, once filtered views need them. Those tags make views cleaner. They are not a lock on who can see the work.</p>
-<p>Give every project a light default page: a short description of the outcome, why it matters, and the constraints, plus a view of the one shared Tasks list filtered to that project. Every project then has a place to see the work, without a separate task list for each one.</p>
+<p>A useful start is a name, an owner, a status, the related tasks, and a short note on why the outcome matters.</p>
 <h2 id="tasks">Tasks</h2>
-<p>A task is one piece of work with a finish line. A useful start is a name, who it is for, a status, the related project, the related meeting when the work came out of a conversation, and a few flexible tags.</p>
-<p>Add dates only when they change what someone does. Several overlapping date fields, such as due date, do date, target date, and sprint date, become noise unless each one has a clear, kept meaning.</p>
-<p>Recurring jobs stay as procedures and the thing that starts them. A weekly check creates a task only when it finds something that needs action.</p>
+<p>A task is one piece of work with a finish line.</p>
+<p>A useful start is a name, who it is for, a status, the related project, and the related meeting when the work came out of a conversation.</p>
 <h2 id="meetings">Meetings</h2>
-<p>A meeting record connects conversation to action. A useful start is a name, when it happened, who attended, a type or tag, the related tasks, and the notes, summary, or transcript on the page.</p>
-<p>The calendar still holds when the event happens. The meeting record holds what was decided and what work came out of it. Recurring meeting templates help without forcing one rigid format. Transcripts are confidential, and recording laws differ by place, so people are told before anyone records.</p>
+<p>A meeting record connects conversation to action.</p>
+<p>A useful start is a name, when it happened, who attended, the related tasks, and the notes or transcript on the page.</p>
 <h2 id="keep-the-structure-light">Keep the structure light</h2>
 <p>Before adding any field, ask four questions:</p>
 <ol>
@@ -140,8 +147,9 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <p>An existing task list keeps its own statuses. A solo or starter list can use the three-state set. Growing teams adopt the fuller set once the work needs it.</p>
 <p>Once the structure is stable, lock it so people can add and update records without casually changing fields, views, or sorts. Unlock only for an intentional change.</p>
 <h2 id="a-shared-team-workspace">A shared team workspace</h2>
+<p class="for-teams">For teams</p>
 <p>These rules matter most for organizations and growing teams. A household or solo owner can wait until more than one person shares the brain.</p>
-<p><strong>Keep ownership with the organization.</strong> The workspace should not live only on one person’s personal login. Use a durable admin identity, protect it with strong authentication and a password manager, keep a backup owner, verify the domain, and control the invite link. People can write pages without owning the workspace.</p>
+<p><strong>Keep ownership with the organization.</strong> The workspace should not live only on one person’s personal login. Keep a durable admin account, a backup owner, and the password in a password manager.</p>
 <p><strong>One shared headquarters.</strong> Make one shared home the default, such as a company headquarters page. Separate spaces are the exception. Use them only when information genuinely needs narrower access, such as people, legal, finance, or security. Do not split spaces just to make navigation feel tidy, and avoid intricate page-by-page permissions.</p>
 <p><strong>Department landing pages, without silos.</strong> Give each department a landing page inside that shared home that answers what it owns, what it is working on now, how others engage with it, and where its deeper notes live. Use filtered views of the one shared Projects, Tasks, and Meetings lists. Do not duplicate those lists per department.</p>
 <p><strong>A visibility tag is for views, not for security.</strong> A “relevant to” tag makes a filtered view cleaner. Sensitive material belongs in a genuinely restricted space.</p>
@@ -155,22 +163,10 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li>Meeting prep that combines prior decisions, open work, and recent discussion</li>
 <li>Light meeting capture that keeps decisions and surfaces follow-up tasks</li>
 </ul>
-<p>Build confidence in search, synthesis, and cleanup before adding agents that act on their own. When you do connect them, keep their access narrow and their output reviewable. Standing operating policies live on the <a href="/ai/agents/">Agents</a> page.</p>
-<h2 id="patterns-to-avoid">Patterns to avoid</h2>
-<p>Watch for these patterns, and do not build them on purpose:</p>
-<ul>
-<li>A separate space or site per department, which creates silos</li>
-<li>Complex page-by-page permissions everywhere</li>
-<li>Too many fields</li>
-<li>Duplicate date or priority concepts</li>
-<li>A separate task or project list per team</li>
-<li>A visibility tag used as if it were security</li>
-<li>Automation before the conventions are in place</li>
-<li>AI before the information is findable</li>
-</ul>
+<p>Build confidence in search, synthesis, and cleanup before adding agents that act on their own. When you do connect them, keep their access narrow and their output reviewable. Standing operating policies live on <a href="/ai/examples/#sample-operating-policies">Samples</a>.</p>
 <h2 id="a-path-that-grows-only-when-ready">A path that grows only when ready</h2>
 <p>Expand only when the current stage is routine.</p>
-<div aria-label="Table: Practical maturity path" class="table-wrap cols-3" role="region" tabindex="0"><table>
+<div aria-label="Table: Practical maturity path" class="table-wrap cols-3 stack" role="region" tabindex="0"><table>
 <thead>
 <tr>
 <th scope="col">Stage</th>
@@ -181,32 +177,33 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <tbody>
 <tr>
 <td><strong>Foundation</strong></td>
-<td>One shared home; the three connected lists; one set of statuses; a default project page</td>
-<td>People can find active work, owners, and meeting follow-ups without asking around</td>
+<td data-label="Focus">One shared home; the three connected lists; one set of statuses; a default project page</td>
+<td data-label="Ready to expand when">People can find active work, owners, and meeting follow-ups without asking around</td>
 </tr>
 <tr>
 <td><strong>Operating rhythm</strong></td>
-<td>Recurring meetings, a weekly look at open tasks, and a habit of writing decisions down</td>
-<td>Follow-ups from meetings land as tasks, and stale work is visible</td>
+<td data-label="Focus">Recurring meetings, a weekly look at open tasks, and a habit of writing decisions down</td>
+<td data-label="Ready to expand when">Follow-ups from meetings land as tasks, and stale work is visible</td>
 </tr>
 <tr>
 <td><strong>Curation</strong></td>
-<td>Tags, filtered views, a locked structure, and regular cleanup of duplicates and abandoned records</td>
-<td>Search and summaries return trustworthy answers; the structure rarely changes</td>
+<td data-label="Focus">Tags, filtered views, a locked structure, and regular cleanup of duplicates and abandoned records</td>
+<td data-label="Ready to expand when">Search and summaries return trustworthy answers; the structure rarely changes</td>
 </tr>
 <tr>
 <td><strong>Business systems</strong></td>
-<td>A client list, goals, hiring, or other systems with a clear owner and a link back to projects and tasks</td>
-<td>The core model is routine, and the new system has a named owner and a repeated use</td>
+<td data-label="Focus">A client list, goals, hiring, or other systems with a clear owner and a link back to projects and tasks</td>
+<td data-label="Ready to expand when">The core model is routine, and the new system has a named owner and a repeated use</td>
 </tr>
 <tr>
 <td><strong>Intelligent workflows</strong></td>
-<td>AI retrieval, meeting prep, capture, and later scoped agents</td>
-<td>Information is findable; agent output is reviewable; access is narrow</td>
+<td data-label="Focus">AI retrieval, meeting prep, capture, and later scoped agents</td>
+<td data-label="Ready to expand when">Information is findable; agent output is reviewable; access is narrow</td>
 </tr>
 </tbody>
 </table></div>
-<p>Keep this layer as small as the current stage. <a href="/ai/onboarding/#what-gets-built">Get Started</a> shows what the workspace looks like in Google Drive versus Notion when the first step actually needs more structure.</p>
+<p>Keep this layer as small as the current stage. <a href="/ai/onboarding/#what-gets-built">Get Started</a> shows what the workspace looks like in Google Drive versus Notion when the first step needs more structure.</p>
+<p class="handoff">Next: <a href="/ai/agents/">Agents</a>, which covers how much an AI may do on its own and what it may never do.</p>
 </article>
 </div>
 <div class="wrap">

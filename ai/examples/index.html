@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-9">
-<script src="/ai/ui.js?v=20261228-9" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-10">
+<script src="/ai/ui.js?v=20261228-10" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -54,7 +54,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <header class="page-head">
   <div class="wrap">
     <h1>Samples</h1>
-    <p class="deck">One household’s operating policies, three jobs traced from start to finish, and practices you can borrow.</p>
+    <p class="deck">See it in use: one household's choices, then three jobs followed from start to finish.</p>
     <p class="meta"><span>Last reviewed: December 28, 2026</span></p>
     <p class="spec-link">For your AI: <a href="/ai/examples.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
@@ -79,9 +79,8 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </nav>
 </details>
 <article class="prose">
+<p>Everything here is illustrative. People are named by position, such as Owner 1 and Owner 2, and the household examples are composites. Replace them with your own.</p>
 <div class="spotlight"><p>Writing a new procedure? Talk it through first.</p><p>Let the AI interview you by voice for about ten minutes, one question at a time, then review the draft it writes. <a href="#interview-the-owner-by-voice-before-writing-a-role-or-procedure">Go to the voice interview</a>.</p></div>
-<p>This page is for people. It shows the Shared Brain in use: one household’s operating policies, three jobs traced from start to finish, and habits that keep a setup usable as it grows. Everything here is illustrative. People are named by position, such as Owner 1 and Owner 2, and the household examples are composites. Replace them with your own.</p>
-<p>Your AI reads the full spec, including the household sample as a complete page it can adapt. This page keeps the same substance in language written for a person.</p>
 <h2 id="sample-operating-policies">Operating policies</h2>
 <p>The model is written for any household or organization. Each workspace keeps its own choices on an Operating policies page. Where that page differs from a default on the <a href="/ai/agents/">Agents</a> page, the owner’s page wins. The sample below is one household’s page.</p>
 <p>This owner chose to let agents send some messages without asking first. That is this household’s choice. Unless you decide otherwise, your agents only prepare drafts.</p>
@@ -90,15 +89,20 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <p>This page holds this household’s own choices. Where a rule here differs from a default, this page wins for this workspace.</p>
 <h4 id="sending-email-and-messages">Sending email and messages</h4>
 <p>When an agent is highly confident that it is following the owner’s intent, even if the owner did not spell it out, it acts and sends rather than handing over a draft. When it is not highly confident, it drafts and asks. Agents send from Owner 1’s email. They never label, archive, or delete the owner’s email. The agent whose position owns a subject, such as the Records Manager for household documents, owns what the message says.</p>
-<h4 id="notifications">Notifications</h4>
-<p>This household uses two-tier comms. A specialist’s own chat is its working desk and record. It may keep routine notes, check details, and status logs there, with no assumption that the owner will see or answer them.</p>
+<details class="sample-fold" open>
+<summary id="notifications">Notifications</summary>
+<p>This household keeps a specialist’s own chat as its working desk and record. It may keep routine notes, check details, and status logs there, with no assumption that the owner will see or answer them.</p>
 <p>The front door is the path to the owner. When a specialist needs the owner’s input and the request is urgent, or a note in its own chat has gone stale, it sends a concise brief to the Executive Assistant, with a recommendation and a yes-or-no question. That is level 4 of <a href="/ai/agents/#the-agency-ladder">the agency ladder</a>. The Executive Assistant sends a weak or overly long request back to be tightened. It honors quiet windows the owner sets, such as holding texts until morning. It texts approved escalations to the owner, naming which agent needs input, and relays the reply.</p>
 <p>When a topic needs a longer conversation, a specialist can ask the Executive Assistant to arrange a call. The specialist names itself, the estimated minutes, the topic, and the questions. The Executive Assistant asks the owner whether that call can happen now, or what time works. It never cold-dials on a timer. If the owner says yes, it places the call, runs the specialist’s questions, and brings the takeaways back to the specialist.</p>
 <p>A note in a specialist’s own chat is not a message the owner is assumed to see. Notifications are never rows on the task list.</p>
-<h4 id="agent-names-and-outside-sign-off">Names, and how an agent signs</h4>
-<p>An agent is named with a short, plain noun for the work and the real position it holds, such as “Records · Household Records Manager.” Fun or persona names do not scale, because agents route by name. The Executive Assistant may have a persona name, because it is the front door. Procedures still refer to positions.</p>
+</details>
+<details class="sample-fold" open>
+<summary id="agent-names-and-outside-sign-off">Names, and how an agent signs</summary>
+<p>An agent is named with a short, plain noun for the work and the real position it holds, such as “Records · Household Records Manager.” Fun names do not scale, because agents route by name. The Executive Assistant may have a personal name, because it is the front door. Procedures still refer to positions.</p>
 <p>In messages to anyone outside its own chat, an agent signs so a recipient can see that an AI wrote it, for example “Records (AI Agent) · Household Records Manager.”</p>
-<h4 id="org-chart">Who sits where</h4>
+</details>
+<details class="sample-fold" open>
+<summary id="org-chart">Who sits where</summary>
 <p>Owner 1 and Owner 2 each hold an owner position. Every position held by an agent reports to Owner 1. The seats use real, domain-aware names:</p>
 <ul class="seat-list">
 <li><strong>Finance Manager</strong> <span>held by Finances</span></li>
@@ -109,11 +113,15 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><strong>Task Manager</strong> <span>held by Tasks</span></li>
 <li><strong>Facilities Manager</strong> <span>held by Facilities</span></li>
 </ul>
-<p>The organization runs on RACI even when the letters never appear: the right positions do the right things. The front door knows who owns what, consults the owning specialist, and hands execution to that specialist.</p>
-<h4 id="weekly-audit">Weekly audit</h4>
+<p>The right positions do the right things, even when no one uses a special label for that. The front door knows who owns what, consults the owning specialist, and hands execution to that specialist.</p>
+</details>
+<details class="sample-fold" open>
+<summary id="weekly-audit">Weekly audit</summary>
 <p>The Operations / Automation role is this household’s IT guy. It owns keeping the operating system healthy and current. In this sample, the Automation Manager position, held by the Automation agent, staffs that role. The weekly audit is one of its procedures.</p>
-<p>Every Monday around 8:00 AM, it compares what is written with what is actually running, reviews procedures against the right-altitude standard, and reads <a href="/ai/changelog.md">the changelog</a> for new architectural recommendations. High-confidence, low-risk improvements that the owner’s autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in the Automation agent’s own workspace. Lower-confidence or consequential questions go to the Executive Assistant, the front door, as a concise brief in plain language. It recommends one improvement each week.</p>
-<h4 id="data-and-files">Data and files</h4>
+<p>Every Monday around 8:00 AM, it compares what is written with what is running, reviews procedures against the right-altitude standard, and reads <a href="/ai/changelog.md">the changelog</a> for new architectural recommendations. High-confidence, low-risk improvements that the owner’s autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in the Automation agent’s own workspace. Lower-confidence or consequential questions go to the Executive Assistant, the front door, as a concise brief in plain language. It recommends one improvement each week.</p>
+</details>
+<details class="sample-fold" open>
+<summary id="data-and-files">Data and files</summary>
 <ul>
 <li>Judgment about outside people and companies is confidential and is never quoted to them.</li>
 <li>Confidential and internal data live in the shared household workspace or the household drive.</li>
@@ -124,7 +132,9 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li>A document row may be moved to the trash without asking only when the Records agent is highly confident that a newer document replaces it. Otherwise it is marked superseded.</li>
 <li>Social Security card scans are secret and live only in the password manager.</li>
 </ul>
-<h4 id="working-with-the-owner">Working with the owner</h4>
+</details>
+<details class="sample-fold" open>
+<summary id="working-with-the-owner">Working with the owner</summary>
 <ul>
 <li>The owner describes how the household runs in ordinary terms: who handles what, what happens when, and what an agent may do on its own. The agent chooses where that belongs and describes the change back in plain language.</li>
 <li>The agent leads with its recommendation, then asks clear yes-or-no questions.</li>
@@ -132,11 +142,21 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li>It asks before it changes who is accountable, who gets contacted, how much an agent may do on its own, or where existing pages live.</li>
 <li>When an instruction may be one-time, it asks whether it is a one-off or a standing rule. A one-off becomes a task.</li>
 </ul>
+</details>
 </div>
 <p>Compared with the defaults, this owner changed four things: agents may send when they are highly confident of the owner’s intent; urgent requests reach the owner by text through one gatekeeping assistant; superseded document rows may be retired by the Records agent without asking; and escalations are written with a recommendation. Everything else records choices the defaults leave open, such as naming, notification channels, and where files live.</p>
 <h2 id="worked-chains">Three jobs, start to finish</h2>
 <p>Each example follows one real position from the area it belongs to down to what starts the work. The first is a small-business job. The next two are household jobs.</p>
 <h3 id="chain-1-a-subcontractor-insurance-check-small-business">A subcontractor insurance check</h3>
+<figure class="guide-visual trace-visual">
+  <p class="sr-only" id="trace-visual-title">The insurance check, from start to what the owner sees</p>
+  <ol class="trace-steps" aria-labelledby="trace-visual-title">
+    <li class="trace-step"><strong>What starts it</strong><span>The owner asks, “run the insurance check”, or later Mondays at 7:00 AM.</span></li>
+    <li class="trace-step"><strong>What the AI checks</strong><span>The companies on active jobs and each certificate’s expiration, flagging any that expire within 30 days or are missing.</span></li>
+    <li class="trace-step"><strong>What it prepares</strong><span>A drafted request and a task for each gap, with nothing sent without approval.</span></li>
+    <li class="trace-step"><strong>What the owner sees</strong><span>The results and the drafts to approve.</span></li>
+  </ol>
+</figure>
 <p>This example traces one job for a sole-proprietor home builder. The names and tools are invented.</p>
 <ol class="chain">
 <li><strong>Area: Administration.</strong> Contracts, insurance, licenses, and compliance. The builder holds the Owner position and heads every area. The companies list, one page per subcontractor or vendor, lives under Administration. Jobs live under the area that runs the work, such as Construction.</li>
@@ -151,10 +171,10 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <ol class="chain">
 <li><strong>Area: Finance.</strong> Money, statements, budget, and accounts. Owner 1 heads the area.</li>
 <li><strong>Seat: Finance Manager.</strong> Held by the Finances agent. It reports to Owner 1. It keeps the household’s financial records current: the annual statement, the monthly spending review, and the budget. It can reach email, the budget spreadsheet, the cloud drive, and the bank feed. It signs outside messages so a recipient can see that an AI wrote them.</li>
-<li><strong>Outcomes.</strong> Each month, the owners know how spending compared with the budget, and nothing unexpected goes unnoticed. The budget stays current and reflects how the household actually spends. Neither outcome names a tool, a performer, or a step. The budget is a baseline. Fun spending is treated as living life. A monthly look is a sanity check.</li>
+<li><strong>Outcomes.</strong> Each month, the owners know how spending compared with the budget, and nothing unexpected goes unnoticed. The budget stays current and reflects how the household spends. Neither outcome names a tool, a performer, or a step. The budget is a baseline. Fun spending is treated as living life. A monthly look is a sanity check.</li>
 <li><strong>Steps.</strong> After each statement cycle closes, add the new transactions and categorize them. Separate household from business spending. Leave out transfers between the household’s own accounts. Compare spending with the budget and with the previous month. Call out large charges, new merchants, duplicate charges, fees, and subscription changes. Write the review in a warm tone that never shames, and ask about unclear charges. Send it to Owner 1 and Owner 2 under the owner’s standing permission for this routine. Show account numbers only as the last four digits. Never move money.</li>
 <li><strong>Replies and budget changes.</strong> When an owner replies in the review thread, record what they said and answer in the same thread. When an owner decides on a budget line, update the budget sheet only after they approve it. Propose a change only when several months show a consistent pattern.</li>
-<li><strong>What starts it.</strong> The review runs monthly on the 29th around 9:00 AM, with March 1 as the stand-in for February in years without a February 29. A reply in the review thread starts the reply steps. An owner asking Finances to change a budget line starts the budget update. The schedule can change without rewriting the steps.</li>
+<li><strong>What starts it.</strong> The review runs monthly on the 29th around 9:00 AM. A reply in the review thread starts the reply steps. An owner asking Finances to change a budget line starts the budget update. The schedule can change without rewriting the steps.</li>
 </ol>
 <p>Owner 1 stays accountable at every step. The steps could be followed cold. No credentials or account numbers appear in the records.</p>
 <h3 id="chain-3-a-weekly-health-and-habit-check-in-household">A weekly health and habit check-in</h3>
@@ -168,7 +188,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </ol>
 <h2 id="best-practices">Practices you can borrow</h2>
 <section class="feature"><h3 id="interview-the-owner-by-voice-before-writing-a-role-or-procedure">Interview by voice before writing a role or procedure</h3>
-<p>When standing up a new role or procedure, have the AI interview you out loud. People describe how they actually decide much more naturally in conversation than in writing, and the follow-up questions catch the rules of thumb that a written spec leaves out.</p>
+<p>When standing up a new role or procedure, have the AI interview you out loud. People describe how they decide much more naturally in conversation than in writing, and the follow-up questions catch the rules of thumb that a written spec leaves out.</p>
 <ol>
 <li><strong>Set aside about 10 minutes</strong> for a voice conversation. Say what the interview is for.</li>
 <li><strong>The AI asks one question at a time</strong> and follows up. Useful questions: What is this role for? Walk me through the last time this happened. How do you decide? What does good look like, and what does bad look like? What should never happen? When should this happen? Where do the facts live today?</li>
@@ -186,21 +206,20 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li>Build only the records the first procedure touches. Keep the area, the role, and the outcome even when there is only one of each, so the setup can grow without being rebuilt.</li>
 </ul>
 <h3 id="keep-platform-mechanics-out-of-procedures">Keep tool settings out of the steps</h3>
-<p>A procedure says what to do and names the records it uses. It does not name a routine, a bot setting, or a platform feature. How a schedule actually runs, and how an assistant is wired, live with that assistant. That is what lets you move to a different AI without rewriting the steps.</p>
+<p>A procedure says what to do and names the records it uses. It does not name a routine, a bot setting, or a platform feature. How a schedule runs, and how an assistant is wired, live with that assistant. That is what lets you move to a different AI without rewriting the steps.</p>
 <h3 id="prevent-entropy-as-the-setup-grows">Keep the setup from getting heavier</h3>
-<p>As a setup grows, the written rules tend to get heavier. A one-off correction becomes a standing instruction, and two pages start saying the same thing in different words. Two habits keep the setup sharp: write at the right altitude, and run a periodic anti-entropy audit.</p>
+<p>As a setup grows, the written rules tend to get heavier. A one-off correction becomes a standing instruction, and two pages start saying the same thing in different words. Two habits keep the setup sharp: write at the right altitude, and run a weekly audit.</p>
 <h4 id="write-procedures-and-guidance-at-the-right-altitude">Write procedures and guidance at the right altitude</h4>
 <p>Long, rigid rule lists become brittle as a system grows. Write for the result:</p>
 <ul>
-<li>State the desired outcome, the persona, tone and approach, and the mental model: what this job is for, how someone who does it well thinks about it, and how they come across while doing it.</li>
+<li>State the desired outcome, how the work should come across, and how someone who does it well thinks about it.</li>
 <li>Name only the hard boundaries: safety, spending, approvals, and other non-negotiables.</li>
 <li>Give concrete “done” criteria, or a short example, where they help.</li>
 <li>Leave the method to the model’s reasoning, unless an exact format or sequence is itself the requirement.</li>
 </ul>
 <p>A procedure can still use numbered steps when another person or AI needs to follow the work cold.</p>
-<h4 id="run-a-weekly-anti-entropy-audit">Run a weekly anti-entropy audit</h4>
-<p>Writing at the right altitude slows the pile-up. The Operations / Automation role, your own IT guy, owns keeping the operating system healthy and current. The weekly audit is one of its procedures. In a multi-agent setup, a dedicated specialist can staff that role. In a single-AI setup, your one AI wears that role when it runs the procedure.</p>
-<p>Once a week, compare what is written in the brain with what is actually running, and review procedures against the right-altitude standard. Spot accumulated micro-rules, patched exceptions, and duplicated instructions, then prune them or fold them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Read <a href="/ai/changelog.md">the changelog</a>, evaluate new architectural recommendations against your actual setup, and apply high-confidence, low-risk improvements within your autonomy rules. Keep full notes in the role’s own workspace. Escalate only lower-confidence or consequential questions through the front door, in plain language. Pick one concrete improvement each week. The <a href="#weekly-audit">weekly audit</a> in the household sample is one way to run this.</p>
+<h4 id="run-a-weekly-anti-entropy-audit">Run a weekly audit</h4>
+<p>The full weekly audit is in the household sample’s <a href="#weekly-audit">weekly audit</a>.</p>
 <h3 id="choose-the-ai-tools-at-the-edges">Choose the AI tools</h3>
 <p><strong>The trap to avoid is a setup that only you can update.</strong> A common way for an AI setup to go wrong is to keep the instructions inside each tool’s own settings. Often you are the only one who can edit them. When a preference changes, you have to find five different boxes and edit each one by hand, and the one you miss keeps following the old rule.</p>
 <p>Look for a tool that can read and edit the Shared Brain, that can set itself up and keep itself up to date, that can start work without you if the job calls for that, and that asks first before it sends, spends, or deletes anything.</p>
@@ -227,7 +246,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <tr>
 <td><strong>ChatGPT</strong></td>
 <td data-label="Good for">General chat and voice. Many people already know it, so it is a good place to start if it is what you use. It can connect to Notion and run scheduled tasks.</td>
-<td data-label="Watch for">You edit a project’s instructions by hand, so they easily become a silo. If you have no live connector, use the <a href="/ai/onboarding/#day-2-without-a-connector">Day 2 paste-and-return loop</a>.</td>
+<td data-label="Watch for">You edit a project’s instructions by hand, so they easily become a silo. If you have no live connector, see <a href="/ai/onboarding/#day-2-without-a-connector">picking up again in a fresh chat</a>.</td>
 </tr>
 <tr>
 <td><strong>Notion AI</strong></td>
@@ -270,23 +289,21 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </tr>
 </tbody>
 </table></div>
-<p>Notion Plus is priced per member, so a second member adds to the cost. Among the free plans, Claude can connect to both Google Drive and Notion. ChatGPT Free is more limited there, so you may need to paste text in or upload files. That Day 2 loop is on <a href="/ai/onboarding/#day-2-without-a-connector">Get Started</a>.</p>
+<p>Notion Plus is priced per member, so a second member adds to the cost. Among the free plans, Claude can connect to both Google Drive and Notion. ChatGPT Free is more limited there, so you may need to paste text in or upload files. <a href="/ai/onboarding/#day-2-without-a-connector">Picking up again in a fresh chat</a> is on Get Started.</p>
 <h4 id="starting-in-google-drive-before-paying-for-notion">Starting in Google Drive before paying for Notion</h4>
 <p><strong>Day 1 is one plain doc for one job.</strong> Starting for $0 in Google Drive means one Google Doc that describes one job: how you do it today, what done looks like, and what must never happen without your approval. That is enough to prove the idea.</p>
 <p><strong>How it maps, later.</strong> Organized folders and separate Sheets are the later growth shape, added only once you outgrow one doc. Folders can then serve as the hierarchy. Separate Sheets can hold separate areas, such as projects and tasks apart from operations. Docs can hold the written rules. That shape is useful. It is not the Day 1 start.</p>
 <p><strong>The trade-off.</strong> In Drive, nothing formally connects a row in one Sheet to a row in another, or to a Doc. Notion has real links between lists, and each row is also a page. In Drive you link things with IDs or URLs, and the AI takes more steps to answer a question.</p>
 <p><strong>Easy to migrate later.</strong> Once the setup proves its value, you may want those real links. An AI can then read what you wrote and migrate it into Notion. You keep everything you wrote down.</p>
 <h3 id="two-seats-to-add-as-you-grow">Two seats to add as you grow</h3>
-<p>Once you are past the first couple of procedures, two coordinating positions tend to take the most work off you. Each one reports to an owner and follows the same approval rules as any other agent. One agent can cover both at first. In a single-AI setup, your one AI can wear both roles when the work calls for them. These seats belong to the later scaling layer on <a href="/ai/agents/">Agents</a>. One AI is enough to start.</p>
-<p><strong>The front-door assistant.</strong> You talk to one place, in plain terms, and do not have to remember which agent or page covers what. This assistant answers quick questions, passes specialist or recurring work to the position that owns it, and brings back the result or the one question that needs your decision. A specialist’s own chat is its working desk, not a message you are assumed to see.</p>
-<p><strong>The Operations / Automation role</strong> (called the Automation Manager in the household sample). This is your own IT guy. It owns keeping the operating system healthy and current, so you never have to become a database administrator. The weekly audit is one of its procedures. It turns a decision such as “check the insurance certificates on Fridays from now on” into the right record, keeps the other agents aligned when a rule changes, and runs the weekly audit: compare what is written with what is running, read the changelog, apply high-confidence low-risk improvements, keep full notes in its own workspace, and escalate consequential questions through the front door.</p>
-<p>Add the front door when you start to wonder which agent to ask. Staff the Operations / Automation role when keeping the records up to date starts to feel like a job. With one or two procedures, you do not need either as a dedicated seat: one AI can wear the IT-guy role when it runs the audit.</p>
+<p>Once a few procedures are in place, a front-door assistant and an Operations / Automation role take the most coordination off you. One AI can wear both at first. The weekly audit steps are in the household sample’s <a href="#weekly-audit">weekly audit</a>.</p>
 <h3 id="use-temporary-project-roles-for-bounded-work">Temporary roles for bounded work</h3>
 <ul>
 <li>Give a project with a clear end its own position, under the area that owns the finished outcome.</li>
 <li>Write down the closeout and retirement condition when the position is created.</li>
 <li>When the handoff is complete, retire the agent and mark its position, role, procedures, and starts as retired. Nothing is deleted.</li>
 </ul>
+<p class="handoff">That's the guide. <a href="/ai/updates/">Updates</a> lists changes worth checking if you already use it.</p>
 </article>
 </div>
 <div class="wrap">
