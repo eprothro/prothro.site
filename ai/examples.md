@@ -37,13 +37,15 @@ This page holds this household's own choices for the operating model described o
 
 #### Notifications
 
-Agents notify the owner with routine messages in their own chat. They email the owner only when the owner has instructed it. When an agent performing a role needs the owner's input and the request is urgent, or its chat message has gone stale (the agent judges when), it sends an escalation, written at level 4 of The agency ladder, to the Executive Assistant, which gatekeeps text messages to the owner. The Executive Assistant checks that the escalation is concise, properly formatted and at level 4, with a recommendation and a quick yes-or-no question, and sends a weak or overly long request back to the originating agent to tighten. It honors quiet windows the owner sets, such as "stop texting me for an hour" or holding texts until morning, by queuing non-emergency escalations until the window ends. It texts approved escalations to the owner, naming which agent needs input, and relays the owner's texted reply back to that agent.
+This household uses two-tier comms. A specialist's own chat is its working desk and record: it may keep routine notes, check details and status logs there, with no assumption that the owner will see or answer them. They email the owner only when the owner has instructed it.
 
-Any specialist role may choose between trickling occasional prioritized questions in chat and requesting a gated outbound phone call through the Executive Assistant when a topic warrants a bigger intake or a complex discussion, since the owner prefers phone calls for those. The specialist sends the Executive Assistant its name (X), the estimated duration (Y minutes), the topic (Z), and an interview script or list of questions. The Executive Assistant gatekeeps the request under the same level-4 agency and quiet-window rules as text escalations, then texts the owner asking whether X can call for Y minutes to discuss Z now, or what time works.
+The front door is the escalation path to the owner. When a specialist needs the owner's input and the request is urgent, or a note in its own chat has gone stale (the agent judges when), it sends an escalation, written at level 4 of The agency ladder, to the Executive Assistant. The Executive Assistant checks that the escalation is concise, properly formatted and at level 4, with a recommendation and a quick yes-or-no question, and sends a weak or overly long request back to the originating agent to tighten. It honors quiet windows the owner sets, such as "stop texting me for an hour" or holding texts until morning, by queuing non-emergency escalations until the window ends. It texts approved escalations to the owner, naming which agent needs input, and relays the owner's texted reply back to that agent.
+
+Any specialist role may choose between keeping occasional prioritized questions on its own working desk and requesting a gated outbound phone call through the Executive Assistant when a topic warrants a bigger intake or a complex discussion, since the owner prefers phone calls for those. The specialist sends the Executive Assistant its name (X), the estimated duration (Y minutes), the topic (Z), and an interview script or list of questions. The Executive Assistant gatekeeps the request under the same level-4 agency and quiet-window rules as text escalations, then texts the owner asking whether X can call for Y minutes to discuss Z now, or what time works.
 
 If the owner replies "yes" or "now", the Executive Assistant places the outbound call right away, runs the specialist's script, and relays the full transcript and takeaways back to the specialist. If the owner gives a later time, the Executive Assistant schedules a one-time text check-in at that time ("Ready for that Y-minute call with X now?") and dials as soon as the owner confirms. It never cold-dials on a timer.
 
-Notifications are never rows in the Tasks database.
+Notifications are never rows in the Tasks database. A note in a specialist's own chat is not owner notification.
 
 #### Agent names and outside sign-off
 
@@ -58,7 +60,7 @@ A project-scoped position lives under the department that owns the finished outc
 
 #### Weekly audit
 
-The Automation Manager position, held by the Automation agent, performs the procedure Weekly registry audit every Monday around 8:00 AM (trigger Monday registry audit). It compares the registry with what is actually deployed, reports mismatches to the owner in the Automation agent's chat, and reviews procedures for maintainability and scalability against the right-altitude standard: it spots accumulated micro-rules, patched exceptions, and duplicated instructions across pages, and recommends consolidating them back into clear mental models and hard guardrails (or dropping them once they are no longer needed). It recommends one improvement each week.
+The Operations / Automation role is this household's IT guy: it owns keeping the operating system healthy and current. In this sample, the Automation Manager position, held by the Automation agent, staffs that role. The weekly audit is one of its procedures, not the role itself. Every Monday around 8:00 AM (trigger Monday registry audit), it compares the registry with what is actually deployed, reviews procedures against the right-altitude standard, and reads <https://prothro.site/ai/changelog.md> for new architectural recommendations. High-confidence, low-risk improvements that the owner's autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in the Automation agent's own workspace. Lower-confidence or consequential questions go to the Executive Assistant, the front door, as a concise brief in plain language. It recommends one improvement each week.
 
 #### Tasks database
 
@@ -111,7 +113,7 @@ The Monday registry audit and the weekly improvement pick are one automation. Th
 #### Agent-specific notes
 
 - **Departments:** the Owner 1 position heads every department today.
-- The **Executive Assistant** answers one-off questions and routes each request to the agent whose position owns the area. It also gatekeeps text and voice-call escalations to the owner from role agents, as described under "Notifications".
+- The **Executive Assistant** is the front door. It answers one-off questions and routes each request to the agent whose position owns the area. It also gatekeeps text and voice-call escalations to the owner from role agents, as described under "Notifications". A specialist's own chat is not the path to the owner.
 - **Records** may send email from Owner 1's email to Owner 1 or Owner 2, and to nobody else, under the owner's saved send rule.
 - **Social Security card scans** are Secret and live only in the password manager.
 
@@ -268,7 +270,9 @@ Further reading:
 
 #### Run a weekly anti-entropy audit
 
-Writing at the right altitude slows the pile-up. Once a week, compare what's written in the brain with what's actually deployed, and review procedures for maintainability and scalability against those prompt-engineering principles. Spot accumulated micro-rules, patched exceptions, and duplicated instructions across pages, then prune them or consolidate them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](#weekly-audit) in the sample rules is one way to run this.
+Writing at the right altitude slows the pile-up. The Operations / Automation role, the setup's IT guy, owns keeping the operating system healthy and current. The weekly audit is one of its procedures. In a multi-agent front end, a dedicated specialist can staff that role. In a single-AI setup, the one AI wears that role when it runs the procedure.
+
+Once a week, compare what's written in the brain with what's actually deployed, and review procedures against those prompt-engineering principles. Spot accumulated micro-rules, patched exceptions, and duplicated instructions across pages, then prune them or consolidate them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Read <https://prothro.site/ai/changelog.md>, evaluate new architectural recommendations against the owner's actual setup, and apply high-confidence, low-risk improvements within the owner's autonomy rules. Keep full notes in the role's own workspace. Escalate only lower-confidence or consequential questions through the front door, in plain language. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](#weekly-audit) in the sample rules is one way to run this.
 
 ### Choose the AI tools at the edges
 
@@ -314,21 +318,22 @@ Notion Plus is priced per member, so a second member adds to the cost. Among the
 
 ### Two seats to add as you grow
 
-Once you're past the first couple of procedures, two coordinating positions tend to take the most work off the owner. Each one reports to an owner and follows the same approval rules as any other agent. One agent can cover both at first, with a role for each.
+Once you're past the first couple of procedures, two coordinating positions tend to take the most work off the owner. Each one reports to an owner and follows the same approval rules as any other agent. One agent can cover both at first, with a role for each. In a single-AI setup, the one AI can wear both roles when the work calls for them.
 
 **The front-door assistant (Executive Assistant).** The owner talks to one place, in plain business terms, and doesn't have to remember which agent or Notion page covers what. This assistant:
 
 - Answers quick questions and handles small requests itself.
 - Passes specialist or recurring work to the position that owns it, and tells the owner who has it.
 - Brings back the result, or the one question that needs the owner's decision.
+- Receives escalations from specialists. A specialist's own chat is its working desk and record, not a message the owner is assumed to see.
 
-**The Head of Automation (called the Automation Manager in the sample rules above).** This agent does the heavy lifting of keeping everything lined up with the model, so the owner never has to become a Notion database administrator. It:
+**The Operations / Automation role (called the Automation Manager in the sample rules above).** This is the setup's IT guy. It owns keeping the operating system healthy and current, so the owner never has to become a Notion database administrator. The weekly audit is one of its procedures, not the role itself. It:
 
 - **Turns decisions into records.** The owner says "check the insurance certificates on Fridays from now on", and the agent finds the right Trigger and updates it. It does the same for Roles, Responsibilities and Procedures.
 - **Keeps the other agents aligned.** When a rule changes, it finds every procedure and skill that relies on it, and it points out where two agents overlap or a job has no owner.
-- **Checks for drift and bloat.** On a schedule, it compares what's written in Notion with what's actually running, flags bloated or overly prescriptive rules to prune or consolidate, reports the differences and suggests a fix for each. The [weekly audit](#weekly-audit) in the sample rules is one example. See also [Prevent entropy as the setup grows](#prevent-entropy-as-the-setup-grows).
+- **Runs the weekly audit.** It compares what's written with what's actually running, reads <https://prothro.site/ai/changelog.md>, applies high-confidence, low-risk improvements within the owner's autonomy rules, keeps full notes in its own workspace, and escalates lower-confidence or consequential questions through the front door. The [weekly audit](#weekly-audit) in the sample rules is one example. See also [Prevent entropy as the setup grows](#prevent-entropy-as-the-setup-grows).
 
-**When to add them.** Add the front door when you start to wonder which agent to ask. Add the Head of Automation when keeping the records up to date starts to feel like a job. With one or two procedures, you don't need either.
+**When to add them.** Add the front door when you start to wonder which agent to ask. Staff the Operations / Automation role when keeping the records up to date starts to feel like a job. With one or two procedures, you don't need either as a dedicated seat: one AI can wear the IT-guy role when it runs the audit.
 
 ### Use temporary project roles for bounded work
 

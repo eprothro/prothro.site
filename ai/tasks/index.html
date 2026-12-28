@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-1">
-<script src="/ai/ui.js?v=20261227-3" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-2">
+<script src="/ai/ui.js?v=20261228-2" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -37,6 +37,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <a href="/ai/setup/">Setup</a>
       <a href="/ai/agents/">Agents</a>
       <a href="/ai/examples/">Samples</a>
+      <a href="/ai/updates/">Updates</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
       <svg class="theme-icon theme-icon-moon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
@@ -54,8 +55,9 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <header class="page-head">
   <div class="wrap">
     <h1>Projects, Tasks &amp; Meetings</h1>
-    <p class="deck">The on-demand playbook for projects, tasks, meetings, schema conservatism, and a shared team workspace.</p>
-    <p class="meta"><span>Last reviewed: December 26, 2026</span><span>Load when adding task management or a team workspace</span></p>
+    <p class="deck">How projects, tasks and meetings stay connected in one Shared Brain, including a shared team workspace when more than one person is involved.</p>
+    <p class="meta"><span>Last reviewed: December 28, 2026</span><span>When you add task management or a team workspace</span></p>
+    <p class="spec-link">For your AI: <a href="/ai/tasks.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
 </header>
 <div class="wrap layout">
@@ -90,10 +92,10 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </nav>
 </details>
 <article class="prose">
-<p>This page is the on-demand playbook for projects, tasks, and meetings. It is written for an owner or helper, and for the AI they ask to add this layer. Names and examples are generic. Replace them with the owner's own.</p>
-<p><strong>Start small.</strong> If you are helping a team that already keeps separate to-do lists, work incrementally. Keep the existing lists untouched at first. Align on one shared Tasks list and one status set as the first step. Add Projects, Meetings, templates, and HQ governance only when the team is ready.</p>
-<p>The core brain can live in Notion, Google Drive, or another shared workspace. Notion is the worked reference in several places below. The same ideas apply if the records sit in Sheets, Docs, or another tool both people and AI can read.</p>
-<p>Load this page when the owner says something like "let's add task management" or "let's set up a team workspace". Finish <a href="/ai/onboarding/">Onboarding</a> first. Create or change nothing until the owner says yes.</p>
+<p>This page is for when you want projects, tasks, and meetings in the Shared Brain, or a shared workspace for a team. Names and examples are generic. Replace them with your own.</p>
+<p><strong>Start small.</strong> If a team already keeps separate to-do lists, work incrementally. Keep the existing lists untouched at first. Align on one shared Tasks list and one status set as the first step. Add Projects, Meetings, templates, and HQ governance only when the team is ready.</p>
+<p>The Shared Brain can live in Notion, Google Drive, or another shared workspace. Notion is the worked reference in several places below. The same ideas apply if the records sit in Sheets, Docs, or another tool both people and AI can read.</p>
+<p>Finish <a href="/ai/onboarding/">Onboarding</a> first. Nothing is created or changed until you say yes.</p>
 <h2 id="one-connected-brain">One connected brain</h2>
 <p>Keep one connected brain, not isolated departmental sites. Three connected core work databases create a durable knowledge graph:</p>
 <ul>
@@ -247,7 +249,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </tr>
 </tbody>
 </table></div>
-<p>Load the <a href="/ai/setup/">setup guide</a> only when you are ready to build or audit the full Notion schemas. Until then, keep this layer as small as the owner's current stage.</p>
+<p>Keep this layer as small as the current stage. The <a href="/ai/setup/">setup</a> page is there when the first step actually needs more structure.</p>
 </article>
 </div>
 <div class="wrap">
@@ -257,16 +259,8 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <footer class="site-foot">
   <div class="wrap">
     <h2>For AI assistants</h2>
-    <p class="page-raw"><a href="/ai/tasks.md">Raw Markdown (.md)</a> <a href="/ai/changelog.md">Changelog</a></p>
-    <p>These plain Markdown files hold the complete instructions. Read <a href="/ai/onboarding/">Onboarding</a> first, then load other modules only when the owner's flavor and stage need them. Create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
+    <p>The Markdown files, <a href="/ai/llms.txt">/ai/llms.txt</a>, and <a href="/ai/changelog.md">/ai/changelog.md</a> are the full spec. These pages are the human guide.</p>
     <ul>
-      <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
-      <li><a href="/ai/onboarding.md">https://prothro.site/ai/onboarding.md</a></li>
-      <li><a href="/ai/tasks.md">https://prothro.site/ai/tasks.md</a></li>
-      <li><a href="/ai/model.md">https://prothro.site/ai/model.md</a></li>
-      <li><a href="/ai/setup.md">https://prothro.site/ai/setup.md</a></li>
-      <li><a href="/ai/agents.md">https://prothro.site/ai/agents.md</a></li>
-      <li><a href="/ai/examples.md">https://prothro.site/ai/examples.md</a></li>
       <li><a href="/ai/llms.txt">https://prothro.site/ai/llms.txt</a></li>
       <li><a href="/ai/changelog.md">https://prothro.site/ai/changelog.md</a></li>
     </ul>

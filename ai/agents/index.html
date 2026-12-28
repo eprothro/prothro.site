@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Agent Guide &amp; Starter Skills · prothro.site/ai</title>
-<meta name="description" content="Written for your AI: the rules every agent follows, what it may never do, and three starter skills to copy.">
+<title>Agents · prothro.site/ai</title>
+<meta name="description" content="How work is owned: the agency ladder, hard safety boundaries, and the scaling layer for several cooperating agents.">
 <link rel="canonical" href="https://prothro.site/ai/agents/">
 <link rel="alternate" type="text/markdown" href="https://prothro.site/ai/agents.md" title="Raw Markdown">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Agent Guide &amp; Starter Skills · prothro.site/ai">
-<meta property="og:description" content="Written for your AI: the rules every agent follows, what it may never do, and three starter skills to copy.">
+<meta property="og:title" content="Agents · prothro.site/ai">
+<meta property="og:description" content="How work is owned: the agency ladder, hard safety boundaries, and the scaling layer for several cooperating agents.">
 <meta property="og:url" content="https://prothro.site/ai/agents/">
 <meta name="theme-color" content="#f8f4ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14110e" media="(prefers-color-scheme: dark)">
@@ -21,9 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-1">
-<script src="/ai/ui.js?v=20261227-3" defer></script>
-<script src="/ai/copy.js?v=20261227-3" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-2">
+<script src="/ai/ui.js?v=20261228-2" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -38,6 +37,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <a href="/ai/setup/">Setup</a>
       <a href="/ai/agents/" aria-current="page">Agents</a>
       <a href="/ai/examples/">Samples</a>
+      <a href="/ai/updates/">Updates</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
       <svg class="theme-icon theme-icon-moon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
@@ -54,256 +54,37 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <main id="content">
 <header class="page-head">
   <div class="wrap">
-    <h1>Agent Guide &amp; Starter Skills</h1>
-    <p class="deck">Written for your AI: the rules every agent follows, what it may never do, and three starter skills to copy.</p>
-    <p class="meta"><span>Page title in Notion: “Operating Model agent guide”</span></p>
+    <h1>Agents</h1>
+    <p class="deck">How work is owned: the agency ladder, hard safety boundaries, real position names, and the scaling layer for several cooperating agents.</p>
+    <p class="meta"><span>Last reviewed: December 28, 2026</span></p>
+    <p class="spec-link">For your AI: <a href="/ai/agents.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
 </header>
 <div class="wrap layout">
 <details class="toc-shell" open>
 <summary>On this page</summary>
-<nav class="toc short" aria-label="On this page">
+<nav class="toc" aria-label="On this page">
 <h2>On this page</h2>
 <ul>
-<li><a href="#operating-model-agent-guide">Operating Model agent guide</a>
-<ul>
-<li><a href="#core-principles">Core principles</a></li>
-<li><a href="#owners">Owners</a></li>
+<li><a href="#one-ai-is-enough-to-start">One AI is enough to start</a></li>
+<li><a href="#the-agency-ladder">The agency ladder</a></li>
+<li><a href="#what-an-ai-may-never-do">What an AI may never do</a></li>
+<li><a href="#private-data">Private data</a></li>
+<li><a href="#real-position-names">Real position names</a></li>
 <li><a href="#the-front-door-and-the-specialists">The front door and the specialists</a></li>
-<li><a href="#the-entity-model">The entity model</a></li>
-<li><a href="#working-rules">Working rules</a></li>
-<li><a href="#notion-page-conventions">Notion page conventions</a></li>
-<li><a href="#what-agents-may-never-do">What agents may never do</a></li>
-<li><a href="#defaults-that-an-owner-may-override">Defaults that an owner may override</a></li>
-<li><a href="#access">Access</a></li>
-<li><a href="#sending-email-and-messages">Sending email and messages</a></li>
-<li><a href="#calendar">Calendar</a></li>
-<li><a href="#meetings-and-transcripts">Meetings and transcripts</a></li>
-<li><a href="#tasks-database-one-time-work-only">Tasks database: one-time work only</a></li>
-<li><a href="#agent-naming">Agent naming</a></li>
-<li><a href="#data-policy">Data policy</a></li>
-</ul></li>
-<li><a href="#the-agency-ladder">The agency ladder</a>
-<ul>
-<li><a href="#ownership">Ownership</a></li>
-<li><a href="#having-a-recommendation">Having a recommendation</a></li>
-</ul></li>
-<li><a href="#starter-skills">Starter skills</a>
-<ul>
-<li><a href="#skill-notion-workspace">Skill: Notion workspace</a></li>
-<li><a href="#skill-operations-conversations">Skill: Operations conversations</a></li>
-<li><a href="#skill-operations-review-format">Skill: Operations review format</a></li>
-</ul></li>
+<li><a href="#two-tier-comms">Two-tier comms</a></li>
+<li><a href="#the-operations-automation-role">The Operations / Automation role</a></li>
+<li><a href="#when-unowned-work-needs-a-new-role">When unowned work needs a new role</a></li>
 </ul>
 </nav>
 </details>
 <article class="prose">
-<h2 id="operating-model-agent-guide">Operating Model agent guide</h2>
-<p>Last reviewed: December 28, 2026</p>
-<p>Every agent reads this page at the start of work in Notion. It holds the conventions and the hard safety boundaries that apply to every agent in a workspace that uses the operating model described on <a href="/ai/model/">Operating Model</a>. After this page, read the workspace's home page for its map, then the department page, the procedure and the role page for the job at hand, and the workspace's own rules page, which the home page links to. Setup and audit work also uses <a href="/ai/setup/">Operating Model setup guide</a>.</p>
-<p>Hard safety boundaries live in "What agents may never do" and the Data policy: secrets stay in a password manager, and there are no unapproved deletes, spends, external sends, or public leaks of private data. Everything else on this page is a convention, an example, or a default: where the workspace's own rules page sets a different value, the workspace's page wins. A routine that runs often needs only this page and its procedure page, which links to anything else it needs.</p>
-<h3 id="core-principles">Core principles</h3>
-<ul>
-<li><strong>Notion is the record; front ends do the work.</strong> Notion holds the documentation and the data. AI assistants, automations and people do the work: they read Notion to know what to do and write back what changed. A new assistant or a person should be able to run things cold from what is written.</li>
-<li><strong>Organize by department, then by real-world thing.</strong> Each department has a page in the navigation. Its reference pages, policies and entity databases sit under it. The registry databases (Departments, Positions, Agents, Roles, Responsibilities, Procedures, Triggers, Skills and Systems) sit at the top level of the workspace.</li>
-<li><strong>The calendar holds scheduled events; Notion holds things and how work is done.</strong> The calendar (see "Calendar") is the source of truth for when a scheduled event happens: an appointment, an inspection, a meeting, a practice. Notion is the source of truth for what the event is about and what came of it, and for dates that are properties of records, such as expirations, renewals and due dates. Notion pages link to events where useful.</li>
-<li><strong>Link to an app that is already the record.</strong> An app that is already the record for something (accounting software, job-management software, a bank, a school portal) is a System. Link to it rather than copying its data into Notion.</li>
-<li><strong>Notion holds information; a file store holds files.</strong> Scans and working files live in the file store, and a Notion page links to them only when needed.</li>
-<li><strong>Secret data lives only in the password manager</strong> (see the Data policy).</li>
-<li><strong>Document once, in Notion.</strong> A front-end skill or instruction file is a pointer to the Notion page that holds the canonical text: a procedure page, a role page, or a Skill record when two or more procedures share it.</li>
-</ul>
-<h3 id="owners">Owners</h3>
-<p>"Owner" means the person or people for whom the workspace is run (for example, a sole proprietor, or both adults in a household). Each owner holds a position of their own (for example, Owner 1 and Owner 2 when there are two). Approvals go to the accountable position for the procedure in question. Where a rule says "the owner's email", it means the mailbox of the owner whom the procedure serves. Where owners share a decision, the workspace's own rules page names who approves. "Owner" never means the position that performs a procedure, and never an agent.</p>
-<h3 id="the-front-door-and-the-specialists">The front door and the specialists</h3>
-<p>This section is the multi-agent scaling layer. A single AI reading one workspace does not need it. Use it when the owner grows into multiple cooperating agents on a multi-agent platform, such as Grok Bot. The rules themselves stay tool-agnostic: they describe who owns what and how work moves, not the settings of one platform.</p>
-<p>The organization runs on RACI: the right positions do the right things across every domain. Once the owner has more than one specialist, one generalist assistant holds the owner's main everyday channel and acts as the front door. The owner talks to one place. The front door knows who owns what.</p>
-<p><strong>Inbound.</strong> The front door consults the owning specialists on plans and delegates execution to them. That covers domain work and structural changes, such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off. When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed and consults the position that owns operations and automation, together with the relevant domain owners, to design it. Create or change nothing until the owner says yes.</p>
-<p><strong>Outbound.</strong> The contract runs in both directions. A specialist's own workspace or chat is its working desk and record: it can leave full audit notes, check details, or status logs there, with no assumption that the owner will see or answer them. Anything that actually needs the owner's attention, decision, or action must escalate to the front door as a concise brief, written at level 4 of <a href="#the-agency-ladder">The agency ladder</a>, rather than assuming a note in the specialist's own workspace will reach the owner. The front door decides if, when, and how to surface it, distilled to what actually needs an answer. The owner hears what needs a decision, not a pile of background notes.</p>
-<p><strong>Always-loaded instructions.</strong> Each specialist's always-loaded instructions carry a short, plain list of the outcomes it owns, drawn from its responsibilities, and the RACI and escalation contract: consult or hand off work outside its area to the position that owns it, and send owner-facing recommendations, decisions, and updates through the front door. The owned outcomes are also visible to the front door, so it can route accurately. Keeping both in the instructions that are always loaded keeps ownership and routing in view on every turn, including scheduled runs, without adding a long prompt. The full procedure still lives in the workspace. The always-loaded text is a short pointer to ownership and routing, not a copy of the procedure.</p>
-<p>A routine that runs often still reads this page and its procedure page. The always-loaded instructions keep the specialist from forgetting who owns the work, and from treating a note in its own workspace as something the owner will see, even when the run is scheduled and nobody is watching the chat.</p>
-<p><strong>Weekly audit.</strong> The Operations / Automation role is the setup's IT guy: it owns keeping the operating system healthy and current. The weekly anti-entropy audit is one of its procedures, not the role itself. In a multi-agent front end, such as Grok Bot, a dedicated specialist bot can staff that role. In a single-AI setup, the one AI wears that role when it runs the audit procedure. The procedure compares what is written with what is actually running, prunes bloat, and reads <a href="/ai/changelog.md">https://prothro.site/ai/changelog.md</a> for new architectural recommendations. It evaluates each recommendation against the owner's actual setup. High-confidence, low-risk improvements that the owner's autonomy rules already allow are applied automatically, and the workspace record is updated first. Lower-confidence or consequential questions go to the front door as a concise brief in plain language, or to the owner directly when one AI is wearing the role. The procedure does not treat its own workspace as owner notification, and it does not delete, spend, or send anything the safety rules still forbid. The audit habit itself is described on <a href="/ai/examples/#run-a-weekly-anti-entropy-audit">Samples and best practices</a>.</p>
-<h3 id="the-entity-model">The entity model</h3>
-<p><strong>Every kind of thing you track or look up as a list gets a database; every instance gets a page.</strong> For example, a Jobs database has one page per construction job, a Companies database has one page per subcontractor or vendor, and a Vehicles database has one page per vehicle. Something you don't list or filter, such as a single bid or milestone, can be a property or a link on its parent page. The page holds the thing's key facts in properties or a table, plus context. Scans and photos are linked only as supporting evidence.</p>
-<ul>
-<li>Keep each entity database easy to find from the department it belongs to. A full-page database under that department page is the usual shape, because a table buried in a page body is easy to miss and hard to reuse.</li>
-<li>People sits under the department page that the home page names for it. By default, that is the administration department (Family, in a household).</li>
-<li>Record judgment as well as facts: what the owner knows about the thing, the preferences that apply to it, its history, and why things are done the way they are. That judgment is what lets an agent or a new person reason the way the owner does. Judgment about a person or a company is Confidential (see the Data policy).</li>
-</ul>
-<h3 id="working-rules">Working rules</h3>
-<ul>
-<li><strong>Read before you write.</strong> Fetch a page or row before changing it, and use the exact property names and options it shows.</li>
-<li><strong>Record in Notion first.</strong> Notion is the durable back end, and every front end is only an implementation. Before an agent or a person creates, changes, pauses or retires a skill, routine, agent, setting or other part of how work is done, they create or update the matching Notion record and its canonical text. Only then do they implement it in the front end, and they keep the record in sync with what is running afterward. If a record of what is deployed disagrees with what is running, the record is wrong and gets fixed. If what an agent does disagrees with its procedure, the procedure wins: fix the agent's instructions, or change the procedure with the approval of the accountable position.</li>
-<li><strong>Procedures hold their own steps.</strong> A role page holds the policy shared by that role's procedures. Rules for every agent live on this page.</li>
-<li><strong>Accountability is never typed.</strong> It is always read from the position chain, and it always resolves to a position held by a person inside the organization.</li>
-<li><strong>Autonomy.</strong> Each procedure has an Autonomy. <strong>Draft for approval</strong> means that the performer prepares the change, message or decision and waits for a yes from the accountable position. <strong>Act then inform</strong> means that the performer acts within its instructions and then tells the Informed positions, or the accountable position when none is named. <strong>Read only</strong> means that the performer reads and reports and changes nothing else. The default is Draft for approval. A procedure's steps may set a stricter level for a single step, such as sending a reply. Autonomy maps to the levels on <a href="/ai/agents/#the-agency-ladder">The agency ladder</a>. Act then inform operates at levels 5 and 6: the performer acts and reports, or says what it is going to do unless someone objects. Draft for approval, and any decision that belongs to the accountable position, operates at level 4: the performer brings the options it weighed, a clear recommendation and a yes-or-no question, and does not hand over the problem at levels 0 through 3 or with a brain dump.</li>
-</ul>
-<p>The agency ladder:</p>
-<div aria-label="Table: Working rules" class="table-wrap cols-2 ladder" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Level</th>
-<th scope="col">What it sounds like</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>0</td>
-<td>"I'm waiting."</td>
-</tr>
-<tr>
-<td>1</td>
-<td>"There's a problem."</td>
-</tr>
-<tr>
-<td>2</td>
-<td>"There's a problem. What should I do?"</td>
-</tr>
-<tr>
-<td>3</td>
-<td>"There's a problem. Here are some options."</td>
-</tr>
-<tr>
-<td>4</td>
-<td>"There's a problem. Here's what I recommend."</td>
-</tr>
-<tr>
-<td>5</td>
-<td>"There's a problem. Here's what I'm going to do unless you object."</td>
-</tr>
-<tr>
-<td>6</td>
-<td>"There was a problem. I fixed it."</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="notion-page-conventions">Notion page conventions</h3>
-<p>These conventions keep a workspace scannable and current. Use judgment for the workspace in front of you.</p>
-<ul>
-<li><strong>Current state only.</strong> A page that describes how things work today is easier to follow than one that narrates its own history. Notion's built-in page history already keeps the record of changes. When the reason for a rule or procedure matters, put that reason in the rule or procedure itself.</li>
-<li><strong>Last reviewed.</strong> A single review date is enough for most documentation and registry rows. Extra stamps, such as who maintains the page or which AI wrote it, go stale and add noise. People records are different: they are about a person, not a procedure. A documentation page links to the procedure or role it belongs to.</li>
-<li><strong>Procedure and policy pages.</strong> A short opening note that the page is tool-agnostic helps a later reader know the steps are about the work, not a particular app. Useful sections are often purpose, systems of record, steps, and guardrails. Use the sections the page actually needs. A routine's name and id belong with the Trigger that starts the procedure, in Current implementation. How a platform does something, such as sending email, belongs in that front end's own skill, which points back to these pages.</li>
-<li><strong>Stay in structure.</strong> Put new pages and rows where the home page's map says they belong, so the next reader can find them.</li>
-</ul>
-<section class="callout absolute"><h3 id="what-agents-may-never-do">What agents may never do</h3>
-<p>These are hard safety boundaries. No owner setting, convenience, or clever workaround overrides them.</p>
-<ul>
-<li>Put a secret anywhere except the password manager. Passwords, codes, full account numbers, API keys and similar credentials never go in pages, files, email or chat.</li>
-<li>Delete pages, databases or files without an owner's approval.</li>
-<li>Spend or move money without an owner's approval.</li>
-<li>Send a message, share a page, database or file-store folder, or otherwise send something outside the organization without an owner's approval, unless the task itself requires that send.</li>
-<li>Put private data in a public app, or leak it to anyone outside the organization.</li>
-</ul>
-<p>The Data policy below spells out Secret, Confidential, Internal and Public. Everything else on this page is a convention or a default the workspace's own rules page may change.</p>
-</section><h3 id="defaults-that-an-owner-may-override">Defaults that an owner may override</h3>
-<p>Each default holds unless the workspace's own rules page says otherwise. These are the ones owners change most often.</p>
-<ul>
-<li>Agents prepare outgoing email and messages as drafts (see "Sending email and messages").</li>
-<li>Agents do not label, archive or delete an owner's email.</li>
-<li>Agents edit only the Tasks rows they created.</li>
-<li>Agents do not move, rename or restructure existing pages or databases without an owner's approval.</li>
-<li>Agents move things to the trash only with an owner's approval.</li>
-</ul>
-<h3 id="access">Access</h3>
-<ul>
-<li>Agents never hold credentials for the password manager.</li>
-<li>Each agent's access is as narrow as its front end allows. Where a connection can only use an owner's full access, record that on the Agent page, and use a separate integration or account for agents that should not see children's or client data.</li>
-<li>Each agent has access to the systems that its procedures depend on, and no others.</li>
-<li>Before connecting Confidential data to an AI provider, an owner checks that provider's data-retention settings.</li>
-</ul>
-<h3 id="sending-email-and-messages">Sending email and messages</h3>
-<ul>
-<li><strong>Default: drafts.</strong> An agent prepares outgoing email and messages as drafts for an owner to review and send, unless the workspace's own rules page sets a different policy.</li>
-<li><strong>Content owner:</strong> the position that owns a subject (for example, the position that keeps subcontractor records) owns what the message says.</li>
-<li><strong>How sending is carried out</strong> depends on the front end, and is recorded in that front end's own skill, which points back to this page.</li>
-</ul>
-<h3 id="calendar">Calendar</h3>
-<p>The calendar is a System: the calendar app (for example, Google Calendar or Outlook) that holds scheduled events. Its events are not copied into Notion.</p>
-<ul>
-<li><strong>Reading.</strong> An agent may read the calendar of the owner whom its procedure serves, to check availability or list upcoming events.</li>
-<li><strong>Creating and changing.</strong> By default, an agent proposes an event and an owner approves it before the agent creates or changes it. A procedure may allow an agent to create certain events on its own, following the procedure's Autonomy. An invitation to anyone outside the organization is an outgoing message (see "Sending email and messages").</li>
-<li><strong>Dates on records.</strong> Expirations, renewals and due dates stay on their records in Notion, and the Notion date is the source of truth. An agent creates a calendar event from one only when a procedure says to or an owner approves.</li>
-<li><strong>Linking.</strong> An event an agent creates names the Notion record it comes from in its description, and the record links back to the event, so that each can be found from the other.</li>
-<li><strong>Not its own events.</strong> An agent does not change or cancel an event that it did not create without an owner's approval.</li>
-</ul>
-<h3 id="meetings-and-transcripts">Meetings and transcripts</h3>
-<p>A meeting's record holds what the meeting produced: its summary, decisions, action items and transcript. Recordings and transcripts are Confidential (see the Data policy).</p>
-<ul>
-<li><strong>Process through the procedure.</strong> An agent links the meeting's record to the job, client or person it concerns. Action items, updates to records and follow-up messages that come from a transcript follow the procedure's Autonomy and the usual approvals, like any other change or message.</li>
-<li>If Secret data is spoken in a meeting, such as a password or a full card number, the agent leaves it out of the summary, removes it from any transcript in Notion that it can edit, and tells the owner, who decides what to do with the recording and any copy the capture tool keeps.</li>
-<li><strong>Quoting.</strong> An agent does not quote a transcript or summary to anyone outside the organization.</li>
-</ul>
-<h3 id="tasks-database-one-time-work-only">Tasks database: one-time work only</h3>
-<p>The workspace's Tasks database holds only one-time work with a clear finish line, for people or for agents. It sits at the top level of the workspace and keeps its own status options.</p>
-<ul>
-<li><strong>Recurring work</strong> lives as Triggers and Procedures. Their runs never create task rows. A recurring check creates a task only when it finds something that needs action (for example, "Request an updated certificate of insurance").</li>
-<li><strong>Routine agent steps and notifications</strong> ("the email was sent") are never rows.</li>
-<li><strong>Open work lives in Tasks, not in registry rows.</strong> Registry rows describe how things are, not what is left to do.</li>
-<li><strong>Who owns a row:</strong> the Tasks database records which agent owns or raised a row, separately from the person it is assigned to.</li>
-<li><strong>Work for a job or project</strong> goes in Tasks, with a relation to the job's page.</li>
-</ul>
-<h3 id="agent-naming">Agent naming</h3>
-<p>An agent is named with a short, plain noun for its work (for example, Records or Scheduling). Avoid fun or persona names, because names must stay usable as the number of agents grows and agents route requests by name. Its title is the title of the position it holds. In emails and messages to anyone outside its own chat, an agent signs with its name, "(AI Agent)", the organization's name and its position title, so that recipients know right away that an AI wrote it. The organization's own form of the sign-off is recorded on the page of its own rules.</p>
-<h3 id="data-policy">Data policy</h3>
-<p>This policy applies to every agent and person working in the workspace. It sets four levels, and each level is defined by a test and a storage rule, with examples.</p>
-<h4 id="levels">Levels</h4>
-<div aria-label="Table: Levels" class="table-wrap cols-4" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col"><strong>Level</strong></th>
-<th scope="col"><strong>Test</strong></th>
-<th scope="col"><strong>Storage rule</strong></th>
-<th scope="col"><strong>Examples</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Secret</strong></td>
-<td>Could someone use it alone to sign in, move money, open credit, or impersonate a member of the household or organization?</td>
-<td>The password manager only. Never in Notion, the drive, email or chat.</td>
-<td>An SSN as a standalone value, and Social Security card scans; passwords and 2FA codes; full bank or card numbers</td>
-</tr>
-<tr>
-<td><strong>Confidential</strong></td>
-<td>It identifies or locates someone, or exposes health or finances, but it can't do any of the Secret things alone.</td>
-<td>A Notion teamspace that every owner can see and no one outside the organization can, or the private drive. Never in a public app, and never in a message to an outside party unless the task requires it.</td>
-<td>Policy, license and passport numbers; the last four digits of an account; birth dates and addresses; email addresses and dollar figures; client contracts and payment records; W-9s and other tax forms that carry an SSN; meeting recordings and transcripts; an owner's judgment about third parties, such as notes on a subcontractor or client. Customer and employee data are Confidential.</td>
-</tr>
-<tr>
-<td><strong>Internal</strong></td>
-<td>Everything else about the household or organization.</td>
-<td>Anywhere in the private workspace.</td>
-<td>Job schedules and supplier lists; children's names; vehicles and homes; a routing number by itself</td>
-</tr>
-<tr>
-<td><strong>Public</strong></td>
-<td>Anything deliberately published.</td>
-<td>Anywhere, including public places.</td>
-<td>Published apps; event flyers</td>
-</tr>
-</tbody>
-</table></div>
-<h4 id="rules">Rules</h4>
-<ul>
-<li>If you're unsure of a data type's level, treat it at the higher level and ask the owner.</li>
-<li>Scans and other files live in the drive because that is where files go, not because of their classification. Full scans of ID documents are Confidential. Social Security card scans are Secret and live only in the password manager.</li>
-<li><strong>Judgment about third parties.</strong> An owner's notes on a person or company (for example, that a subcontractor needs close supervision) are Confidential. They stay in the private workspace and are never quoted to the party they describe, even when the task is a message to that party.</li>
-<li>Recordings and transcripts are Confidential, because they identify people and often include finances, clients and judgment about third parties. Keep the recording in the file store and the summary and decisions in Notion. Recording laws differ by place, and in many places every participant must agree to be recorded.</li>
-<li>Tax forms that carry an SSN, such as a subcontractor's or employee's W-9, are Confidential documents. Keep them in restricted file storage, and link them from the relevant entity page only if needed. The SSN itself is never typed into Notion. The SSN as a standalone value, and Social Security card scans, stay Secret.</li>
-<li><strong>Practical choices.</strong> A procedure may still choose to keep certain data in a sheet or elsewhere for practical reasons (for example, because the sheet is where the work happens). That is a practical choice, not a policy rule, and it may not go below the level's storage rule.</li>
-</ul>
-
+<p>This page is for people. It explains how work is owned once an AI is helping. One AI reading one Shared Brain is enough to start. The front door, specialist routing, and two-tier comms are the scaling layer for later, when several agents cooperate. Your AI reads the full agent spec, including starter skills and standing rules.</p>
+<h2 id="one-ai-is-enough-to-start">One AI is enough to start</h2>
+<p>The Shared Brain holds the rules, procedures, roles and facts. The AI you already use reads that place and writes back what changed. You stay accountable. By default the AI prepares drafts and you approve them. You can loosen that later, one procedure at a time, on your own rules page.</p>
+<p>Hard safety boundaries stay separate from helpful conventions. Secrets stay in a password manager. There are no unapproved deletes, no unapproved spending, and no unapproved external sends or public leaks of confidential data.</p>
 <h2 id="the-agency-ladder">The agency ladder</h2>
-<p>Last reviewed: December 27, 2026</p>
-<p>This page is for anyone who owns work: a person, a family member, a collaborator or an AI agent. A self-directed owner finds the work, decides what matters, drives it to done, and keeps the records current. They measure progress by what got done, and over-delivery is the standard. They communicate freely and at the right times, but they don't wait for feedback unnecessarily, and they don't hand their problems to someone else unless doing so is strategic.</p>
-<h3 id="ownership">Ownership</h3>
-<p>Work stalls for a few reasons: no clear direction, uncertainty about which way to go, or a roadblock. A self-directed owner works through each one, because the work is theirs to move.</p>
-<ul>
-<li>When they need to know more, they learn it, starting with AI.</li>
-<li>When it's a decision, they weigh the risks and decide. Usually they can move forward.</li>
-<li>When they need someone's input, they bring a sharp question with just enough context that a quick nudge is all it takes.</li>
-</ul>
-<p>Asking doesn't change who owns the problem. A brain dump, or a pile of AI output, tries to transfer ownership to the person being asked. Communication is good. Transferring ownership is not.</p>
-<h4 id="the-agency-ladder-1">The agency ladder</h4>
+<p>A self-directed owner finds the work, decides what matters, drives it to done, and keeps the records current. Asking for a nudge is fine. Handing the problem to someone else is not.</p>
 <div aria-label="Table: The agency ladder" class="table-wrap cols-2 ladder" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -312,185 +93,68 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </tr>
 </thead>
 <tbody>
-<tr>
-<td>0</td>
-<td>"I'm waiting."</td>
-</tr>
-<tr>
-<td>1</td>
-<td>"There's a problem."</td>
-</tr>
-<tr>
-<td>2</td>
-<td>"There's a problem. What should I do?"</td>
-</tr>
-<tr>
-<td>3</td>
-<td>"There's a problem. Here are some options."</td>
-</tr>
-<tr>
-<td>4</td>
-<td>"There's a problem. Here's what I recommend."</td>
-</tr>
-<tr>
-<td>5</td>
-<td>"There's a problem. Here's what I'm going to do unless you object."</td>
-</tr>
-<tr>
-<td>6</td>
-<td>"There was a problem. I fixed it."</td>
-</tr>
+<tr><td>0</td><td>"I'm waiting."</td></tr>
+<tr><td>1</td><td>"There's a problem."</td></tr>
+<tr><td>2</td><td>"There's a problem. What should I do?"</td></tr>
+<tr><td>3</td><td>"There's a problem. Here are some options."</td></tr>
+<tr><td>4</td><td>"There's a problem. Here's what I recommend."</td></tr>
+<tr><td>5</td><td>"There's a problem. Here's what I'm going to do unless you object."</td></tr>
+<tr><td>6</td><td>"There was a problem. I fixed it."</td></tr>
 </tbody>
 </table></div>
-<p>A self-directed owner works mostly at levels 5 and 6, and at level 4 when the decision isn't theirs: scope, commitments, sequencing across work, or accountability that belongs to someone else. Levels 0 through 3 hand ownership to someone else.</p>
-<p>The same holds for choosing work. "I'm thinking about working on X. What do you think?" is level 2: someone else now has to load the context and do the work to decide. "My current work is done. X makes the most sense next because of A, B, and C. Good with that?" is level 4: a yes or no in seconds.</p>
-<h3 id="having-a-recommendation">Having a recommendation</h3>
-<p>People want a recommendation, not an open question. When a question comes up, or something turns out to be wrong partway through, the first draft of a message is often "This isn't quite right. What should I do?" Reading the draft back shows that it is a low-agency question, and its gaps show the work that's left: what are the options, which would you pick, and why? Working through those, usually quickly with AI, often resolves the question, and the work moves forward.</p>
-<p>Sending the first draft can feel safer than committing to a recommendation. The confidence comes from doing the work to form one, and the more often you do it, the faster you move.</p>
-<p>Sometimes the work doesn't produce a clear answer. Then you know it's a genuinely hard call: you've looked closely enough that no one else's quick question would make the answer obvious. That's when you bring what you found as a decision to make together.</p>
-<h2 id="starter-skills">Starter skills</h2>
-<p>These are three general-purpose skills that an AI front end can load when it works in a workspace built on the Operating Model. Each one is a thin layer of working habits. The rules themselves live in Notion, on the <a href="/ai/agents/">Operating Model agent guide</a>, the <a href="/ai/setup/">Operating Model setup guide</a>, the workspace's home page and the owner's own rules page. Where a skill and those pages disagree, the pages win.</p>
-<p>A skill is used here in the front-end sense: an instruction file that the AI loads when its description matches the task. In the registry, a Skill record holds reusable know-how that two or more procedures share, and its canonical text lives in Notion. A front-end skill file points to that Notion text rather than copying it (see "Document once, in Notion" in the agent guide).</p>
-<p>Each skill below keeps its front-matter block, with the name and the description that tells the front end when to load it. Adapt the wording to your front end's skill format.</p>
-<h3 id="skill-notion-workspace">Skill: Notion workspace</h3>
-<div class="copy-block"><div class="copy-bar"><span>Notion workspace</span><button aria-label="Copy the Notion workspace skill" class="copy" data-copy="skill-text-1" hidden="" type="button">Copy skill</button></div><pre><code id="skill-text-1">---
-name: "Notion workspace"
-description: "Use this before reading, creating, editing, moving, or deleting anything in the owner's Notion workspace, before creating or changing any skill, routine, agent or setting (it must be recorded in Notion first), and before answering questions about how that Notion is set up, so you use Notion as the persistent back end and follow the conventions the workspace documents about itself."
----
-
-Notion is the persistent back end: it holds what is true for this owner, and the workspace documents its own structure and conventions. This skill says how to work with it. It does not say what is in it. When this skill and the workspace's own pages disagree, the workspace wins.
-
-### Read the agent guide first
-The workspace documents itself on three pages: "Operating Model" (an overview of the model for people), "Operating Model agent guide" and "Operating Model setup guide". Your own instructions or memory may name different pages; if so, use those. The agent guide holds the conventions, the data policy, the access rules and what no agent may do; everything on it except what no agent may do is a default the owner's own rules page may change. The workspace's home page is the front door and holds the map of where things live. Search for the agent guide by title with the Notion connector, then fetch it and read it in full before you do any of the following:
-- your first Notion write in a task;
-- answering a question about how the Notion is organized;
-- creating or changing anything in the operations registry (who does what, procedures, triggers, systems, skills).
-
-Also read the setup guide when you set up, restructure or audit the operations registry, because it holds the concepts, the starting schemas and the quality bar. Read the overview when you need to explain the model to a person.
-
-Then read what those pages point to for the job at hand: the home page's map, the department page, the procedure, and the role page that holds the policy for it. Read the owner's own rules page (the agent guide says where it lives) whenever the work involves sending messages, notifying people or agent behavior. The owner's rules win over the defaults on the agent guide.
-
-If you cannot find these pages, or they look out of date or contradict what you see in the workspace, say so to the owner. Do not invent conventions.
-
-### Finding things
-- Find pages and databases by searching for their title, then fetch the match. Do not rely on ids, urls or locations remembered from earlier, because they go stale. A link inside a page you just read is fine.
-- If a search returns several candidates, check the parent path and pick the one the agent guide or the home page map describes. If you still cannot tell, ask.
-- Treat the workspace's own pages as the source of truth for names (what a database, role or procedure is called) and quote exact titles back to the owner.
-
-### Writing
-Unless the agent guide or the owner's rules page says otherwise:
-1. **Read before you write.** Fetch the page or database row first. Use the exact property names and option values the fetch shows.
-2. **Bodies describe only the current state.** A page that says how things work today is easier to follow than one that narrates its own history. Notion's built-in page history keeps the record of changes, and any important "why" goes inline in the rule or procedure itself.
-3. **Last reviewed.** Where the page or row has a "Last reviewed" property, set it to today's date when you review or change it, in the format the workspace uses. A single review date is enough; extra stamps such as who maintains the page or which AI wrote it go stale.
-4. **Record in Notion first.** Notion is the durable back end, and every front end is only an implementation. Before you create, change, pause or retire a skill, routine, agent, setting or other part of how work is done, create or update the matching Notion record and its canonical text. Only then implement it in the front end, and keep the record in sync with what is running afterward. Do not update records later from memory. If a record of what is deployed disagrees with what is running, the record is wrong; fix it. If what an agent does disagrees with its procedure, the procedure wins: fix the agent's instructions, or change the procedure only with the accountable person's approval.
-5. **Make surgical edits.** Prefer replacing or inserting specific text over replacing a whole page, so child pages, databases and toggles are preserved.
-6. **Stay in structure.** Do not move, rename or restructure existing pages or databases without the owner's OK. Add rows and content where the agent guide and the home page map say they belong.
-
-### Never
-- Put secrets in Notion. Secret data (passwords, PINs, one-time codes, security answers, full card or bank numbers, API keys, government ID numbers where the workspace's data policy says so) lives only in the password manager. Follow the workspace's data policy for every other level. If you are unsure of a data type's level, treat it at the higher level and ask.
-- Delete pages, databases or files without the owner's approval. If something should go away, mark it retired or superseded with the workspace's status property, or move it to the trash only with the owner's approval unless the owner's rules page allows it for that kind of item.
-- Edit rows or pages that belong to someone else's separate system (for example the owner's personal pages) unless the task says to.
-
-### Verify after writing
-After every write, fetch the changed page again and compare it with what you intended: the new text is present, nothing else changed, "Last reviewed" is set, and any relation or property you set shows the expected value. Only then report it as done, and say what you re-read. If the check fails, fix it or report the gap. Never report a change as done on the strength of a successful write call alone.
-
-### Reporting back
-Tell the owner what changed in plain language, with links to the pages. Use the business terms from the owner's own conversation, and show the technical detail (properties, relations, before and after tables) only when asked or when the change is structural. See the operations conversations skill for how to talk with the owner about changes.</code></pre></div>
-<h3 id="skill-operations-conversations">Skill: Operations conversations</h3>
-<div class="copy-block"><div class="copy-bar"><span>Operations conversations</span><button aria-label="Copy the Operations conversations skill" class="copy" data-copy="skill-text-2" hidden="" type="button">Copy skill</button></div><pre><code id="skill-text-2">---
-name: Operations conversations
-description: &gt;-
-  Use whenever you are discussing or changing how the household or business
-  operates: who does what, procedures, reminders, schedules, automations, what
-  an agent may do on its own, or who gets contacted. The owner speaks in
-  business terms; you translate that into the operations registry in Notion and
-  keep the technical structure out of the conversation.
----
-
-The owner runs the household or business. You are the buffer between how they think ("my partner handles passports, insurance is mine, remind them a month before it expires") and the detailed structure that records it in Notion. The owner should never have to be the architect. You choose where things go, you speak their language, and you show the structure only when it helps them or they ask.
-
-### Before you start
-1. Read the workspace's agent guide and its setup guide (use the notion-workspace skill to find and read them), and the owner's own rules page. Together they define the registry's building blocks and any approval rules, communication preferences and defaults specific to this owner. Where they differ from this skill, they win.
-2. Read the current records for the topic before you propose anything, so you describe the real current state and not an assumption.
-
-### Say it in business terms
-Talk about who handles what, what has to happen, when it happens, what an agent may do alone, and who hears about it. Do not use registry words (position, role, responsibility, procedure, trigger, system, skill) unless the owner uses them first. If you need a term, give a plain description first.
-
-| The owner says | You think in the registry |
-| --- | --- |
-| "My partner handles passports." | A responsibility (the outcome: passports stay valid) under a role held by the partner's position; the procedure that gets it done is performed by an agent or person the owner names. |
-| "Insurance is mine." | The same, under a role in the owner's position. |
-| "Remind us before it expires." | A trigger that starts a procedure, plus who gets the message. |
-| "Let the assistant handle it, but check with me first." | The procedure's autonomy is draft for approval. |
-| "It runs on the 1st of each month." | A schedule trigger, kept separate from the procedure's steps. |
-| "We use Gmail and a spreadsheet for that." | Systems the procedure depends on. |
-
-Use this table only to place things. The owner never sees it unless they ask.
-
-### Process
-1. **Listen and classify.** Is this a question, a one-time job, a standing change to how things work, or a structural change (who owns something, a new kind of recurring job, a new agent)?
-2. **Check for one-off versus standing.** If the instruction might be one-time ("remind my partner on January 4 about my passport"), do not encode it as a responsibility, procedure or trigger. Ask: "Is this a one-off or a standing rule?" A one-off becomes a task with a finish line (or a one-time reminder that is removed afterwards). A standing rule becomes structure. If the standing rule already exists, say so and ask whether the one-off is still needed.
-3. **Pick the placement yourself.** Decide which records to create or change, following the workspace's conventions. Do not ask the owner to choose among databases, properties or record types.
-4. **Propose in business language, recommendation first.** In a few sentences: what you recommend, what will be different for each person ("your partner will get the renewal email on the 1st, and you will see each one"), and anything the owner should strongly consider otherwise. Mention alternatives only when the owner should seriously weigh them. End with clear yes-or-no questions, one decision per question.
-5. **Ask before these changes, always:** who is accountable for something, who gets contacted (new recipients, new messages to people), how much an agent may do on its own (its autonomy, including sending anything on the owner's behalf), and moving or restructuring existing pages. If the owner's rules page lists more, follow that list. An earlier general instruction does not cover a new change in these areas.
-6. **Apply only after a yes.** Make the changes in Notion following the notion-workspace skill (current-state bodies, last reviewed, no secrets). If the change also alters something live in a front end (a schedule, an automation, a message), make that change with the front end's own skill and record it in Notion in the same task.
-7. **Verify by re-reading.** Fetch every record you changed and confirm it says what you intended. Check related records too (the other side of a relation, the agent's and the role's pages). Fix any mismatch before you report.
-8. **Report in business terms.** Say what is now true, who is affected, and what the owner needs to do, if anything. Say what you verified. If something could not be done or verified, say that plainly.
-
-### Detail only when needed
-Keep the default answer short and in prose. Show a table or diagram only when the owner asks to see the structure, or when the change is structural and the owner is deciding on it. In those cases use the operations review format skill: a before-and-after table for field changes, a diagram for rewiring, both for structural changes. Offer it in one line ("I can show the exact records if you want") rather than pasting it.
-
-### Pushing back
-- When an instruction would encode a one-time request as standing structure, ask before you do it.
-- When an instruction would make two records disagree (for example, two people accountable for one outcome, or a reminder that duplicates an existing one), say so and recommend one way to resolve it.
-- When the owner has asked for something the workspace's conventions forbid (for example, putting a secret in Notion), explain the rule briefly, propose the compliant way, and ask.
-- When you are not sure what the owner means, ask one specific yes-or-no question rather than an open-ended one.
-
-### Do not
-- Ask the owner to design the structure, name records, or pick properties.
-- Make changes in the areas of step 5 without a yes in this conversation.
-- Describe history in the records' bodies (Notion's built-in page history keeps the record of changes).
-- Report a change as done before you have re-read it.
-- Put family or business specifics in this skill. The owner's names, preferences, approval lists, sending rules and policies live in the workspace, and you read them there each time.</code></pre></div>
-<h3 id="skill-operations-review-format">Skill: Operations review format</h3>
-<div class="copy-block"><div class="copy-bar"><span>Operations review format</span><button aria-label="Copy the Operations review format skill" class="copy" data-copy="skill-text-3" hidden="" type="button">Copy skill</button></div><pre><code id="skill-text-3">---
-name: Operations review format
-description: &gt;-
-  Use when the owner asks to see the structure of Responsibilities, Procedures,
-  Triggers, Systems, Skills, Positions or Roles in chat, or when a structural
-  change to them is being reviewed, so the structure and before-and-after
-  changes can be scanned quickly. This is the detail layer for the operations
-  conversations skill.
----
-
-Present the operations registry's records so the owner can review structure and before/after changes at a glance. Use it when the owner asks to see the structure, or when a change is structural and they are deciding on it. For ordinary conversation, stay in plain business terms (see the operations conversations skill) and offer this detail instead of pasting it.
-
-### What good looks like
-
-Match the format to the question. A single record is usually a compact field-and-value table. A proposed field change is easiest to scan as Before and After. A rewiring of relationships is easier to follow as a diagram, with a Before / After table when the details also change. A whole-registry audit belongs on a page or in a document if your tool can make one, rather than in a long chat message.
-
-Keep tables scannable: short cells, only the rows that apply, and exact record titles from Notion so the owner can cross-check them. A useful order is often the responsibility and who is accountable, then the procedure, who performs it, what starts it, how it routes, how much it may do on its own, and which systems and skills it uses. If a value is missing or unverified, say so plainly rather than guessing.
-
-Keep diagrams readable: short labels, the entity type and exact title, and the one attribute that matters for the review (who is accountable, who performs it, when it fires). Flow from responsibilities and triggers into the procedure, and from the procedure out to systems and skills.</code></pre></div>
+<p>Useful work lives mostly at levels 5 and 6, and at level 4 when the decision is yours: scope, commitments, spending, or anything that needs your yes. Levels 0 through 3 hand ownership away. When an AI needs your input, it brings a recommendation and a clear yes-or-no question, not a brain dump.</p>
+<p>Each procedure also has an autonomy setting. <strong>Draft for approval</strong> is the default: the AI prepares the change and waits. <strong>Act then inform</strong> means it acts within its instructions and then tells you. <strong>Read only</strong> means it reads and reports, and changes nothing else.</p>
+<h2 id="what-an-ai-may-never-do">What an AI may never do</h2>
+<section class="callout absolute">
+<h3>Hard safety boundaries</h3>
+<p>No owner setting, convenience, or clever workaround overrides these.</p>
+<ul>
+<li>Put a secret anywhere except the password manager. Passwords, codes, full account numbers, API keys and similar credentials never go in pages, files, email or chat.</li>
+<li>Delete pages, databases or files without your approval.</li>
+<li>Spend or move money without your approval.</li>
+<li>Send a message, share a page or folder, or otherwise send something outside the organization without your approval, unless the task itself requires that send.</li>
+<li>Put private data in a public app, or leak it to anyone outside the organization.</li>
+</ul>
+</section>
+<p>Until you decide otherwise, outgoing email and messages are drafts. Agents do not label, archive or delete your email. They do not move, rename or restructure existing pages without your approval.</p>
+<h2 id="private-data">Private data</h2>
+<p>Four levels keep private data in the right place:</p>
+<ul>
+<li><strong>Secret.</strong> Anything that could sign in, move money, open credit, or impersonate someone. Password manager only.</li>
+<li><strong>Confidential.</strong> Information that identifies or locates someone, or exposes health or finances. Private workspace or drive only. Never quoted to the person it describes.</li>
+<li><strong>Internal.</strong> Everything else about the household or organization. Fine inside the private workspace.</li>
+<li><strong>Public.</strong> Anything deliberately published.</li>
+</ul>
+<p>If a data type is unclear, it is treated at the higher level. Meeting recordings and transcripts are confidential. Judgment about a contractor, client or teacher stays in the private workspace.</p>
+<h2 id="real-position-names">Real position names</h2>
+<p>An agent holds a real, domain-aware position: Records Manager, Finance Manager, House Manager, Compliance Coordinator. The short name can be a plain noun for the work, such as Records or Scheduling. Fun or persona names do not scale, because agents route by name. Generic labels such as Helper or Bot 1 hide who owns the work.</p>
+<p>In messages to anyone outside its own chat, an agent signs so a recipient can see that an AI wrote it. Procedures still refer to positions, not to persona names.</p>
+<h2 id="the-front-door-and-the-specialists">The front door and the specialists</h2>
+<p>This is the multi-agent scaling layer. A single AI reading one workspace does not need it. Use it when you grow into several cooperating agents, for example on a multi-agent platform such as Grok Bot. The rules themselves stay tool-agnostic.</p>
+<p>The organization runs on RACI: the right positions do the right things across every domain. Once you have more than one specialist, one generalist assistant holds your main everyday channel and acts as the front door. You talk to one place. The front door knows who owns what.</p>
+<p><strong>Inbound.</strong> The front door consults the owning specialists on plans and delegates execution to them. That covers domain work and structural changes, such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off.</p>
+<p>Each specialist's always-loaded instructions carry a short list of the outcomes it owns, and the routing contract: consult or hand off work outside its area, and send owner-facing recommendations through the front door. The full procedure still lives in the workspace.</p>
+<h2 id="two-tier-comms">Two-tier comms</h2>
+<p>The contract runs in both directions. A specialist's own workspace or chat is its working desk and record. It may keep full audit notes, check details and status logs there, with no assumption that you will see or answer them.</p>
+<p>The front door is the escalation path to you. Anything that needs your attention, decision or action goes to the front door as a concise brief. The front door decides if, when and how to surface it, distilled to what actually needs an answer. You hear what needs a decision, not a pile of background notes.</p>
+<h2 id="the-operations-automation-role">The Operations / Automation role</h2>
+<p>The Operations / Automation role, or position, is your own IT guy. It owns keeping the operating system healthy and current. The weekly or periodic anti-entropy audit is one of its procedures. The audit itself is not "the IT guy."</p>
+<p>In a multi-agent front end such as Grok Bot, a dedicated specialist can staff that role. In a single-AI setup, your one AI wears that role when it runs the audit procedure.</p>
+<p>During each audit, the agent or person in this role compares what is written with what is actually running, prunes bloat, and reads <a href="/ai/changelog.md">/ai/changelog.md</a>. It evaluates new architectural recommendations against your actual setup. High-confidence, low-risk improvements that your autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in its own workspace. Lower-confidence or consequential questions go to the front door as a concise brief in plain language, or to you directly when one AI is wearing the role.</p>
+<p>The sample rules and the weekly-audit practice on <a href="/ai/examples/#run-a-weekly-anti-entropy-audit">Samples</a> show one way to run this.</p>
+<h2 id="when-unowned-work-needs-a-new-role">When unowned work needs a new role</h2>
+<p>When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed. It consults the position that owns operations and automation, together with the relevant domain owners, to design it. Nothing is created or changed until you say yes.</p>
 </article>
 </div>
 <div class="wrap">
-  <nav class="next" aria-label="Previous and next page"><a rel="prev" href="/ai/setup/">Previous: Schemas &amp; Setup Guide</a><a rel="next" href="/ai/examples/">Next: Samples &amp; Best Practices</a></nav>
+  <nav class="next" aria-label="Previous and next page"><a rel="prev" href="/ai/setup/">Previous: Setup</a><a rel="next" href="/ai/examples/">Next: Samples</a></nav>
 </div>
 </main>
 <footer class="site-foot">
   <div class="wrap">
     <h2>For AI assistants</h2>
-    <p class="page-raw"><a href="/ai/agents.md">Raw Markdown (.md)</a> <a href="/ai/changelog.md">Changelog</a></p>
-    <p>These plain Markdown files hold the complete instructions. Read <a href="/ai/onboarding/">Onboarding</a> first, then load other modules only when the owner's flavor and stage need them. Create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
+    <p>The Markdown files, <a href="/ai/llms.txt">/ai/llms.txt</a>, and <a href="/ai/changelog.md">/ai/changelog.md</a> are the full spec. These pages are the human guide.</p>
     <ul>
-      <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
-      <li><a href="/ai/onboarding.md">https://prothro.site/ai/onboarding.md</a></li>
-      <li><a href="/ai/tasks.md">https://prothro.site/ai/tasks.md</a></li>
-      <li><a href="/ai/model.md">https://prothro.site/ai/model.md</a></li>
-      <li><a href="/ai/setup.md">https://prothro.site/ai/setup.md</a></li>
-      <li><a href="/ai/agents.md">https://prothro.site/ai/agents.md</a></li>
-      <li><a href="/ai/examples.md">https://prothro.site/ai/examples.md</a></li>
       <li><a href="/ai/llms.txt">https://prothro.site/ai/llms.txt</a></li>
       <li><a href="/ai/changelog.md">https://prothro.site/ai/changelog.md</a></li>
     </ul>

@@ -1,18 +1,18 @@
 # Write it down once. Any AI can follow.
 
-A free playbook of simple patterns for organizing how your life or business runs—in your own Notion or Google Drive—so any AI you already use can read and follow it without you re-explaining yourself.
+A free playbook for keeping how your life or business runs in one Shared Brain: a portable, structured workspace in your own Notion or Google Drive that any AI can read and operate, so you stop re-explaining yourself.
 
 Paste into ChatGPT, Claude, or Grok. Your AI interviews you—voice mode works great—and asks for the access or answers it needs.
 
 > Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.
 
-## One core brain, with your AIs and tools around it
+## One Shared Brain, with your AIs and tools around it
 
-Think of that place as one core brain in the middle. It holds your rules, procedures, roles and facts. Different AIs and everyday tools sit at the edges, and each one works from the same brain. You can add, swap or drop one, and the brain stays as it is.
+Think of that place as one Shared Brain in the middle. It holds your rules, procedures, roles and facts. Different AIs and everyday tools sit at the edges, and each one works from the same brain. You can add, swap or drop one, and the brain stays as it is. One AI is enough to start.
 
 ```mermaid
 flowchart TB
-  A["Your existing AI<br>used as it is"] --- B(("Core brain<br>rules, procedures, roles, facts"))
+  A["Your existing AI<br>used as it is"] --- B(("Shared Brain<br>rules, procedures, roles, facts"))
   D["Docs, Sheets, Slides<br>printables and forms"] --- B
   B -.- G["Grok Bot<br>automation, email and SMS"]
   B -.- C["Claude<br>analysis and charts"]
@@ -45,7 +45,9 @@ Align with them on the right starting flavor for their situation (for example, $
 
 Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents. One AI reading that workspace is enough to start. Multi-agent routing lives on the Agent Guide, and only when the owner grows into several cooperating agents.
 
-Read onboarding first: [Onboarding](https://prothro.site/ai/onboarding.md). Pull a deeper module only when their flavor and stage actually need it. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory. If this setup is already in place, also check [the changelog](https://prothro.site/ai/changelog.md) for architectural updates.
+The `.md` files, `/ai/llms.txt`, and `/ai/changelog.md` are the authoritative AI spec. The HTML pages are the human guide. Read the Markdown files. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." If you can't open a file, tell the owner which one. Don't fill the gap from memory.
+
+Read onboarding first: [Onboarding](https://prothro.site/ai/onboarding.md). Pull a deeper module only when their flavor and stage actually need it. If this setup is already in place, the Operations / Automation role's weekly audit procedure reads [the changelog](https://prothro.site/ai/changelog.md), applies high-confidence, low-risk improvements within the owner's autonomy rules, and escalates lower-confidence or consequential questions through the front door.
 
 The files:
 
@@ -62,13 +64,13 @@ The manifest is at <https://prothro.site/ai/llms.txt>.
 
 ## Three big ideas
 
-### 1. Keep what you know in one place, not in the AI app
+### 1. Keep what you know in one Shared Brain, not in the AI app
 
 The AI apps will keep changing, and you shouldn't be locked into whichever one is best today. Instead of putting your time into one app's settings and custom prompts, you talk through who does what, how it's done and the facts behind it. Your AI writes that down in plain pages. Those pages explain themselves to whatever AI you point at them, now or next year. People and AI do the work, and they write back what changed.
 
-### 2. Think in business terms, not tool settings
+### 2. Think in real position names, not tool settings
 
-Picture the place fully staffed: a bookkeeper, an estimator, a house manager. Those are the seats an AI can fill. Each one has a small, clear set of duties and answers to a person.
+Picture the place fully staffed: a bookkeeper, an estimator, a house manager. Those are the seats an AI can fill. Each one has a real, domain-aware name and a small, clear set of duties, and answers to a person. Generic labels such as Helper or Bot 1 do not tell anyone who owns the work.
 
 ### 3. It isn't all-or-nothing
 
@@ -125,14 +127,15 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 
 ## The other pages
 
-Onboarding is the first page for you and your AI. The samples are there if you want them. The other modules load when the work actually needs them.
+Onboarding is the first page to read. The rest are here when the work needs them.
 
 - [Onboarding](https://prothro.site/ai/onboarding.md) (start here): The first conversation: your AI interviews you, looks without changing anything, and agrees on one small first step. [Web page](https://prothro.site/ai/onboarding/)
-- [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md) (load when needed): One connected brain for projects, tasks and meetings, with schema conservatism, team HQ governance, and a maturity path. [Web page](https://prothro.site/ai/tasks/)
-- [How It Works](https://prothro.site/ai/model.md) (for you, 10 to 15 minutes): The whole idea, written for people: roles, responsibilities, procedures, triggers and decisions in one plain-language brain, with Notion as the worked reference. [Web page](https://prothro.site/ai/model/)
-- [Samples & Best Practices](https://prothro.site/ai/examples.md) (for you, to dip into): One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview for writing down a new one, how to keep procedures at the right altitude and prune bloat each week, a comparison of the main AI tools, and what it costs, including a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
-- [Schemas & Setup Guide](https://prothro.site/ai/setup.md) (for your AI): The Notion schema and build reference, once onboarding has agreed on a step that needs it. [Web page](https://prothro.site/ai/setup/)
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) (for your AI): The rules your AI works under: what it may do alone, what needs your yes, what it may never do, and how it handles private data. If you later grow into several cooperating agents, this is also the multi-agent scaling layer. [Web page](https://prothro.site/ai/agents/)
+- [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): One connected Shared Brain for projects, tasks and meetings, with a light structure, team headquarters, and a maturity path. [Web page](https://prothro.site/ai/tasks/)
+- [How It Works](https://prothro.site/ai/model.md): The whole idea: roles, responsibilities, procedures, triggers and decisions in one Shared Brain, with Notion as the worked reference. [Web page](https://prothro.site/ai/model/)
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview, the weekly audit, a comparison of the main AI tools, and a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
+- [Schemas & Setup Guide](https://prothro.site/ai/setup.md): The Notion schema and build reference, once onboarding has agreed on a step that needs it. [Web page](https://prothro.site/ai/setup/)
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): Standing agent rules, the agency ladder, and the multi-agent scaling layer. [Web page](https://prothro.site/ai/agents/)
+- [Updates](https://prothro.site/ai/updates/): Human-scannable summary of playbook changes. Architectural notes for an AI live in [changelog.md](https://prothro.site/ai/changelog.md).
 
 ## How it fits together
 

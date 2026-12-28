@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-1">
-<script src="/ai/ui.js?v=20261227-3" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-2">
+<script src="/ai/ui.js?v=20261228-2" defer></script>
 <script src="/ai/copy.js?v=20261227-3" defer></script>
 </head>
 <body>
@@ -38,6 +38,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <a href="/ai/setup/">Setup</a>
       <a href="/ai/agents/">Agents</a>
       <a href="/ai/examples/">Samples</a>
+      <a href="/ai/updates/">Updates</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
       <svg class="theme-icon theme-icon-moon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
@@ -55,7 +56,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <div class="wrap hero">
   <div class="hero-copy">
     <h1>Write it down once.<br><em>Any AI can follow.</em></h1>
-    <p class="deck">A free playbook of simple patterns for organizing how your life or business runs—in your own Notion or Google Drive—so any AI you already use can read and follow it without you re-explaining yourself.</p>
+    <p class="deck">A free playbook for keeping how your life or business runs in one Shared Brain: a portable, structured workspace in your own Notion or Google Drive that any AI can read and operate, so you stop re-explaining yourself.</p>
   </div>
   <section class="hero-action" id="point" aria-labelledby="prompt-kicker">
     <p class="prompt-kicker" id="prompt-kicker">Start here</p>
@@ -70,6 +71,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       </button>
     </div>
     <p class="prompt-caption">Paste into ChatGPT, Claude, or Grok. Your AI interviews you—voice mode works great—and asks for the access or answers it needs.</p>
+    <p class="spec-link">For your AI: <a href="/ai/index.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
     <noscript>
       <style>.hero-action .copy{display:none}</style>
       <p class="prompt-fallback">Select the prompt and paste it into your AI.</p>
@@ -78,14 +80,14 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </div>
 <section class="wrap band" aria-labelledby="hub">
   <div class="band-head">
-    <h2 id="hub">One core brain, with your AIs and tools around it</h2>
-    <p>Think of that place as one core brain in the middle. It holds your rules, procedures, roles and facts. Different AIs and everyday tools sit at the edges, and each one works from the same brain. You can add, swap or drop one, and the brain stays as it is.</p>
+    <h2 id="hub">One Shared Brain, with your AIs and tools around it</h2>
+    <p>Think of that place as one Shared Brain in the middle. It holds your rules, procedures, roles and facts. Different AIs and everyday tools sit at the edges, and each one works from the same brain. You can add, swap or drop one, and the brain stays as it is. One AI is enough to start.</p>
   </div>
   <div class="hub">
     <figure class="hub-map">
       <div class="hub-map-board" role="img" aria-labelledby="hub-map-title hub-map-desc">
-        <p class="sr-only" id="hub-map-title">One core brain, with AIs and tools around it</p>
-        <p class="sr-only" id="hub-map-desc">One core brain sits in the middle and holds rules, procedures, roles and facts. Your existing AI, used as it is, and Docs, Sheets and Slides for printables and forms are the starting pair. Claude for analysis and charts, Grok Bot for automation, email and SMS, and whatever comes next are optional tools you can plug in.</p>
+        <p class="sr-only" id="hub-map-title">One Shared Brain, with AIs and tools around it</p>
+        <p class="sr-only" id="hub-map-desc">One Shared Brain sits in the middle and holds rules, procedures, roles and facts. Your existing AI, used as it is, and Docs, Sheets and Slides for printables and forms are the starting pair. Claude for analysis and charts, Grok Bot for automation, email and SMS, and whatever comes next are optional tools you can plug in.</p>
         <svg class="hub-spokes tall" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           <path d="M50 34.73V15.68"/>
           <path d="M62.39 40.51L69.59 35.58"/>
@@ -101,7 +103,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
           <path class="spoke-next" d="M37.47 40.97L26 33.61"/>
         </svg>
         <div class="hub-core">
-          <strong>Core brain</strong>
+          <strong>Shared Brain</strong>
           <span>rules, procedures, roles, facts</span>
         </div>
         <div class="hub-node hub-n1"><strong>Your existing AI</strong><span>used as it is</span></div>
@@ -134,12 +136,12 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
   <h2 id="ideas">Three big ideas</h2>
   <ol class="ideas">
     <li>
-      <h3>Keep what you know in one place, not in the AI app</h3>
+      <h3>Keep what you know in one Shared Brain, not in the AI app</h3>
       <p>The AI apps will keep changing, and you shouldn't be locked into whichever one is best today. Instead of putting your time into one app's settings and custom prompts, you talk through who does what, how it's done and the facts behind it. Your AI writes that down in plain pages. Those pages explain themselves to whatever AI you point at them, now or next year. People and AI do the work, and they write back what changed.</p>
     </li>
     <li>
-      <h3>Think in business terms, not tool settings</h3>
-      <p>Picture the place fully staffed: a bookkeeper, an estimator, a house manager. Those are the seats an AI can fill. Each one has a small, clear set of duties and answers to a person.</p>
+      <h3>Think in real position names, not tool settings</h3>
+      <p>Picture the place fully staffed: a bookkeeper, an estimator, a house manager. Those are the seats an AI can fill. Each one has a real, domain-aware name and a small, clear set of duties, and answers to a person. Generic labels such as Helper or Bot 1 do not tell anyone who owns the work.</p>
     </li>
     <li>
       <h3>It isn't all-or-nothing</h3>
@@ -198,6 +200,12 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
   </div>
   <p class="more"><a href="/ai/onboarding/#report-in-plain-english">See what your AI's first answer looks like</a></p>
 </section>
+<section class="wrap band" aria-labelledby="later">
+  <div class="band-head">
+    <h2 id="later">If you later add specialists</h2>
+    <p>One AI reading one Shared Brain is enough to start. If you later grow into several cooperating agents, the Agents page covers the scaling layer: RACI and front-door routing, two-tier comms, and the Operations / Automation role that keeps the operating system healthy.</p>
+  </div>
+</section>
 <section class="wrap band" aria-labelledby="need">
   <h2 id="need">What you need to start</h2>
   <ul class="needs">
@@ -210,7 +218,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <section class="wrap band" aria-labelledby="explore">
   <div class="band-head">
     <h2 id="explore">The other pages</h2>
-    <p>Onboarding is the first page for you and your AI. The samples are there if you want them. The other modules load when the work actually needs them.</p>
+    <p>Onboarding is the first page to read. The rest are here when you want the model, the samples, or a later growth path.</p>
   </div>
   <ul class="cards">
     <li>
@@ -219,29 +227,34 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <p>The first conversation: your AI interviews you, looks without changing anything, and agrees on one small first step.</p>
     </li>
     <li>
-      <p class="who">Load when needed</p>
+      <p class="who">When you add this layer</p>
       <h3><a href="/ai/tasks/">Projects, Tasks &amp; Meetings</a></h3>
-      <p>One connected brain for projects, tasks and meetings, with schema conservatism, team HQ governance, and a maturity path.</p>
+      <p>One connected Shared Brain for projects, tasks and meetings, with a light structure, team headquarters, and a path that grows only when the current stage is routine.</p>
     </li>
     <li>
-      <p class="who">For you, 10 to 15 minutes</p>
+      <p class="who">10 to 15 minutes</p>
       <h3><a href="/ai/model/">How It Works</a></h3>
-      <p>The whole idea, written for people: roles, responsibilities, procedures, triggers and decisions in one plain-language brain, with Notion as the worked reference.</p>
+      <p>The whole idea: roles, responsibilities, procedures, triggers and decisions in one plain-language Shared Brain, with Notion as the worked reference.</p>
     </li>
     <li>
-      <p class="who">For you, to dip into</p>
-      <h3><a href="/ai/examples/">Samples &amp; Best Practices</a></h3>
-      <p>One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview for writing down a new one, how to keep procedures at the right altitude and prune bloat each week, a comparison of the main AI tools, and what it costs, including a $0 start in Google Drive.</p>
+      <p class="who">When the first step needs structure</p>
+      <h3><a href="/ai/setup/">Setup</a></h3>
+      <p>How a first page becomes a working chain of positions, outcomes, steps and starts, without asking you to design databases.</p>
     </li>
     <li>
-      <p class="who">For your AI</p>
-      <h3><a href="/ai/setup/">Schemas &amp; Setup Guide</a></h3>
-      <p>The Notion schema and build reference, once onboarding has agreed on a step that needs it.</p>
+      <p class="who">How the work is owned</p>
+      <h3><a href="/ai/agents/">Agents</a></h3>
+      <p>The agency ladder, what an AI may never do, and, if you later grow into several cooperating agents, front-door routing, two-tier comms, and the Operations / Automation role.</p>
     </li>
     <li>
-      <p class="who">For your AI</p>
-      <h3><a href="/ai/agents/">Agent Guide &amp; Starter Skills</a></h3>
-      <p>The rules your AI works under: what it may do alone, what needs your yes, what it may never do, and how it handles private data. If you later grow into several cooperating agents, this is also the multi-agent scaling layer.</p>
+      <p class="who">To dip into</p>
+      <h3><a href="/ai/examples/">Samples</a></h3>
+      <p>One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview, the weekly audit, a comparison of the main AI tools, and a $0 start in Google Drive.</p>
+    </li>
+    <li>
+      <p class="who">What changed</p>
+      <h3><a href="/ai/updates/">Updates</a></h3>
+      <p>A short, dated note of playbook changes and why they matter if you are using it.</p>
     </li>
   </ul>
 </section>
@@ -316,16 +329,8 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <footer class="site-foot">
   <div class="wrap">
     <h2>For AI assistants</h2>
-    <p class="page-raw"><a href="/ai/index.md">Raw Markdown (.md)</a> <a href="/ai/changelog.md">Changelog</a></p>
-    <p>These plain Markdown files hold the complete instructions. Read <a href="/ai/onboarding/">Onboarding</a> first, then load other modules only when the owner's flavor and stage need them. Create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
+    <p>The Markdown files, <a href="/ai/llms.txt">/ai/llms.txt</a>, and <a href="/ai/changelog.md">/ai/changelog.md</a> are the full spec. These pages are the human guide.</p>
     <ul>
-      <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
-      <li><a href="/ai/onboarding.md">https://prothro.site/ai/onboarding.md</a></li>
-      <li><a href="/ai/tasks.md">https://prothro.site/ai/tasks.md</a></li>
-      <li><a href="/ai/model.md">https://prothro.site/ai/model.md</a></li>
-      <li><a href="/ai/setup.md">https://prothro.site/ai/setup.md</a></li>
-      <li><a href="/ai/agents.md">https://prothro.site/ai/agents.md</a></li>
-      <li><a href="/ai/examples.md">https://prothro.site/ai/examples.md</a></li>
       <li><a href="/ai/llms.txt">https://prothro.site/ai/llms.txt</a></li>
       <li><a href="/ai/changelog.md">https://prothro.site/ai/changelog.md</a></li>
     </ul>

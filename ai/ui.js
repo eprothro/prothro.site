@@ -79,6 +79,26 @@
   if (darkMq.addEventListener) darkMq.addEventListener("change", onSchemeChange);
   else darkMq.addListener(onSchemeChange);
 
+  var nav = document.querySelector(".site-nav");
+
+  function updateNavFade() {
+    if (!nav) return;
+    var overflow = nav.scrollWidth - nav.clientWidth > 2;
+    var atEnd = nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 2;
+    nav.classList.toggle("has-overflow", overflow);
+    nav.classList.toggle("is-end", !overflow || atEnd);
+  }
+
+  if (nav) {
+    var current = nav.querySelector('[aria-current="page"]');
+    if (current) {
+      current.scrollIntoView({ inline: "nearest", block: "nearest" });
+    }
+    updateNavFade();
+    nav.addEventListener("scroll", updateNavFade, { passive: true });
+    window.addEventListener("resize", updateNavFade);
+  }
+
   var shells = document.querySelectorAll("details.toc-shell");
   if (!shells.length) return;
 
