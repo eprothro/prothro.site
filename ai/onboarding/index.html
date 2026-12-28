@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-3">
-<script src="/ai/ui.js?v=20261228-3" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-4">
+<script src="/ai/ui.js?v=20261228-4" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -73,6 +73,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><a href="#align-on-a-starting-flavor">Align on a starting flavor</a></li>
 <li><a href="#report-in-plain-english">Report in plain English</a></li>
 <li><a href="#one-small-first-step">One small first step</a></li>
+<li><a href="#day-2-without-a-connector">Day 2 without a connector</a></li>
 <li><a href="#wait-for-an-explicit-yes">Wait for an explicit yes</a></li>
 </ul>
 </nav>
@@ -170,6 +171,29 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <p>Write that page at the right altitude: concrete on the desired outcome, the persona, tone and approach, the mental model, the hard guardrails, and what done looks like. A pile of micro-rules is harder to follow and harder to keep current. See <a href="/ai/examples/#write-procedures-and-guidance-at-the-right-altitude">Write procedures and guidance at the right altitude</a>.</p>
 <p>A yes covers what was listed, and nothing else. New pages sit beside what you already have. Nothing is renamed, moved, merged, or overwritten unless you said yes to that exact change. When the step is done, your AI says what it made and how to undo it.</p>
 <p>Then the job is done once with you watching. When you tell your AI what was off, it updates the page itself, and you use it for real a few times. Stopping is fine, because each step is useful by itself.</p>
+<h2 id="day-2-without-a-connector">Day 2 without a connector</h2>
+<p>If you use plain ChatGPT, Claude, or Grok with no live Notion or Google Drive connector, the Shared Brain still works. You bring the doc into the chat. The AI reads it, helps, and gives you the updated section to put back. You do not re-explain how things run.</p>
+<div class="day2-loop">
+  <div>
+    <h3>Start Day 2 in a new chat</h3>
+    <ol>
+      <li>Open a fresh chat.</li>
+      <li>Paste the doc, attach an export, or share a link the AI can open.</li>
+      <li>Add one starting line, then ask for the job.</li>
+    </ol>
+    <p class="day2-line">Read this Shared Brain and pick up where we left off. Don’t ask me to re-explain how things run.</p>
+  </div>
+  <div>
+    <h3>Close the session</h3>
+    <ol>
+      <li>Ask the AI for the updated section, or a copy-paste update.</li>
+      <li>Drop that update back into your doc.</li>
+      <li>The Shared Brain stays current for the next chat, and for any other AI you point at it.</li>
+    </ol>
+    <p class="day2-line">Give me the updated section to paste back into my doc, so the Shared Brain stays current.</p>
+  </div>
+</div>
+<p>If your AI can already read and edit Notion or Drive, it updates the pages itself. This loop is for the plain-chat case, when you are the one carrying the doc in and out.</p>
 <h2 id="wait-for-an-explicit-yes">Wait for an explicit yes</h2>
 <p>Nothing is created or changed until you say yes to that step, and then only what you approved. After the assessment, the later pages are there when the work actually needs them: <a href="/ai/tasks/">projects, tasks and meetings</a>, <a href="/ai/model/">how the model works</a>, <a href="/ai/setup/">setup</a>, <a href="/ai/agents/">agents</a>, and <a href="/ai/examples/">samples</a>.</p>
 </article>

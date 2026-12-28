@@ -1251,6 +1251,219 @@ dl {
   }
 }
 
+/* ---------- Shared Brain visual ---------- */
+
+.brain-visual {
+  margin: 1.8rem 0 0;
+  padding: 1.15rem 0.9rem 1.2rem;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(242, 193, 78, 0.12), transparent 46%),
+    var(--sheet);
+  border: 1px solid var(--rule);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.brain-visual-board {
+  display: grid;
+  gap: 0.85rem;
+  max-width: 36rem;
+  margin-inline: auto;
+}
+
+.brain-you,
+.brain-core-card,
+.brain-ais li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.brain-you {
+  justify-self: center;
+  min-width: 9.5rem;
+  padding: 0.7rem 1rem 0.75rem;
+  background: var(--paper-hi);
+  border: 1px solid var(--rule-strong);
+  border-radius: 0.95rem;
+  box-shadow: 0 8px 18px var(--node-shadow);
+}
+
+.brain-you strong,
+.brain-core-card strong,
+.brain-ais strong {
+  font-family: var(--serif);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.brain-you span,
+.brain-core-card span,
+.brain-ais span {
+  margin-top: 0.18rem;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  line-height: 1.3;
+}
+
+.brain-core-card {
+  padding: 1.15rem 1.1rem 1.2rem;
+  color: var(--cream);
+  background:
+    radial-gradient(circle at 50% 28%, var(--hub-core-hi), var(--stage) 70%);
+  border: 1px solid var(--hub-core-line);
+  border-radius: 1.15rem;
+  box-shadow:
+    0 0 0 6px rgba(242, 193, 78, 0.16),
+    0 16px 30px var(--hub-core-shadow);
+}
+
+.brain-kicker {
+  margin: 0 0 0.35rem;
+  color: var(--gold);
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.brain-core-card strong {
+  font-size: clamp(1.15rem, 1rem + 0.8vw, 1.45rem);
+}
+
+.brain-core-card span {
+  color: var(--cream-soft);
+}
+
+.brain-ais {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.brain-ais li {
+  min-height: 3.4rem;
+  padding: 0.55rem 0.5rem 0.6rem;
+  background: var(--paper-hi);
+  border: 1px solid var(--rule-strong);
+  border-radius: 0.85rem;
+}
+
+.brain-ais strong {
+  font-size: 0.95rem;
+}
+
+.brain-visual figcaption {
+  max-width: 36em;
+  margin: 0.9rem auto 0;
+  padding-inline: 0.4rem;
+  color: var(--ink-faint);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+@media (min-width: 40rem) {
+  .brain-visual {
+    padding: 1.4rem 1.2rem 1.35rem;
+  }
+
+  .brain-visual-board {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 1rem 1.15rem;
+    max-width: 48rem;
+  }
+
+  .brain-you {
+    min-width: 0;
+  }
+
+  .brain-ais {
+    grid-template-columns: 1fr;
+  }
+}
+
+.seat-list {
+  display: grid;
+  gap: 0.55rem;
+  margin-top: 1.05em;
+  padding: 0;
+  list-style: none;
+}
+
+.prose .seat-list {
+  padding-left: 0;
+}
+
+.seat-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.2rem 1rem;
+  padding: 0.7rem 0.85rem;
+  background: var(--linen);
+  border: 1px solid var(--rule);
+  border-radius: 0.75rem;
+}
+
+.seat-list span {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.prose ol.chain {
+  padding-left: 1.35rem;
+}
+
+.day2-loop {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 1.2rem;
+}
+
+.day2-loop > div {
+  padding: 1.05rem 1.05rem 1.15rem;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-radius: 0.95rem;
+}
+
+.day2-loop h3 {
+  margin-top: 0;
+  font-size: 1.12rem;
+}
+
+.day2-loop p,
+.day2-loop ol {
+  margin-top: 0.55rem;
+}
+
+.day2-line {
+  margin-top: 0.75rem;
+  padding: 0.85rem 0.95rem;
+  background: var(--linen);
+  border-radius: 0.7rem;
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 46rem) {
+  .day2-loop {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
 /* ---------- Chain diagram ---------- */
 
 .diagram {
@@ -2151,7 +2364,8 @@ details pre {
 /* Dark-mode craft: keep inverted surfaces distinct from the obsidian ground. */
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .hub-core {
+  :root:not([data-theme="light"]) .hub-core,
+  :root:not([data-theme="light"]) .brain-core-card {
     background:
       radial-gradient(circle at 50% 30%, #2a241e, #14110e 68%);
     border-color: rgba(244, 238, 228, 0.22);
@@ -2183,7 +2397,8 @@ details pre {
   }
 }
 
-:root[data-theme="dark"] .hub-core {
+:root[data-theme="dark"] .hub-core,
+:root[data-theme="dark"] .brain-core-card {
   background:
     radial-gradient(circle at 50% 30%, #2a241e, #14110e 68%);
   border-color: rgba(244, 238, 228, 0.22);
