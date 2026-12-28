@@ -6,26 +6,6 @@ Paste into ChatGPT, Claude, or Grok. Your AI interviews you—voice mode works g
 
 > Read https://prothro.site/ai/llms.txt and help me set up an AI operating system that fits how my life or business actually runs.
 
-## The right work goes to the right seat
-
-The organization runs on RACI: the right positions do the right things across every domain. You don't have to learn the letters. Your main assistant is the front door. It knows who owns what, and it keeps both sides of that contract.
-
-### One front door
-
-When you ask for something, the front door consults the specialist who owns that area and hands the work to them. That covers domain work and structural changes, such as a new database, a standing workflow, or an integration. The front door handles the work itself only when no position owns it and the job is a one-off.
-
-### Specialists own named outcomes
-
-Each specialist has a short, plain list of the outcomes it owns. Work goes to its owner. When unowned work keeps coming back, or becomes standing, the front door notices that a new role may be needed. It consults the position that owns operations and automation, together with the domain owners who are affected, and they design the new seat.
-
-### The return path
-
-The contract runs both ways. A specialist can leave full audit notes, check details, or status logs in its own workspace or chat. That is the working desk and the record, with no assumption that you will see or answer them. Anything that actually needs your attention, a decision, or an action goes to the front door as a concise brief, rather than assuming a note on the specialist's desk will reach you. The front door decides if, when, and how to bring it to you, distilled to what actually needs an answer. You hear what needs a decision, not a pile of background notes.
-
-### Always-loaded instructions
-
-Each specialist keeps its owned outcomes, and this contract, in the instructions that are always loaded: consult or hand off work outside its area, and send owner-facing recommendations, decisions, and updates through the front door. The front door can see those owned outcomes too, so it can route accurately. Keeping both there keeps ownership and routing in view on every turn, including scheduled runs, without a long prompt.
-
 ## One core brain, with your AIs and tools around it
 
 Think of that place as one core brain in the middle. It holds your rules, procedures, roles and facts. Different AIs and everyday tools sit at the edges, and each one works from the same brain. You can add, swap or drop one, and the brain stays as it is.
@@ -63,9 +43,7 @@ Act as a pragmatic consultant. Learn what they run, what tools and AI apps they 
 
 Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, reversible first step that fits them. Stay in plain English. Wait for an explicit yes before you create or change anything.
 
-Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents.
-
-The organization runs on RACI: the right positions do the right things across every domain. The visitor's main assistant is the front door. It knows who owns what, consults the owning specialists on plans, and delegates execution to them, for domain work and for structural changes such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off. When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed and consults the position that owns operations and automation, together with the relevant domain owners, to design it. A specialist can leave full audit notes, check details, or status logs in its own workspace or chat, with no assumption that the owner will see or answer them. Anything that actually needs the owner's attention, decision, or action escalates to the front door as a concise brief, and the front door decides if, when, and how it reaches the owner. Each specialist's always-loaded instructions carry the outcomes it owns and this RACI and escalation contract, and those owned outcomes are also visible to the front door.
+Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents. One AI reading that workspace is enough to start. Multi-agent routing lives on the Agent Guide, and only when the owner grows into several cooperating agents.
 
 Read onboarding first: [Onboarding](https://prothro.site/ai/onboarding.md). Pull a deeper module only when their flavor and stage actually need it. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory. If this setup is already in place, also check [the changelog](https://prothro.site/ai/changelog.md) for architectural updates.
 
@@ -74,7 +52,7 @@ The files:
 - [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors ($0 Google Drive, Notion Free, existing workspace), interview guide, and one-small-step guardrails.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing agent operating rules.
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing agent operating rules. The multi-agent scaling layer lives here, for a visitor who grows into several cooperating agents.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): **Load when** building or auditing the full Notion database schemas and relations.
 - [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details.
 - [Overview](https://prothro.site/ai/index.md): Landing page overview.
@@ -154,7 +132,7 @@ Onboarding is the first page for you and your AI. The samples are there if you w
 - [How It Works](https://prothro.site/ai/model.md) (for you, 10 to 15 minutes): The whole idea, written for people: roles, responsibilities, procedures, triggers and decisions in one plain-language brain, with Notion as the worked reference. [Web page](https://prothro.site/ai/model/)
 - [Samples & Best Practices](https://prothro.site/ai/examples.md) (for you, to dip into): One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview for writing down a new one, how to keep procedures at the right altitude and prune bloat each week, a comparison of the main AI tools, and what it costs, including a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md) (for your AI): The Notion schema and build reference, once onboarding has agreed on a step that needs it. [Web page](https://prothro.site/ai/setup/)
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) (for your AI): The rules your AI works under: how the front door and the specialists divide the work, what an agent may do alone, what needs your yes, what it may never do, and how it handles private data. [Web page](https://prothro.site/ai/agents/)
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) (for your AI): The rules your AI works under: what it may do alone, what needs your yes, what it may never do, and how it handles private data. If you later grow into several cooperating agents, this is also the multi-agent scaling layer. [Web page](https://prothro.site/ai/agents/)
 
 ## How it fits together
 

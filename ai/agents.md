@@ -30,6 +30,8 @@ Hard safety boundaries live in "What agents may never do" and the Data policy: s
 
 ## The front door and the specialists
 
+This section is the multi-agent scaling layer. A single AI reading one workspace does not need it. Use it when the owner grows into multiple cooperating agents on a multi-agent platform, such as Grok Bot. The rules themselves stay tool-agnostic: they describe who owns what and how work moves, not the settings of one platform.
+
 The organization runs on RACI: the right positions do the right things across every domain. Once the owner has more than one specialist, one generalist assistant holds the owner's main everyday channel and acts as the front door. The owner talks to one place. The front door knows who owns what.
 
 **Inbound.** The front door consults the owning specialists on plans and delegates execution to them. That covers domain work and structural changes, such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off. When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed and consults the position that owns operations and automation, together with the relevant domain owners, to design it. Create or change nothing until the owner says yes.

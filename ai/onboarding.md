@@ -43,11 +43,11 @@ Interview the owner one natural question at a time, by voice if you can and by t
 
 Don't ask the owner to design the structure. Propose, then ask.
 
-## Find who owns what
+## Start with one AI
 
-Before any schema, introduce one plain idea. The owner's main assistant is a front door. It routes work to whoever owns it, consults that owner on the plan, and hands execution over, including structural changes such as a new database, a standing workflow, or an integration. It handles a job itself only when nobody owns it and the job is a one-off. A specialist can leave full notes, check details, or status logs in its own workspace or chat. That is the working desk and the record, with no assumption that the owner will see or answer them. Anything that actually needs the owner's attention, decision, or action escalates to the front door as a concise brief, rather than assuming a note in the specialist's own workspace will reach the owner. The front door decides if, when, and how that reaches the owner. The owner hears what needs an answer, not a pile of background notes.
+Keep the first conversation on one AI and one workspace. That AI interviews the owner, helps write down how things run in Notion or Google Drive, and leaves a place any AI can later read. One AI reading that workspace is enough to start. Don't open with specialists, routing, or a front door.
 
-Use the interview to find the owner's domains and who owns each one, including the front door itself. Ask, in their words, which parts of the household or business keep coming up, who already handles each one, and whether they want one main assistant as the place they talk to. If work keeps coming back with no owner, note that a new role may be needed later. Don't design that role in this first conversation unless they ask.
+If the owner later adds specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand work to the specialist that owns it. That growth path lives on the [Agent Guide](https://prothro.site/ai/agents.md). Mention it only if they ask, or once they already have more than one agent. Don't build it in this first conversation.
 
 ## Align on a starting flavor
 

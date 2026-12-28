@@ -10,13 +10,9 @@ Act as a pragmatic consultant. Learn what they run, what tools and AI apps they 
 
 Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, reversible first step that fits them. Stay in plain English. Wait for an explicit yes before you create or change anything.
 
-Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents.
+Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. This is the Shared Brain: one portable, structured workspace, in Notion or Google Drive, that any AI can read and operate. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents. One AI reading that workspace is enough to start.
 
-The organization runs on RACI: the right positions do the right things across every domain. The visitor's main assistant is the front door. It knows who owns what, consults the owning specialists on plans, and delegates execution to them, for domain work and for structural changes such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off. When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed and consults the position that owns operations and automation, together with the relevant domain owners, to design it.
-
-The contract runs in both directions. A specialist's own workspace or chat is its working desk and record: it can leave full audit notes, check details, or status logs there, with no assumption that the owner will see or answer them. Anything that actually needs the owner's attention, decision, or action must escalate to the front door as a concise brief, rather than assuming a note in the specialist's own workspace will reach the owner. The front door decides if, when, and how to surface it, distilled to what actually needs an answer. The owner hears what needs a decision, not a pile of background notes.
-
-Each specialist's always-loaded instructions carry a short, plain list of the outcomes it owns, drawn from its responsibilities, and the RACI and escalation contract: consult or hand off work outside its area to the position that owns it, and send owner-facing recommendations, decisions, and updates through the front door. The owned outcomes are also visible to the front door, so it can route accurately. Keeping both in the instructions that are always loaded keeps ownership and routing in view on every turn, including scheduled runs, without adding a long prompt.
+If the owner later grows into multiple cooperating agents, the multi-agent scaling layer lives on the Agent Guide: front-door RACI routing, generalist-to-specialist delegation, the two-tier outbound comms model, and always-loaded specialist ownership. A single AI reading one workspace does not need that layer.
 
 Read onboarding first: <https://prothro.site/ai/onboarding.md>. Pull a deeper module only when their flavor and stage actually need it. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
 
@@ -28,13 +24,13 @@ Recommended prompt for the owner to give you:
 
 ## Progressive reading map
 
-- [Onboarding](https://prothro.site/ai/onboarding.md) — **Start here (read first):** mental model, including the two-way front-door and ownership contract, tool-agnostic flavors ($0 Google Drive, Notion Free, existing workspace), interview guide, and one-small-step guardrails.
+- [Onboarding](https://prothro.site/ai/onboarding.md) — **Start here (read first):** Shared Brain mental model, start with one AI, tool-agnostic flavors ($0 Google Drive, Notion Free, existing workspace), interview guide, and one-small-step guardrails. Multi-agent routing is only a later growth path.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md) — **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md) — **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing agent operating rules, including how the front door consults and delegates, how specialists brief the front door, and what each specialist's always-loaded instructions carry.
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing agent operating rules. This is also the multi-agent scaling layer: front-door RACI routing, specialist delegation, two-tier outbound comms, and always-loaded ownership. A single AI reading one workspace does not need that layer.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md) — **Load when** building or auditing the full Notion database schemas and relations.
 - [Samples & Best Practices](https://prothro.site/ai/examples.md) — **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details.
-- [Overview](https://prothro.site/ai/index.md) — Landing page overview, including the ownership model at the top of `/ai`.
+- [Overview](https://prothro.site/ai/index.md) — Landing page overview, anchored on the Shared Brain and the starting prompt.
 - [Changelog](https://prothro.site/ai/changelog.md) — **Check for architectural updates:** short entries on structural changes to `/ai` and what an adopter's AI should adjust.
 
 ## Web pages (the same documents, laid out for people)
