@@ -12,7 +12,15 @@ Align with them on the right starting flavor for their situation (for example, $
 
 Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents.
 
+The organization runs on RACI: the right positions do the right things across every domain. The visitor's main assistant is the front door. It knows who owns what, consults the owning specialists on plans, and delegates execution to them, for domain work and for structural changes such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off. When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed and consults the position that owns operations and automation, together with the relevant domain owners, to design it.
+
+The contract runs in both directions. Specialists do not send raw audit notes or noisy background notifications straight to the owner. When a specialist's routine or work surfaces a recommendation, decision, or update for the owner, the specialist briefs the front door, and the front door decides if, when, and how to surface it, distilled to what actually needs an answer. The owner hears what needs a decision, not a pile of background notes.
+
+Each specialist's always-loaded instructions carry a short, plain list of the outcomes it owns, drawn from its responsibilities, and the RACI and escalation contract: consult or hand off work outside its area to the position that owns it, and send owner-facing recommendations, decisions, and updates through the front door. The owned outcomes are also visible to the front door, so it can route accurately. Keeping both in the instructions that are always loaded keeps ownership and routing in view on every turn, including scheduled runs, without adding a long prompt.
+
 Read onboarding first: <https://prothro.site/ai/onboarding.md>. Pull a deeper module only when their flavor and stage actually need it. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
+
+If this setup is already in place, also check <https://prothro.site/ai/changelog.md> for architectural updates and adapt the owner's setup when an entry calls for it.
 
 Recommended prompt for the owner to give you:
 
@@ -20,13 +28,14 @@ Recommended prompt for the owner to give you:
 
 ## Progressive reading map
 
-- [Onboarding](https://prothro.site/ai/onboarding.md) — **Start here (read first):** mental model, tool-agnostic flavors ($0 Google Drive, Notion Free, existing workspace), interview guide, and one-small-step guardrails.
+- [Onboarding](https://prothro.site/ai/onboarding.md) — **Start here (read first):** mental model, including the two-way front-door and ownership contract, tool-agnostic flavors ($0 Google Drive, Notion Free, existing workspace), interview guide, and one-small-step guardrails.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md) — **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md) — **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing agent operating rules.
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing agent operating rules, including how the front door consults and delegates, how specialists brief the front door, and what each specialist's always-loaded instructions carry.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md) — **Load when** building or auditing the full Notion database schemas and relations.
 - [Samples & Best Practices](https://prothro.site/ai/examples.md) — **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details.
-- [Overview](https://prothro.site/ai/index.md) — Landing page overview.
+- [Overview](https://prothro.site/ai/index.md) — Landing page overview, including the ownership model at the top of `/ai`.
+- [Changelog](https://prothro.site/ai/changelog.md) — **Check for architectural updates:** short entries on structural changes to `/ai` and what an adopter's AI should adjust.
 
 ## Web pages (the same documents, laid out for people)
 
@@ -41,3 +50,4 @@ Recommended prompt for the owner to give you:
 ## Manifest
 
 - [llms.txt](https://prothro.site/ai/llms.txt): This file, also served at https://prothro.site/llms.txt
+- [changelog.md](https://prothro.site/ai/changelog.md): Architectural changes to `/ai`, for an adopter's AI to check

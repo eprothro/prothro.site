@@ -6,9 +6,9 @@
 >
 > This file holds two documents. The first, through the end of "The agency ladder", is the page to create in Notion as "Operating Model agent guide". The second, "Starter skills", is for the AI front end and doesn't belong on that page.
 >
-> Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model agent guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
+> Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model agent guide", leave out this note and the last line, and point its links at the owner's own copies of the pages. If a setup is already in place, also check <https://prothro.site/ai/changelog.md> for architectural updates.
 
-Last reviewed: December 27, 2026
+Last reviewed: December 28, 2026
 
 Every agent reads this page at the start of work in Notion. It holds the conventions and the hard safety boundaries that apply to every agent in a workspace that uses the operating model described on [Operating Model](https://prothro.site/ai/model.md). After this page, read the workspace's home page for its map, then the department page, the procedure and the role page for the job at hand, and the workspace's own rules page, which the home page links to. Setup and audit work also uses [Operating Model setup guide](https://prothro.site/ai/setup.md).
 
@@ -27,6 +27,18 @@ Hard safety boundaries live in "What agents may never do" and the Data policy: s
 ## Owners
 
 "Owner" means the person or people for whom the workspace is run (for example, a sole proprietor, or both adults in a household). Each owner holds a position of their own (for example, Owner 1 and Owner 2 when there are two). Approvals go to the accountable position for the procedure in question. Where a rule says "the owner's email", it means the mailbox of the owner whom the procedure serves. Where owners share a decision, the workspace's own rules page names who approves. "Owner" never means the position that performs a procedure, and never an agent.
+
+## The front door and the specialists
+
+The organization runs on RACI: the right positions do the right things across every domain. Once the owner has more than one specialist, one generalist assistant holds the owner's main everyday channel and acts as the front door. The owner talks to one place. The front door knows who owns what.
+
+**Inbound.** The front door consults the owning specialists on plans and delegates execution to them. That covers domain work and structural changes, such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off. When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed and consults the position that owns operations and automation, together with the relevant domain owners, to design it. Create or change nothing until the owner says yes.
+
+**Outbound.** The contract runs in both directions. Specialists do not send raw audit notes or noisy background notifications straight to the owner. When a specialist's routine or work surfaces a recommendation, decision, or update for the owner, the specialist briefs the front door, written at level 4 of [The agency ladder](https://prothro.site/ai/agents.md#the-agency-ladder). The front door decides if, when, and how to surface it, distilled to what actually needs an answer. The owner hears what needs a decision, not a pile of background notes.
+
+**Always-loaded instructions.** Each specialist's always-loaded instructions carry a short, plain list of the outcomes it owns, drawn from its responsibilities, and the RACI and escalation contract: consult or hand off work outside its area to the position that owns it, and send owner-facing recommendations, decisions, and updates through the front door. The owned outcomes are also visible to the front door, so it can route accurately. Keeping both in the instructions that are always loaded keeps ownership and routing in view on every turn, including scheduled runs, without adding a long prompt. The full procedure still lives in the workspace. The always-loaded text is a short pointer to ownership and routing, not a copy of the procedure.
+
+A routine that runs often still reads this page and its procedure page. The always-loaded instructions keep the specialist from forgetting who owns the work, and from taking owner-facing notes straight to the owner, even when the run is scheduled and nobody is watching the chat.
 
 ## The entity model
 

@@ -4,9 +4,9 @@
 >
 > The last line of this file reads "End of onboarding.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
-> Read this page first. Run the assessment and interview here before loading the heavier reference modules. Create or change nothing until the owner says yes.
+> Read this page first. Run the assessment and interview here before loading the heavier reference modules. Create or change nothing until the owner says yes. If a setup is already in place, also check <https://prothro.site/ai/changelog.md> for architectural updates.
 
-Last reviewed: December 27, 2026
+Last reviewed: December 28, 2026
 
 This is the first conversation. It is written for the AI helping an owner, and for anyone who wants to see how that conversation should go. The job is to fit an operating system to how this household, solo business, or growing team actually runs. Do not install a template for its own sake.
 
@@ -42,6 +42,12 @@ Judge each thing by the job it does, not by its name or how tidy it is. Somethin
 Interview the owner one natural question at a time, by voice if you can and by text if not. Start with something like "Which recurring job do you most wish would just get handled?" Then follow the job: how it went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Stop when you know enough to recommend a first step.
 
 Don't ask the owner to design the structure. Propose, then ask.
+
+## Find who owns what
+
+Before any schema, introduce one plain idea. The owner's main assistant is a front door. It routes work to whoever owns it, consults that owner on the plan, and hands execution over, including structural changes such as a new database, a standing workflow, or an integration. It handles a job itself only when nobody owns it and the job is a one-off. When a specialist has a recommendation, a decision, or an update for the owner, the specialist briefs the front door, and the front door decides if, when, and how that reaches the owner. The owner hears what needs an answer, not a pile of background notes.
+
+Use the interview to find the owner's domains and who owns each one, including the front door itself. Ask, in their words, which parts of the household or business keep coming up, who already handles each one, and whether they want one main assistant as the place they talk to. If work keeps coming back with no owner, note that a new role may be needed later. Don't design that role in this first conversation unless they ask.
 
 ## Align on a starting flavor
 
