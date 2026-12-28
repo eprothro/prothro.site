@@ -4,7 +4,7 @@
 >
 > The last line of this file reads "End of onboarding.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
-> Read this page first. Run the assessment and interview here before loading the heavier reference modules. Create or change nothing until the owner says yes. If a setup is already in place, also check <https://prothro.site/ai/changelog.md> for architectural updates.
+> Read this page first. Learn the owner's situation and recommend a first step using this page before loading the heavier reference modules. Create or change nothing until the owner says yes. If a setup is already in place, also check <https://prothro.site/ai/changelog.md> for architectural updates.
 
 Last reviewed: December 28, 2026
 
@@ -30,8 +30,8 @@ If you are connected to any existing workspace or files, inspect them read-only 
 
 - **Check your access.** Say what you can reach. Many connections see only the pages or folders that were shared with them. If you can't find something, treat that as a limit of what you can see, not as proof the owner doesn't have it.
 - **Skim what is already there.** List the top-level pages, folders and lists. For the ones that matter, read the properties or columns and a few rows. You don't need to read every page.
-- **List what runs today.** Note other tools, spreadsheets, paper, saved assistants, automations and scheduled jobs. Include them in the assessment. Don't rebuild them yet.
-- **If you can't open the owner's files,** say so, and work from what they tell you, paste, or show in screenshots. You can still give the assessment, and write the first page as text for them to paste in.
+- **List what runs today.** Note other tools, spreadsheets, paper, saved assistants, automations and scheduled jobs. Take them into account when you recommend a next step. Don't rebuild them yet.
+- **If the owner already has a workspace,** connect to it now, following [Connect to the owner's Google Drive or Notion](#connect-to-the-owners-google-drive-or-notion), and inspect it read-only. If you can't connect or can only read, tell the owner that this setup needs you to read and edit their Google Drive or Notion, and help them resolve it.
 
 If you come across a serious risk, such as a password on a shared page, private information on a public page, or an assistant that can send messages or spend money without anyone's approval, report it as soon as you see it. Name the place, and never repeat the secret. Let the owner decide what to do.
 
@@ -45,7 +45,7 @@ Don't ask the owner to design the structure. Propose, then ask.
 
 ## Start with one AI
 
-Keep the first conversation on one AI and one workspace. That AI interviews the owner, helps write down how things run in Notion or Google Drive, and leaves a place any AI can later read. One AI reading that workspace is enough to start. Don't open with specialists, routing, or a front door.
+Keep the first conversation on one AI and one workspace. That AI interviews the owner, helps write down how things run in Notion or Google Drive, and leaves a place any AI can later read. One AI working with that workspace is enough to start. Don't open with specialists, routing, or a front door.
 
 If the owner later adds specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand work to the specialist that owns it. That growth path lives on the [Agent Guide](https://prothro.site/ai/agents.md). Mention it only if they ask, or once they already have more than one agent. Don't build it in this first conversation.
 
@@ -57,9 +57,9 @@ Agree on the right starting flavor for their situation. Don't push a heavier set
 | --- | --- | --- |
 | **$0 in Google Drive** | They already live in Drive, or they want a free home they can keep using as the setup grows. | Start with one plain doc for one job. Add a Sheet and linked Docs only later, once they outgrow one doc, following [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). Details: [what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0). |
 | **Notion Free, 1-page start** | They are willing to try Notion, and one job is enough to prove the idea. | One page about one job. No databases yet. |
-| **Existing workspace, team setup, or AI agent stack** | They already have Notion, Drive, agents, or automations. | Fold into what they have. Leave working tools running. Load later modules only for the gaps that matter. |
+| **Existing workspace, team setup, or AI agent stack** | They already have Notion, Drive, agents, or automations. | Fold into what they have. Leave working tools running. Load later modules only when the recommended step needs them. |
 
-If they have no Notion account yet, the first page can sit in any document they already use. See the next section for how to recommend Google Drive or Notion.
+If they have neither Google Drive nor Notion, help them create a free account for the one they choose. See the next section for how to recommend Google Drive or Notion.
 
 ## Helping the owner choose between Google Drive and Notion
 
@@ -78,35 +78,38 @@ Both Google Drive and Notion can run the whole Shared Brain. Google Drive is a c
 
 Give a clear recommendation and the reason for it, then let the owner decide. If Notion fits, say so plainly. If Google Drive fits, say that just as plainly and don't bring up paying for Notion again unless their situation changes.
 
-If you are recommending Notion, put the recommendation in the assessment you give at the end of the interview, alongside the first step, so the owner leaves knowing which tool you suggest and why.
+If you are recommending Notion, include that choice when you recommend a first step at the end of the interview, so the owner leaves knowing which tool you suggest and why.
 
 **Cost.** Separate the choice of tool from the decision to pay. The owner can try Notion on Notion Free and pay only if they need more room, want to share with other people, or need a paid feature. Notion Free is more limited once a second person joins the workspace, so a team that shares the work is the most common case for a paid plan. If they ask about cost, check the current pricing together with them, including how many people would need access. Don't quote a price from memory.
 
 **Later on.** Revisit the choice when the owner adds structure or says that keeping track of connected records has become hard. If they choose to stay in Google Drive, help them grow there with [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md).
 
-## Report in plain English
+## Connect to the owner's Google Drive or Notion
 
-Give the owner a short assessment in their words. Don't score or grade the workspace. A useful report leaves them knowing what already fits and should stay untouched, which gaps actually cause a problem they recognize, what not to build yet, and the smallest reversible first step you would take, including how to undo it. Then ask for a yes before you do it.
+This setup requires an AI that can read and edit the owner's Shared Brain. If the owner already has a workspace, connect to it during [Look, without changing anything](#look-without-changing-anything). Before you recommend Google Drive or Notion, confirm that you can read and edit the workspace you would recommend. The connection must be working before you build anything. Notion's built-in AI already works inside Notion.
+
+Check what your connection can do by looking at the tools and permissions it offers, or by asking the owner which permissions they granted. Don't create a test page or file to check access. Until the owner approves a step, only read.
+
+If you have no connection, or your connection can only read, tell the owner plainly that you need to be able to read and edit their Google Drive or Notion. Help them connect it or grant edit access. If their current AI or plan can't do both, help them choose an AI tool or plan that can, using [Choose the AI tools at the edges](https://prothro.site/ai/examples.md#choose-the-ai-tools-at-the-edges), and check current plan details with them. Wait until the connection works before you build anything. Don't offer a manual fallback in which the owner copies content between the chat and their docs.
+
+In later conversations, open the Shared Brain directly and make approved changes yourself.
+
+<a id="report-in-plain-english"></a>
+## Recommend one useful next step
+
+Once you understand the owner's situation, recommend one useful next step in a few sentences, using the owner's words. Say briefly why it would help, leave what already works alone, and choose a small step the owner can undo. Ask for a yes before you create or change anything. Don't give the owner a list of findings or score or grade their workspace.
 
 If the current setup already works, say so. "You don't need to change anything" is a good result.
 
-Here is an invented example, for a two-person landscaping company with a messy workspace and one email bot. It shows the tone and how concise the assessment can be. It is not a template to copy:
+For example, to the owner of a two-person landscaping company:
 
-> **What already fits.** Your Clients list and your task list both do their jobs, and your invoicing app is the right place for payments. I'd leave all three exactly as they are, and leave your email sorter running.
->
-> **The gaps that matter most.** First, following up on quotes lives in your head, and you told me two slipped last month. Second, nothing says what the email sorter is allowed to do, so neither of you can check it.
->
-> **What not to build yet.** A full org chart, a set of shared instructions, a team HQ, or any schedules. They become useful once two or three jobs are written down.
->
-> **The first step.** I'd add one page, "Follow up on quotes", describing how you do it today. When you ask me to, I'd read the Clients list and draft the follow-ups for you to send. Nothing you have now would change. To undo it, delete that one page.
->
-> **Shall I create that page?**
+> You told me two quotes slipped last month because you're the only one keeping track of follow-ups. I'd write down how you follow up on quotes on one page, and whenever you ask, I'd use your Clients list to draft the follow-up emails for you to send. Your Clients list and everything else you already use would stay as they are. Shall I create that page?
 
 ## One small first step
 
 Start with the smallest reversible step that fits what the owner actually wants. Often that is one page for one job. If they ask for a minimal starter hierarchy, such as an HQ page plus a few area pages, that can be the first step instead. Don't add databases or other heavy structure unless it earns its keep and the owner wants it.
 
-A good first job comes around often, bothers the owner, is easy to check, and can end in a draft or a list. It uses only tools you can already reach. Don't start with a job that moves money, sends messages on its own, or would do real harm if it went wrong.
+A good first job comes around often, bothers the owner, is easy to check, and can end in a recommendation, a draft message, or a list. It uses only tools you can already reach. Don't start with a job that moves money, sends messages on its own, or would do real harm if it went wrong.
 
 When a single page is the step, a simple outline like this is often enough:
 
@@ -118,7 +121,7 @@ When a single page is the step, a simple outline like this is often enough:
 - Done by: [a person, or the AI assistant reporting to a named person]
 - Starts when: [on request, at first]
 - Uses: [the lists, pages and tools it needs, with links]
-- What the AI may do: [nothing yet, or prepare drafts for approval]
+- What the AI may do: [nothing yet, or make recommendations and wait for approval]
 - Last reviewed: [date]
 
 ## Steps
@@ -136,31 +139,9 @@ A yes covers what you listed, and nothing else. Add beside what they already hav
 
 Then do the job once with the owner watching. When they tell you what was off, update the page yourself, and use it for real a few times. Stopping is fine, because each step is useful by itself.
 
-## Day 2 without a connector
-
-This loop is for a plain ChatGPT, Claude, or Grok user with no live Notion or Google Drive connector. The Shared Brain still works. The owner carries the doc in and out. You do not ask them to re-explain how things run.
-
-If you can already read and edit Notion or Drive, update the pages yourself. Use this loop when you cannot open the owner's files. If you can read their Google Drive files but cannot write to them, read the files yourself and give the owner the exact update to apply, as described in [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md).
-
-### Start Day 2 in a new chat
-
-1. The owner opens a fresh chat.
-2. They paste the doc, attach an export, or share a link you can open. If you cannot open a link, ask them to paste or attach the text. Do not invent missing sections. If the Shared Brain spans several files, ask for the home Doc and the files the job uses.
-3. They add a dead-simple starting line, then the job. A useful line is: `Read this Shared Brain and pick up where we left off. Don't ask me to re-explain how things run.`
-4. Read the pasted or attached Shared Brain first. Follow what is written. Ask only for what the doc does not already say.
-
-### Close the session
-
-1. Before the chat ends, give the owner the updated section, or a copy-paste update, to drop back into their doc.
-2. A useful close is: `Give me the updated section to paste back into my doc, so the Shared Brain stays current.`
-3. Write the update as the current state of that section, not as a chat recap. Keep secrets out of the doc.
-4. Tell the owner where to paste it. The Shared Brain stays current for the next chat, and for any other AI they point at it.
-
-If the owner forgets to paste the update back, the next chat is working from a stale doc. Ask them to paste the latest version before you continue.
-
 ## Wait for an explicit yes
 
-Create or change nothing until the owner says yes to that step, and then do only what was approved. After the assessment, load another module only when their flavor and stage actually need it:
+Create or change nothing until the owner says yes to that step, and then do only what was approved. After the owner approves the recommended step, load another module only when their flavor and stage actually need it:
 
 - [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) when the owner's Shared Brain is in Google Drive and they are ready to grow past one doc.
 - [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) when they want task, project, or meeting management, or to lay out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos.
