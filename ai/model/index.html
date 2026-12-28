@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-16">
-<script src="/ai/ui.js?v=20261228-14" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-17">
+<script src="/ai/ui.js?v=20261228-15" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -69,10 +69,13 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><a href="#three-questions">Three questions every job answers</a></li>
 <li><a href="#what-goes-in-the-brain">What goes in the brain</a></li>
 <li><a href="#meetings-and-transcripts">Meetings and transcripts</a></li>
-<li><a href="#how-your-ai-organizes-it">How your AI organizes it</a></li>
+<li><a href="#how-your-ai-organizes-it">How your AI organizes it</a>
+<ul class="toc-optional-subs">
 <li><a href="#how-the-workspace-is-organized">How the workspace is organized</a></li>
 <li><a href="#project-based-businesses">Project-based businesses</a></li>
 <li><a href="#adapting-this-to-a-household">Adapting this to a household</a></li>
+</ul>
+</li>
 </ul>
 </nav>
 </details>
@@ -134,11 +137,15 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <h2 id="what-goes-in-the-brain">What goes in the brain</h2>
 <p>Your AI can make calls the way you would once it knows what only you know: which mechanic you trust, how you like a bill handled, or which contractor is worth a higher price. Write that judgment next to the facts, along with your preferences, history, and reasons. Judgment about a person or company is confidential and is never quoted to the party it describes.</p>
 <h2 id="meetings-and-transcripts">Meetings and transcripts</h2>
-<p>What did the client say about pricing back in May? How has this topic progressed across all our meetings?</p>
+<p class="meeting-ask">What did the client say about pricing back in May?</p>
+<p class="meeting-ask">How has this topic progressed across all our meetings?</p>
 <p>Meeting notes and transcripts are saved in the Shared Brain, and your AI can search them and prepare follow-ups for you to approve.</p>
 <p>Tell participants before you record, since recording laws differ by place.</p>
-<p class="optional-kicker">Optional reading</p>
+<details class="optional-fold">
+<summary>
+<span class="optional-kicker">Optional reading</span>
 <h2 id="how-your-ai-organizes-it">How your AI organizes it</h2>
+</summary>
 <p>You’ll rarely need this section. Your AI works with it. A position is a seat, a role is its duties, a responsibility is an outcome, a procedure is the steps, and a trigger is what starts them.</p>
 <div id="three-big-ideas">
 <p>The Shared Brain is the durable record of who does what, how, when, and the facts the work depends on, so you can switch tools without losing that knowledge.</p>
@@ -190,6 +197,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><strong>Lighter words.</strong> Say “area” for department and “duties” for role if that reads better at home.</li>
 <li><strong>Privacy.</strong> Share pages with children’s information only with the people and AIs that need them. A second adult can work straight from the pages.</li>
 </ul>
+</details>
 <p class="handoff">When plain pages stop being enough, <a href="/ai/tasks/">Tasks</a> shows how projects, tasks and meetings connect.</p>
 </article>
 </div>

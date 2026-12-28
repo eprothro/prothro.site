@@ -148,6 +148,65 @@
     else desktop.addListener(syncToc);
   }
 
+  var optionalFolds = document.querySelectorAll("details.optional-fold");
+
+  function optionalFoldFor(node) {
+    while (node && node !== document.body) {
+      if (node.matches && node.matches("details.optional-fold")) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+
+  function hashId() {
+    var raw = (location.hash || "").replace(/^#/, "");
+    if (!raw) return "";
+    try {
+      return decodeURIComponent(raw);
+    } catch (error) {
+      return raw;
+    }
+  }
+
+  function openOptionalFoldForHash() {
+    var id = hashId();
+    if (!id) return;
+    var target = document.getElementById(id);
+    if (!target) return;
+    var fold = optionalFoldFor(target);
+    if (!fold && target.matches && target.matches("details.optional-fold")) fold = target;
+    if (!fold) return;
+    fold.open = true;
+    requestAnimationFrame(function () {
+      target.scrollIntoView();
+    });
+  }
+
+  if (optionalFolds.length) {
+    openOptionalFoldForHash();
+    window.addEventListener("hashchange", openOptionalFoldForHash);
+    window.addEventListener("beforeprint", function () {
+      optionalFolds.forEach(function (fold) {
+        fold.open = true;
+      });
+    });
+    document.addEventListener("click", function (event) {
+      var link = event.target.closest && event.target.closest('a[href^="#"]');
+      if (!link) return;
+      var id = (link.getAttribute("href") || "").replace(/^#/, "");
+      try {
+        id = decodeURIComponent(id);
+      } catch (error) {}
+      var target = id ? document.getElementById(id) : null;
+      var fold = target ? optionalFoldFor(target) : null;
+      if (!fold) return;
+      fold.open = true;
+      requestAnimationFrame(function () {
+        target.scrollIntoView();
+      });
+    });
+  }
+
   var folds = document.querySelectorAll("details.sample-fold");
   if (!folds.length) return;
 
