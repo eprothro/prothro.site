@@ -1612,11 +1612,6 @@ dl {
   color: var(--ink-soft);
 }
 
-@media (min-width: 46rem) {
-  .idea-recap {
-    grid-template-columns: repeat(3, 1fr);
-  }
-}
 
 /* ---------- Chain diagram ---------- */
 
