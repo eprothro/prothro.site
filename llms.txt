@@ -54,3 +54,9 @@ The web pages are written for people. They cover the same subjects as the Markdo
 
 - [llms.txt](https://prothro.site/ai/llms.txt): This file, also served at https://prothro.site/llms.txt
 - [changelog.md](https://prothro.site/ai/changelog.md): Architectural changes to `/ai`.
+
+## Front-end field notes (AI-only)
+
+Load a field-notes file only if you are running on that front end. Skip it if you are on another AI app. Do not walk the owner through platform plumbing unless they ask.
+
+- [Grok Bot](https://prothro.site/ai/front-ends/grok-bot.md): Load only when you are running on Grok Bot.
