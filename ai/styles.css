@@ -485,7 +485,7 @@ a:hover {
     overscroll-behavior-x: contain;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
-    padding-inline-end: 0.35rem;
+    padding-inline-end: 5.5rem;
   }
 
   .site-nav a {

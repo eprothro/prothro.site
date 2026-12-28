@@ -81,22 +81,52 @@
 
   var nav = document.querySelector(".site-nav");
 
+  function lastNavItem() {
+    return nav ? nav.querySelector("a:last-child") : null;
+  }
+
   function updateNavFade() {
     if (!nav) return;
     var overflow = nav.scrollWidth - nav.clientWidth > 2;
-    var atEnd = nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 2;
+    var last = lastNavItem();
+    var atEnd = !last || last.getBoundingClientRect().right <= nav.getBoundingClientRect().right + 1;
     nav.classList.toggle("has-overflow", overflow);
     nav.classList.toggle("is-end", !overflow || atEnd);
   }
 
-  if (nav) {
+  function centerCurrentPill() {
+    if (!nav) return;
     var current = nav.querySelector('[aria-current="page"]');
-    if (current) {
-      current.scrollIntoView({ inline: "nearest", block: "nearest" });
+    if (!current) return;
+    if (nav.scrollWidth - nav.clientWidth <= 2) return;
+    var maxScroll = nav.scrollWidth - nav.clientWidth;
+    var last = lastNavItem();
+    if (current === last) {
+      var navRight = nav.getBoundingClientRect().right;
+      var pillRight = current.getBoundingClientRect().right;
+      nav.scrollLeft = Math.max(0, Math.min(maxScroll, nav.scrollLeft + (pillRight - navRight) + 4));
+      return;
     }
+    nav.scrollLeft = Math.max(
+      0,
+      Math.min(maxScroll, current.offsetLeft + current.offsetWidth / 2 - nav.clientWidth / 2)
+    );
+  }
+
+  if (nav) {
+    centerCurrentPill();
     updateNavFade();
     nav.addEventListener("scroll", updateNavFade, { passive: true });
-    window.addEventListener("resize", updateNavFade);
+    window.addEventListener("resize", function () {
+      centerCurrentPill();
+      updateNavFade();
+    });
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () {
+        centerCurrentPill();
+        updateNavFade();
+      });
+    }
   }
 
   var shells = document.querySelectorAll("details.toc-shell");
