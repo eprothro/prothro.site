@@ -42,7 +42,7 @@ Recommended prompt for the owner to give you:
 The web pages are written for people. They cover the same subjects as the Markdown files, in language written for a person.
 
 - [Overview](https://prothro.site/ai/): Landing page
-- [Onboarding](https://prothro.site/ai/onboarding/): Human guide for onboarding.md
+- [Get Started](https://prothro.site/ai/onboarding/): Human guide for onboarding.md
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks/): Human guide for tasks.md
 - [How It Works](https://prothro.site/ai/model/): Human guide for model.md
 - [Schemas & Setup Guide](https://prothro.site/ai/setup/): Human guide for setup.md
