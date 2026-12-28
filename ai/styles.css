@@ -3281,3 +3281,10 @@ details pre {
     min-width: 0;
   }
 }
+
+.page-head .hero-action {
+  max-width: 36em;
+  margin-top: 1.25rem;
+  padding: 0;
+  border: 0;
+}
