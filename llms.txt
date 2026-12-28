@@ -12,11 +12,11 @@ Align with them on the right starting flavor for their situation (for example, $
 
 Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. This is the Shared Brain: one portable, structured workspace, in Notion or Google Drive, that any AI can read and operate. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents. One AI reading that workspace is enough to start.
 
-If the owner later grows into multiple cooperating agents, the multi-agent scaling layer lives on the Agent Guide: front-door RACI routing, generalist-to-specialist delegation, the two-tier outbound comms model, always-loaded specialist ownership, and the weekly anti-entropy audit. A single AI reading one workspace does not need that layer.
+If the owner later grows into multiple cooperating agents, the multi-agent scaling layer lives on the Agent Guide: front-door RACI routing, generalist-to-specialist delegation, the two-tier outbound comms model, always-loaded specialist ownership, and the Operations / Automation role. That role owns keeping the operating system healthy and current. The weekly anti-entropy audit is one of its procedures. A single AI reading one workspace does not need that layer; when it runs the audit procedure, it simply wears that role.
 
 Read onboarding first: <https://prothro.site/ai/onboarding.md>. Pull a deeper module only when their flavor and stage actually need it. If your reader cuts a file short or skips the middle, fetch the missing part. Detail files end with a line that reads "End of [name].md." The web pages hold the same text, so you don't need to read those too. If you can't open a file, tell the owner which one. Don't fill the gap from memory.
 
-If this setup is already in place, the weekly anti-entropy audit reads <https://prothro.site/ai/changelog.md> during its periodic check. It evaluates any new architectural recommendations against the owner's actual setup, automatically applies high-confidence, low-risk improvements within the owner's autonomy rules, and escalates lower-confidence or consequential questions through the front door in plain language.
+If this setup is already in place, the Operations / Automation role keeps the operating system healthy and current. Its weekly anti-entropy audit procedure reads <https://prothro.site/ai/changelog.md> during its periodic check. It evaluates any new architectural recommendations against the owner's actual setup, automatically applies high-confidence, low-risk improvements within the owner's autonomy rules, and escalates lower-confidence or consequential questions through the front door in plain language. In a multi-agent front end, a dedicated specialist can staff that role. In a single-AI setup, the one AI wears that role when it runs the procedure.
 
 Recommended prompt for the owner to give you:
 
@@ -27,11 +27,11 @@ Recommended prompt for the owner to give you:
 - [Onboarding](https://prothro.site/ai/onboarding.md) — **Start here (read first):** Shared Brain mental model, start with one AI, tool-agnostic flavors ($0 Google Drive, Notion Free, existing workspace), interview guide, and one-small-step guardrails. Multi-agent routing is only a later growth path.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md) — **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md) — **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing agent operating rules. This is also the multi-agent scaling layer: front-door RACI routing, specialist delegation, two-tier outbound comms, always-loaded ownership, and the weekly anti-entropy audit. A single AI reading one workspace does not need that layer.
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing agent operating rules. This is also the multi-agent scaling layer: front-door RACI routing, specialist delegation, two-tier outbound comms, always-loaded ownership, and the Operations / Automation role. The weekly anti-entropy audit is one procedure of that role. A single AI reading one workspace does not need that layer.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md) — **Load when** building or auditing the full Notion database schemas and relations.
 - [Samples & Best Practices](https://prothro.site/ai/examples.md) — **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details.
 - [Overview](https://prothro.site/ai/index.md) — Landing page overview, anchored on the Shared Brain and the starting prompt.
-- [Changelog](https://prothro.site/ai/changelog.md) — **Check for architectural updates:** the weekly audit reads this file, applies high-confidence low-risk improvements within the owner's autonomy rules, and escalates consequential questions through the front door.
+- [Changelog](https://prothro.site/ai/changelog.md) — **Check for architectural updates:** the Operations / Automation role's weekly audit procedure reads this file, applies high-confidence low-risk improvements within the owner's autonomy rules, and escalates consequential questions through the front door.
 
 ## Web pages (the same documents, laid out for people)
 
@@ -46,4 +46,4 @@ Recommended prompt for the owner to give you:
 ## Manifest
 
 - [llms.txt](https://prothro.site/ai/llms.txt): This file, also served at https://prothro.site/llms.txt
-- [changelog.md](https://prothro.site/ai/changelog.md): Architectural changes to `/ai`. The weekly audit reads this file, applies low-risk improvements, and escalates consequential ones through the front door.
+- [changelog.md](https://prothro.site/ai/changelog.md): Architectural changes to `/ai`. The Operations / Automation role's weekly audit procedure reads this file, applies low-risk improvements, and escalates consequential ones through the front door.
