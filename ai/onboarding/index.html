@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-1">
-<script src="/ai/ui.js?v=20261227-3" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-3">
+<script src="/ai/ui.js?v=20261228-3" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -37,6 +37,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <a href="/ai/setup/">Setup</a>
       <a href="/ai/agents/">Agents</a>
       <a href="/ai/examples/">Samples</a>
+      <a href="/ai/updates/">Updates</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
       <svg class="theme-icon theme-icon-moon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
@@ -54,8 +55,9 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <header class="page-head">
   <div class="wrap">
     <h1>Onboarding</h1>
-    <p class="deck">The first conversation: the AI interviews the owner, looks without changing anything, and agrees on one small first step.</p>
+    <p class="deck">The first conversation: your AI interviews you, looks without changing anything, and agrees on one small first step.</p>
     <p class="meta"><span>Last reviewed: December 28, 2026</span><span>Read this first</span></p>
+    <p class="spec-link">For your AI: <a href="/ai/onboarding.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
 </header>
 <div class="wrap layout">
@@ -64,7 +66,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <nav class="toc" aria-label="On this page">
 <h2>On this page</h2>
 <ul>
-<li><a href="#learn-what-they-run">Learn what they run</a></li>
+<li><a href="#learn-what-they-run">Learn what you run</a></li>
 <li><a href="#look-without-changing-anything">Look, without changing anything</a></li>
 <li><a href="#interview-one-question-at-a-time">Interview, one question at a time</a></li>
 <li><a href="#start-with-one-ai">Start with one AI</a></li>
@@ -76,35 +78,35 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </nav>
 </details>
 <article class="prose">
-<p>This is the first conversation. It is written for the AI helping an owner, and for anyone who wants to see how that conversation should go. The job is to fit an operating system to how this household, solo business, or growing team actually runs. Do not install a template for its own sake.</p>
-<p>You set this up and keep it current for the owner. Interview them by voice or text, ask for access or tools only as you need them, build the first piece once they say yes, and update the pages yourself when they tell you what was off. The pages stay plain and editable in their own workspace, so they can always read or edit them too.</p>
-<p>Think like a pragmatic consultant. Learn the work, look at what already exists, ask one natural question at a time, then recommend the smallest high-value, reversible step that fits what they actually want. Wait for an explicit yes before you create or change anything.</p>
-<h2 id="learn-what-they-run">Learn what they run</h2>
-<p>Start by learning:</p>
+<p>This is the first conversation. Your AI fits a Shared Brain to how your household, solo business, or growing team actually runs. It does not install a template for its own sake.</p>
+<p>Your AI sets this up and keeps it current. It interviews you by voice or text, asks for access or tools only as it needs them, builds the first piece once you say yes, and updates the pages itself when you tell it what was off. The pages stay plain and editable in your own workspace, so you can always read or edit them too.</p>
+<p>A good first conversation learns the work, looks at what already exists, asks one natural question at a time, then recommends the smallest high-value, reversible step that fits what you actually want. Nothing is created or changed until you say yes.</p>
+<h2 id="learn-what-they-run">Learn what you run</h2>
+<p>Your AI starts by learning:</p>
 <ul>
-<li>What the owner runs: a household, a solo business, or a growing team.</li>
-<li>What tools and AI apps they already use.</li>
-<li>Where they keep re-explaining themselves, dropping balls, or hunting for a decision that was never written down.</li>
+<li>What you run: a household, a solo business, or a growing team.</li>
+<li>What tools and AI apps you already use.</li>
+<li>Where you keep re-explaining yourself, dropping balls, or hunting for a decision that was never written down.</li>
 </ul>
-<p>Use the owner's own words. Skip the model's terms until a later module actually needs them.</p>
+<p>It uses your own words. The model's terms can wait until they actually help.</p>
 <h2 id="look-without-changing-anything">Look, without changing anything</h2>
-<p>If you are connected to any existing workspace or files, inspect them read-only first. Ask for access or a tool only when you need it for the next step. Until the owner approves a first step, only read. Create, edit, rename, move and tag nothing, and don't make a test page to check your access.</p>
+<p>If your AI can already see a workspace or files, it looks first, read-only. It asks for access or a tool only when the next step needs it. Until you approve a first step, it only reads. It creates, edits, renames, moves and tags nothing, and it does not make a test page to check access.</p>
 <ul>
-<li><strong>Check your access.</strong> Say what you can reach. Many connections see only the pages or folders that were shared with them. If you can't find something, treat that as a limit of what you can see, not as proof the owner doesn't have it.</li>
-<li><strong>Skim what is already there.</strong> List the top-level pages, folders and lists. For the ones that matter, read the properties or columns and a few rows. You don't need to read every page.</li>
-<li><strong>List what runs today.</strong> Note other tools, spreadsheets, paper, saved assistants, automations and scheduled jobs. Include them in the assessment. Don't rebuild them yet.</li>
-<li><strong>If you can't open the owner's files,</strong> say so, and work from what they tell you, paste, or show in screenshots. You can still give the assessment, and write the first page as text for them to paste in.</li>
+<li><strong>What it can reach.</strong> Many connections see only the pages or folders that were shared with them. If something is missing, that is a limit of what the AI can see, not proof you don't have it.</li>
+<li><strong>What is already there.</strong> It skims the top-level pages, folders and lists, then reads the ones that matter. It does not need to read every page.</li>
+<li><strong>What runs today.</strong> Other tools, spreadsheets, paper, saved assistants, automations and scheduled jobs belong in the assessment. They are not rebuilt yet.</li>
+<li><strong>If it cannot open your files,</strong> it says so and works from what you tell it, paste, or show in screenshots. It can still give the assessment, and write the first page as text for you to paste in.</li>
 </ul>
-<p>If you come across a serious risk, such as a password on a shared page, private information on a public page, or an assistant that can send messages or spend money without anyone's approval, report it as soon as you see it. Name the place, and never repeat the secret. Let the owner decide what to do.</p>
-<p>Judge each thing by the job it does, not by its name or how tidy it is. Something with a different name that already does its job fits. Keep a working to-do list, a client list, a checklist, or a calendar that is already the record. Don't create a second copy. A difference from the playbook is a gap only if it causes a problem the owner recognizes: work gets forgotten, the same thing has to be explained again, only one person knows how something is done, nobody is sure who approves, or an assistant acts without clear limits. A missing database is not a gap by itself.</p>
+<p>If it comes across a serious risk, such as a password on a shared page, private information on a public page, or an assistant that can send messages or spend money without anyone's approval, it reports that as soon as it sees it. It names the place and never repeats the secret. You decide what to do.</p>
+<p>Each thing is judged by the job it does, not by its name or how tidy it is. Something with a different name that already does its job fits. A working to-do list, a client list, a checklist, or a calendar that is already the record stays. A second copy is not created. A difference from the playbook is a gap only if it causes a problem you recognize: work gets forgotten, the same thing has to be explained again, only one person knows how something is done, nobody is sure who approves, or an assistant acts without clear limits. A missing database is not a gap by itself.</p>
 <h2 id="interview-one-question-at-a-time">Interview, one question at a time</h2>
-<p>Interview the owner one natural question at a time, by voice if you can and by text if not. Start with something like "Which recurring job do you most wish would just get handled?" Then follow the job: how it went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Stop when you know enough to recommend a first step.</p>
-<p>Don't ask the owner to design the structure. Propose, then ask.</p>
+<p>Your AI interviews you one natural question at a time, by voice if it can and by text if not. A useful first question is something like "Which recurring job do you most wish would just get handled?" Then it follows the job: how it went last time, who is involved, where its facts live, what goes wrong, and what must never happen without your approval. It skips anything it has already seen, and stops when it knows enough to recommend a first step.</p>
+<p>You are not asked to design the structure. Your AI proposes, then asks.</p>
 <h2 id="start-with-one-ai">Start with one AI</h2>
-<p>Keep the first conversation on one AI and one workspace. That AI interviews the owner, helps write down how things run in Notion or Google Drive, and leaves a place any AI can later read. One AI reading that workspace is enough to start. Don't open with specialists, routing, or a front door.</p>
-<p>If the owner later adds specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand work to the specialist that owns it. That growth path lives on the <a href="/ai/agents/">Agent Guide</a>. Mention it only if they ask, or once they already have more than one agent. Don't build it in this first conversation.</p>
+<p>Keep the first conversation on one AI and one workspace. That AI interviews you, helps write down how things run in Notion or Google Drive, and leaves a Shared Brain any AI can later read. One AI reading that workspace is enough to start. The first conversation does not open with specialists, routing, or a front door.</p>
+<p>If you later add specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand work to the specialist that owns it. That growth path lives on the <a href="/ai/agents/">Agents</a> page. It is a later step, not part of this first conversation.</p>
 <h2 id="align-on-a-starting-flavor">Align on a starting flavor</h2>
-<p>Agree on the right starting flavor for their situation. Don't push a heavier setup than the work needs.</p>
+<p>Agree on the right starting flavor for your situation. A heavier setup than the work needs is not the goal.</p>
 <div aria-label="Table: Align on a starting flavor" class="table-wrap cols-3" role="region" tabindex="0"><table>
 <thead>
 <tr>
@@ -116,24 +118,24 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <tbody>
 <tr>
 <td><strong>$0 in Google Drive</strong></td>
-<td>They want to try this with plain docs and folders, or they already live in Drive.</td>
-<td>Start with one plain doc for one job. Add organized folders and Sheets only later, once they outgrow one doc. Migrate later only if it is worth it. Details: <a href="/ai/examples/#what-it-costs-and-how-to-start-for-0">what it costs and how to start for $0</a>.</td>
+<td>You want to try this with plain docs and folders, or you already live in Drive.</td>
+<td>Start with one plain doc for one job. Add organized folders and Sheets only later, once you outgrow one doc. Migrate later only if it is worth it. Details: <a href="/ai/examples/#what-it-costs-and-how-to-start-for-0">what it costs and how to start for $0</a>.</td>
 </tr>
 <tr>
 <td><strong>Notion Free, 1-page start</strong></td>
-<td>They are willing to try Notion, and one job is enough to prove the idea.</td>
+<td>You are willing to try Notion, and one job is enough to prove the idea.</td>
 <td>One page about one job. No databases yet.</td>
 </tr>
 <tr>
 <td><strong>Existing workspace, team setup, or AI agent stack</strong></td>
-<td>They already have Notion, Drive, agents, or automations.</td>
-<td>Fold into what they have. Leave working tools running. Load later modules only for the gaps that matter.</td>
+<td>You already have Notion, Drive, agents, or automations.</td>
+<td>Fold into what you have. Leave working tools running. Add later structure only for the gaps that matter.</td>
 </tr>
 </tbody>
 </table></div>
-<p>If they have no Notion account yet, the first page can sit in any document they already use.</p>
+<p>If you have no Notion account yet, the first page can sit in any document you already use.</p>
 <h2 id="report-in-plain-english">Report in plain English</h2>
-<p>Give the owner a short assessment in their words. Don't score or grade the workspace. A useful report leaves them knowing what already fits and should stay untouched, which gaps actually cause a problem they recognize, what not to build yet, and the smallest reversible first step you would take, including how to undo it. Then ask for a yes before you do it.</p>
+<p>Your AI gives you a short assessment in your words. It does not score or grade the workspace. A useful report leaves you knowing what already fits and should stay untouched, which gaps actually cause a problem you recognize, what not to build yet, and the smallest reversible first step, including how to undo it. Then it asks for a yes before doing it.</p>
 <p>If the current setup already works, say so. "You don't need to change anything" is a good result.</p>
 <p>Here is an invented example, for a two-person landscaping company with a messy workspace and one email bot. It shows the tone and how concise the assessment can be. It is not a template to copy:</p>
 <blockquote>
@@ -144,8 +146,8 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <p><strong>Shall I create that page?</strong></p>
 </blockquote>
 <h2 id="one-small-first-step">One small first step</h2>
-<p>Start with the smallest reversible step that fits what the owner actually wants. Often that is one page for one job. If they ask for a minimal starter hierarchy, such as an HQ page plus a few area pages, that can be the first step instead. Don't add databases or other heavy structure unless it earns its keep and the owner wants it.</p>
-<p>A good first job comes around often, bothers the owner, is easy to check, and can end in a draft or a list. It uses only tools you can already reach. Don't start with a job that moves money, sends messages on its own, or would do real harm if it went wrong.</p>
+<p>Start with the smallest reversible step that fits what you actually want. Often that is one page for one job. If you ask for a minimal starter hierarchy, such as an HQ page plus a few area pages, that can be the first step instead. Databases and other heavy structure wait until they earn their keep and you want them.</p>
+<p>A good first job comes around often, bothers you, is easy to check, and can end in a draft or a list. It uses only tools the AI can already reach. It does not start with a job that moves money, sends messages on its own, or would do real harm if it went wrong.</p>
 <p>When a single page is the step, a simple outline like this is often enough:</p>
 <pre><code class="language-markdown"># [Name of the job]
 
@@ -166,17 +168,10 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 - [What must never happen, and what always needs approval]
 </code></pre>
 <p>Write that page at the right altitude: concrete on the desired outcome, the persona, tone and approach, the mental model, the hard guardrails, and what done looks like. A pile of micro-rules is harder to follow and harder to keep current. See <a href="/ai/examples/#write-procedures-and-guidance-at-the-right-altitude">Write procedures and guidance at the right altitude</a>.</p>
-<p>A yes covers what you listed, and nothing else. Add beside what they already have. Don't rename, move, merge, or overwrite anything unless they said yes to that exact change. When you finish, say what you made and how to undo it.</p>
-<p>Then do the job once with the owner watching. When they tell you what was off, update the page yourself, and use it for real a few times. Stopping is fine, because each step is useful by itself.</p>
+<p>A yes covers what was listed, and nothing else. New pages sit beside what you already have. Nothing is renamed, moved, merged, or overwritten unless you said yes to that exact change. When the step is done, your AI says what it made and how to undo it.</p>
+<p>Then the job is done once with you watching. When you tell your AI what was off, it updates the page itself, and you use it for real a few times. Stopping is fine, because each step is useful by itself.</p>
 <h2 id="wait-for-an-explicit-yes">Wait for an explicit yes</h2>
-<p>Create or change nothing until the owner says yes to that step, and then do only what was approved. After the assessment, load another module only when their flavor and stage actually need it:</p>
-<ul>
-<li><a href="/ai/tasks/">Projects, tasks and meetings</a> when they want task, project, or meeting management, or to lay out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos.</li>
-<li><a href="/ai/model/">Operating model</a> when you are designing roles, responsibilities, procedures, triggers, and accountability, or how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.</li>
-<li><a href="/ai/agents/">Agent guide</a> when you are connecting AI agents or setting standing agent rules.</li>
-<li><a href="/ai/setup/">Setup guide</a> when you are building or auditing the full Notion database schemas and relations.</li>
-<li><a href="/ai/examples/">Samples and best practices</a> for worked examples, the voice-interview pattern, anti-entropy practices, or $0 starter details.</li>
-</ul>
+<p>Nothing is created or changed until you say yes to that step, and then only what you approved. After the assessment, the later pages are there when the work actually needs them: <a href="/ai/tasks/">projects, tasks and meetings</a>, <a href="/ai/model/">how the model works</a>, <a href="/ai/setup/">setup</a>, <a href="/ai/agents/">agents</a>, and <a href="/ai/examples/">samples</a>.</p>
 </article>
 </div>
 <div class="wrap">
@@ -186,16 +181,8 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <footer class="site-foot">
   <div class="wrap">
     <h2>For AI assistants</h2>
-    <p class="page-raw"><a href="/ai/onboarding.md">Raw Markdown (.md)</a> <a href="/ai/changelog.md">Changelog</a></p>
-    <p>These plain Markdown files hold the complete instructions. Read <a href="/ai/onboarding/">Onboarding</a> first, then load other modules only when the owner's flavor and stage need them. Create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
+    <p>The Markdown files, <a href="/ai/llms.txt">/ai/llms.txt</a>, and <a href="/ai/changelog.md">/ai/changelog.md</a> are the full spec. These pages are the human guide.</p>
     <ul>
-      <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
-      <li><a href="/ai/onboarding.md">https://prothro.site/ai/onboarding.md</a></li>
-      <li><a href="/ai/tasks.md">https://prothro.site/ai/tasks.md</a></li>
-      <li><a href="/ai/model.md">https://prothro.site/ai/model.md</a></li>
-      <li><a href="/ai/setup.md">https://prothro.site/ai/setup.md</a></li>
-      <li><a href="/ai/agents.md">https://prothro.site/ai/agents.md</a></li>
-      <li><a href="/ai/examples.md">https://prothro.site/ai/examples.md</a></li>
       <li><a href="/ai/llms.txt">https://prothro.site/ai/llms.txt</a></li>
       <li><a href="/ai/changelog.md">https://prothro.site/ai/changelog.md</a></li>
     </ul>

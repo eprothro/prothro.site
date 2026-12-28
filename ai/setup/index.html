@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Schemas &amp; Setup Guide · prothro.site/ai</title>
-<meta name="description" content="Written for your AI: an adaptable Notion schema blueprint for the operating model.">
+<title>Setup · prothro.site/ai</title>
+<meta name="description" content="How a first page grows into a working Shared Brain: positions, outcomes, steps, and what starts the work.">
 <link rel="canonical" href="https://prothro.site/ai/setup/">
 <link rel="alternate" type="text/markdown" href="https://prothro.site/ai/setup.md" title="Raw Markdown">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Schemas &amp; Setup Guide · prothro.site/ai">
-<meta property="og:description" content="Written for your AI: an adaptable Notion schema blueprint for the operating model.">
+<meta property="og:title" content="Setup · prothro.site/ai">
+<meta property="og:description" content="How a first page grows into a working Shared Brain: positions, outcomes, steps, and what starts the work.">
 <meta property="og:url" content="https://prothro.site/ai/setup/">
 <meta name="theme-color" content="#f8f4ec" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#14110e" media="(prefers-color-scheme: dark)">
@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-1">
-<script src="/ai/ui.js?v=20261227-3" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-3">
+<script src="/ai/ui.js?v=20261228-3" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -37,6 +37,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <a href="/ai/setup/" aria-current="page">Setup</a>
       <a href="/ai/agents/">Agents</a>
       <a href="/ai/examples/">Samples</a>
+      <a href="/ai/updates/">Updates</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
       <svg class="theme-icon theme-icon-moon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
@@ -53,556 +54,115 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <main id="content">
 <header class="page-head">
   <div class="wrap">
-    <h1>Schemas &amp; Setup Guide</h1>
-    <p class="deck">Written for your AI: an adaptable Notion schema blueprint, after onboarding has agreed on a first step.</p>
-    <p class="meta"><span>Last reviewed: December 26, 2026</span><span>Page title in Notion: “Operating Model setup guide”</span></p>
+    <h1>Setup</h1>
+    <p class="deck">How a first page grows into a working Shared Brain: real positions, outcomes, steps, and what starts the work.</p>
+    <p class="meta"><span>Last reviewed: December 28, 2026</span></p>
+    <p class="spec-link">For your AI: <a href="/ai/setup.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
 </header>
 <div class="wrap layout">
 <details class="toc-shell" open>
 <summary>On this page</summary>
-<nav class="toc short" aria-label="On this page">
+<nav class="toc" aria-label="On this page">
 <h2>On this page</h2>
 <ul>
-<li><a href="#before-you-build">Before you build</a></li>
-<li><a href="#move-from-one-page-to-one-chain">Move from one page to one chain</a></li>
-<li><a href="#notion-details-that-cause-trouble">Notion details that cause trouble</a></li>
-<li><a href="#the-concepts">The concepts</a>
-</li>
-<li><a href="#positions-agents-and-accountability">Positions, agents and accountability</a>
-</li>
-<li><a href="#the-databases">The databases</a>
-<ul>
-<li><a href="#starting-schemas">Starting schemas</a></li>
-<li><a href="#meetings">Meetings</a></li>
-<li><a href="#capturing-and-processing-meetings">Capturing and processing meetings</a></li>
-<li><a href="#the-calendar">The calendar</a></li>
-</ul></li>
-<li><a href="#design-rules">Design rules</a>
-</li>
-<li><a href="#setting-up-the-model">Setting up the model</a>
-<ul>
-<li><a href="#guardrails">Guardrails</a></li>
-<li><a href="#before-you-start-phase-a">Before you start Phase A</a></li>
-<li><a href="#phase-a-document-how-things-work-today">Phase A: document how things work today</a></li>
-<li><a href="#phase-b-bring-in-one-or-two-agent-steps">Phase B: bring in one or two agent steps</a></li>
-</ul></li>
-<li><a href="#worked-example-a-subcontractor-insurance-check">Worked example: a subcontractor insurance check</a>
-</li>
+<li><a href="#after-onboarding">After onboarding</a></li>
+<li><a href="#from-one-page-to-one-chain">From one page to one chain</a></li>
+<li><a href="#the-pieces">The pieces</a></li>
+<li><a href="#positions-and-accountability">Positions and accountability</a></li>
+<li><a href="#what-lives-where">What lives where</a></li>
+<li><a href="#document-today-then-hand-off-a-step">Document today, then hand off a step</a></li>
+<li><a href="#a-worked-chain">A worked chain</a></li>
 </ul>
 </nav>
 </details>
 <article class="prose">
-<p>This page is an adaptable reference blueprint for the operating model described on <a href="/ai/model/">Operating Model</a>, and for auditing or normalizing a workspace that already uses it. Pull from the schemas and relations when someone wants that level of structure. It is not a compliance checklist everyone has to implement. It is written for the AI agent doing that work and for anyone who wants the full picture. Read <a href="/ai/agents/">Operating Model agent guide</a> first; everything here builds on it. Names, options and examples on this page are illustrative; replace them with the owner's own.</p>
-<h2 id="before-you-build">Before you build</h2>
-<section class="callout">
-<p>Follow <a href="/ai/onboarding/">Onboarding</a> first (<a href="/ai/onboarding.md">onboarding.md</a>). That page holds the assessment, interview, starting flavors, and the one-small-step guardrails. This page is the Notion schema blueprint to pull from when the approved step needs that structure. Don't run the schemas and numbered steps from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, Onboarding and the <a href="#guardrails">setup guardrails</a> win.</p>
-</section>
-<h2 id="move-from-one-page-to-one-chain">Move from one page to one chain</h2>
-<p>When the owner agrees to this step, tell them everything it adds, including any property it adds to a database they already have. Then:</p>
-<ol>
-<li><strong>Choose the home page.</strong> Use the page the owner opens most as the home page, even if an older one is called Home. Link to area pages that live elsewhere. Don't move them.</li>
-<li><strong>Add a short map to the home page</strong> (<a href="#step-9">Step 9</a>). Add a page for the owner's own rules (<a href="#step-10">Step 10</a>) if they have any.</li>
-<li><strong>Create the core databases</strong> (<a href="#step-5">Step 5</a>), with a People list if there isn't one to reuse, and Systems, Agents and Triggers if an agent does any of the work (<a href="#step-7">Step 7</a>). Relate the owner's task list to them only if an agent will add tasks to it.</li>
-<li><strong>Turn each page into records:</strong></li>
-</ol>
-<div aria-label="Table: Move from one page to one chain" class="table-wrap cols-2" role="region" tabindex="0"><table>
+<p>This page is for people. It explains how the Shared Brain is set up once onboarding has agreed on a first step. Your AI builds the structure. You do not have to design databases, pick properties, or learn a schema. Names and examples here are illustrative; your workspace uses your own.</p>
+<h2 id="after-onboarding">After onboarding</h2>
+<p>Follow <a href="/ai/onboarding/">Onboarding</a> first. That conversation looks at what you already have, reports what fits, and agrees on one small first step. Setup starts only after you say yes to that step. A one-page start can stay a single page. Structure is added when the work needs it, not because a template says so.</p>
+<p>Your AI surveys what you already have and reuses it. A working task list, a client list, or a calendar that is already the record stays. Nothing is renamed, moved, or rebuilt unless you approve that exact change.</p>
+<h2 id="from-one-page-to-one-chain">From one page to one chain</h2>
+<p>A first page about one job is often enough. When you agree to grow it, the same facts become a chain:</p>
+<ul>
+<li>The area of the household or business becomes a department, or an "area" if that word fits better at home.</li>
+<li>The outcome becomes a responsibility: why it matters, and what done looks like.</li>
+<li>Who does it becomes a position with a real name, such as Bookkeeper or House Manager, and the person or agent who holds that seat.</li>
+<li>The steps stay with the procedure.</li>
+<li>What starts it becomes a trigger: on request, on a schedule, or when something arrives.</li>
+<li>The tools it uses stay named as systems, without rewriting the steps when a tool changes.</li>
+</ul>
+<p>The old page can retire once the new records say everything it said, and only if you agree. A one-chain step creates only the pages and records that job needs.</p>
+<h2 id="the-pieces">The pieces</h2>
+<div aria-label="Table: The pieces" class="table-wrap cols-3" role="region" tabindex="0"><table>
 <thead>
 <tr>
-<th scope="col">Line on the page</th>
-<th scope="col">Where it goes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Area</td>
-<td>A department</td>
-</tr>
-<tr>
-<td>Outcome</td>
-<td>A responsibility, with why it matters and what done looks like</td>
-</tr>
-<tr>
-<td>Done by</td>
-<td>A position, its role, and the person or agent who holds it</td>
-</tr>
-<tr>
-<td>Starts when</td>
-<td>A trigger</td>
-</tr>
-<tr>
-<td>Uses</td>
-<td>Systems for the tools. Link to Notion pages and lists from the procedure's steps.</td>
-</tr>
-<tr>
-<td>What the AI may do</td>
-<td>The procedure's Autonomy</td>
-</tr>
-<tr>
-<td>Steps and Guardrails</td>
-<td>The procedure page, in the layout the agent guide describes</td>
-</tr>
-<tr>
-<td>A table of facts, if there is one</td>
-<td>An entity database under its area page (<a href="#step-4">Step 4</a>)</td>
-</tr>
-</tbody>
-</table></div>
-<ol start="5">
-<li><strong>Retire the old page.</strong> Check that the new records say everything the page said, and then ask the owner whether to move the page to the trash. The old page and the new procedure can share a name until then.</li>
-</ol>
-<p>Copy in the three Operating Model pages only in a full setup that the owner has explicitly approved (<a href="#step-3">Step 3</a>). A one-page or one-chain step does not copy those pages.</p>
-<p>Four points often come up here:</p>
-<ul>
-<li><strong>One assistant doing several jobs.</strong> If the jobs answer to the same person, give the assistant one position with a role for each area, and split it later. If they answer to different people, create a position for each. Link the assistant to one of them, leave the others vacant, and note in each trigger's Current implementation that the everyday assistant does the work on request. List every system those jobs need on the assistant's Agent page. When one of the jobs starts to run on a schedule, give it an agent of its own.</li>
-<li><strong>Who is accountable.</strong> Give the role and the procedure's Performed by the same position where you can. A procedure's accountable position is read from Performed by, and a responsibility's from its role, so if the two differ, check that both lead to the same person.</li>
-<li><strong>An approver who isn't an owner.</strong> If someone else, such as an office manager, will approve this work, get the owner's yes to that once and write it on the owner's rules page.</li>
-<li><strong>Which systems to list.</strong> Listing Notion itself is optional. A tool that only a person uses, such as the owner's phone, belongs in the steps and not in Depends on.</li>
-</ul>
-<h2 id="notion-details-that-cause-trouble">Notion details that cause trouble</h2>
-<p>These apply to most ways an AI connects to Notion. Your own tool's instructions come first where they differ.</p>
-<ul>
-<li><strong>Relations are often one-way unless you ask.</strong> Choose the two-way (dual) option, create the relation once from the side named in the schema, then rename the reverse property. If you create it from both sides, you get two unconnected pairs.</li>
-<li><strong>Create both databases before you relate them,</strong> and make sure your connection can see both. For a relation from a database to itself, such as Reports to, create the database first and add the relation afterward.</li>
-<li><strong>Changing a select property can delete its options.</strong> When you set the options, any that you leave out may be removed. Read the current options first, and send them all back along with the new one.</li>
-<li><strong>Replacing a page's content can delete the pages and databases inside it.</strong> Insert or edit the specific text instead.</li>
-<li><strong>Pages and databases created without a parent may be private to one person.</strong> Choose the parent on purpose, and tell the owner where things landed. If you can't create something at the top level, create it under the home page and tell the owner that they can drag it.</li>
-<li><strong>Look before you retry.</strong> If a create request fails or times out, search for the item first, because it may exist already.</li>
-<li><strong>Long pages may need several requests.</strong> Copy them in parts, then read the page back and compare it with the original. When you copy the three Operating Model pages, create all three first and then point their links at each other.</li>
-<li><strong>A formula may not be able to read its own column on another row.</strong> Accountable position needs that, so it often has to be left out. See "Derived values are best-effort" under <a href="#starting-schemas">Starting schemas</a>.</li>
-</ul>
-<h2 id="the-concepts">The concepts</h2>
-<div aria-label="Table: The concepts" class="table-wrap cols-3" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col"><strong>Concept</strong></th>
-<th scope="col"><strong>What it is</strong></th>
-<th scope="col"><strong>One-line test</strong></th>
+<th scope="col">Piece</th>
+<th scope="col">What it is</th>
+<th scope="col">A useful test</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Department</strong></td>
-<td>A part of the organization that groups related roles and is headed by a position.</td>
-<td>If the organization were fully staffed, would this area have its own head?</td>
+<td>A part of the organization that groups related work and is headed by a position.</td>
+<td>If the place were fully staffed, would this area have its own head?</td>
 </tr>
 <tr>
 <td><strong>Position</strong></td>
-<td>A seat in the org chart, held by one person or one agent, or vacant.</td>
+<td>A seat in the org chart, held by one person or one agent, or vacant. The name should be real and domain-aware.</td>
 <td>Could you hand this seat to someone else without changing what the seat is for?</td>
 </tr>
 <tr>
 <td><strong>Role</strong></td>
-<td>A tool-agnostic job description that belongs to one position and one department.</td>
-<td>Could you write a job posting for it without naming a tool?</td>
+<td>The duties that belong to one position, written without naming a tool.</td>
+<td>Could you write a job posting for it without naming an app?</td>
 </tr>
 <tr>
 <td><strong>Responsibility</strong></td>
 <td>One outcome a role owns, with why it matters and what done looks like.</td>
-<td>Is it an outcome someone would notice was missing, rather than a task or a behavior?</td>
+<td>Would someone notice if this outcome went missing?</td>
 </tr>
 <tr>
 <td><strong>Procedure</strong></td>
-<td>The steps by which a responsibility gets done, performed by one position.</td>
-<td>Could a different agent or person follow the steps cold and get the same result?</td>
+<td>The steps by which a responsibility gets done.</td>
+<td>Could a different person or AI follow the steps cold and get the same result?</td>
 </tr>
 <tr>
 <td><strong>Trigger</strong></td>
-<td>The replaceable "when" that starts a procedure: a schedule, an arriving email, a request or another event.</td>
-<td>Could you change when or how it fires without rewriting the procedure's steps?</td>
-</tr>
-<tr>
-<td><strong>Skill</strong></td>
-<td>Reusable know-how used by two or more procedures; otherwise it belongs in the procedure or on the role page.</td>
-<td>Is it used by at least two procedures?</td>
-</tr>
-<tr>
-<td><strong>System</strong></td>
-<td>A tool or service that procedures depend on and agents can reach.</td>
-<td>Would losing access to it stop a procedure?</td>
-</tr>
-<tr>
-<td><strong>Agent</strong></td>
-<td>An AI front end (a saved project, a custom assistant or a bot) with a standing instruction that points to the Notion pages, holding one position.</td>
-<td>Is it a running front end that someone could message or schedule?</td>
+<td>The replaceable "when": a schedule, an arriving email, a request, or another event.</td>
+<td>Could you change when it fires without rewriting the steps?</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>How they connect.</strong> Every seat in the org chart is a position, held by one person or one agent. A position's roles are its job description. A platform's own "skills" are usually instruction files; they are pointers to a procedure page, or to a Skill record when two or more procedures share the text. A role belongs to one department and owns responsibilities (outcomes). A responsibility is delivered by procedures; each procedure is performed by a position, depends on systems and is started by triggers. In short: Position → Role → Responsibility → Procedure → Trigger, with Department grouping the roles. Every link runs both ways, so a position's page and an agent's page roll up everything they handle without a second list kept by hand.</p>
-<h2 id="positions-agents-and-accountability">Positions, agents and accountability</h2>
-<p><strong>Who holds a position.</strong> Each position is held by exactly one person (<strong>Held by</strong>) or exactly one agent (<strong>Held by (agent)</strong>), never both, or it is vacant. A person may hold several positions; if you work alone, you hold every person-held position. Numbered seats (for example, "Estimator 1" and "Estimator 2") are useful once more than one person does the same job, so that a seat can be vacant or change holders without renaming.</p>
-<p><strong>Agents hold positions.</strong> Each agent holds one position, and its roles, procedures and triggers come from that position. An agent's standing instruction is a pointer, for example: "Before working in my Notion, read Operating Model agent guide and my home page, then fetch the procedure page for the task and follow it." Until a dedicated front end exists, the assistant the owner talks to can perform a procedure on request, acting in that position. Narrow positions are the target. A broad position with roles in several departments is allowed while an existing setup is being normalized, and it is split when one part of its instructions crowds out another. The reporting chain of every agent position and external position ends at an internal position held by a person. An agent that coordinates other agents holds its own position, and its routing rules are one procedure of its own.</p>
-<p><strong>External positions.</strong> A position's <strong>Type</strong> is Internal, or External for an outside party that performs a step in one of the organization's procedures (for example, a bookkeeper or an accountant). Clients, subcontractors and vendors that are only tracked are entities (People or Companies records), not positions. An external position is held by a People record and reports to an internal position.</p>
-<p><strong>Accountability is derived, never typed.</strong> Each position has an <strong>Accountable position</strong>: itself, when a person holds it and its Type is Internal; otherwise the accountable position of the position it reports to. It therefore always resolves to a person-held position inside the organization. Roles, responsibilities and procedures read their accountable position from that chain. When two positions share an outcome, one owns the responsibility and the other is recorded as Informed on its procedures.</p>
-<p><strong>Who does the work (RACI).</strong> The model uses no RACI letters, but its properties carry the same meanings. <strong>Responsible</strong> is the position that performs the procedure (Performed by). <strong>Accountable</strong> is the one person-held position that answers for the outcome (the derived Accountable position). <strong>Consulted</strong> is a position whose input a procedure needs before it acts (Consulted). <strong>Informed</strong> is a position that is told the result (Informed). Add Consulted and Informed only where a procedure clearly uses them, and refer to them in its steps.</p>
-<p><strong>Systems and access.</strong> Each procedure lists the systems it <strong>Depends on</strong>, and each agent lists the systems it <strong>Has access to</strong>. The agent that holds a procedure's Performed by position needs access to every system the procedure depends on.</p>
-<h2 id="the-databases">The databases</h2>
-<p>The nine registry databases sit at the top level of the workspace. Entity databases, including People, Meetings (where meetings are recorded or noted) and, in a business, Companies, are full-page databases under the department page they belong to.</p>
-<ul>
-<li><strong>Departments:</strong> the parts of the organization, each with a one-line purpose, a Head (a position) and a link to its department page.</li>
-<li><strong>Positions:</strong> the org chart, one row per seat.</li>
-<li><strong>Agents:</strong> one page per deployed agent: its position, platform, status, the systems it has access to, and its actual access where its front end can't narrow it. Its page body may also hold a <strong>Front-end setup</strong> section (see below).</li>
-<li><strong>Roles:</strong> tool-agnostic job descriptions, each belonging to one position and one department.</li>
-<li><strong>Responsibilities:</strong> one outcome each, owned by one role. The page body says why it matters and what done looks like, without naming tools.</li>
-<li><strong>Procedures:</strong> how a responsibility gets done. The page body holds the procedure's own steps.</li>
-<li><strong>Triggers:</strong> the replaceable "when". <strong>Type</strong> is Schedule, Email on arrival, On request or Other event. <strong>Schedule or event</strong> says exactly when, without naming a front end. <strong>Current implementation</strong> records how the trigger runs on its platform: the feature that runs it, its name and its id. An On request trigger needs no automation platform: the owner simply asks.</li>
-<li><strong>Skills:</strong> reusable know-how used by two or more procedures. The canonical text lives in Notion, and each front-end copy is a pointer.</li>
-<li><strong>Systems:</strong> the tools and services that procedures depend on, each with an Access method (Connector, Browser, API or Manual), a status and notes. Examples are email, the calendar, the cloud drive, accounting software and a meeting recorder or notes tool.</li>
-</ul>
-<h3 id="starting-schemas">Starting schemas</h3>
-<p>These are compact starting schemas to adapt, and the select options shown are examples. Every relation is two-way: "creates" marks the side on which you create it, and "automatic" marks the reverse property that appears on the other side. Every database has a Name (title) property, and every registry database has Status (a select with the options Planned, Active, Paused and Retired, unless noted) and Last reviewed (a date). Entity databases, People and Tasks keep their own properties.</p>
-<div aria-label="Table: Starting schemas" class="table-wrap cols-4 schema" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Database</th>
-<th scope="col">Key properties</th>
-<th scope="col">Relations it creates, and derived properties</th>
-<th scope="col">Reverse properties that appear automatically</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>People</td>
-<td>None (the person's name is the title)</td>
-<td>None</td>
-<td>Positions (from Positions.Held by)</td>
-</tr>
-<tr>
-<td>Departments</td>
-<td>Purpose (text); Department page (URL, a link to the department's page in the navigation)</td>
-<td>None</td>
-<td>Head (from Positions.Heads); Roles (from Roles.Department)</td>
-</tr>
-<tr>
-<td>Positions</td>
-<td>Type (select: Internal, External); Description (text)</td>
-<td><span class="label">Creates:</span> Held by (to People); Reports to (to Positions); Heads (to Departments). <span class="label">Derived:</span> Accountable position (formula: the position itself when a person holds it and its Type is Internal; otherwise the Accountable position of the position it reports to)</td>
-<td>Direct reports; Held by (agent) (from Agents.Position); Roles (from Roles.Position); Procedures performed, Consulted on and Informed of (from Procedures)</td>
-</tr>
-<tr>
-<td>Agents</td>
-<td>Platform (select); Notes (text, including its actual access where its front end can't narrow it)</td>
-<td><span class="label">Creates:</span> Position (to Positions); Has access to (to Systems). <span class="label">Derived:</span> Accountable position, Roles, Procedures and Triggers (rollups through Position)</td>
-<td>None</td>
-</tr>
-<tr>
-<td>Roles</td>
-<td>None beyond the common properties</td>
-<td><span class="label">Creates:</span> Position (to Positions); Department (to Departments). <span class="label">Derived:</span> Accountable position</td>
-<td>Responsibilities (from Responsibilities.Role)</td>
-</tr>
-<tr>
-<td>Responsibilities</td>
-<td>The Name is the outcome, written as a sentence; the page body holds "Why it matters" and "Done looks like"</td>
-<td><span class="label">Creates:</span> Role (to Roles). <span class="label">Derived:</span> Accountable position</td>
-<td>Procedures (from Procedures.Fulfills)</td>
-</tr>
-<tr>
-<td>Systems</td>
-<td>Access method (select: Connector, Browser, API, Manual); Notes (text); Status adds the option Broken</td>
-<td>None</td>
-<td>Used by procedures (from Procedures.Depends on); Agents with access (from Agents.Has access to)</td>
-</tr>
-<tr>
-<td>Procedures</td>
-<td>Autonomy (select: Draft for approval, Act then inform, Read only); the page body holds Purpose, Systems of record, numbered Procedure steps and Guardrails</td>
-<td><span class="label">Creates:</span> Fulfills (to Responsibilities); Performed by (to Positions); Depends on (to Systems); and, once a procedure needs them, Consulted and Informed (to Positions). <span class="label">Derived:</span> Accountable position; Performing agent</td>
-<td>Skills used (from Skills.Used by procedures); Triggers (from Triggers.Starts)</td>
-</tr>
-<tr>
-<td>Triggers</td>
-<td>Type (select: Schedule, Email on arrival, On request, Other event); Schedule or event (text); Current implementation (text); Status adds the option Broken</td>
-<td><span class="label">Creates:</span> Starts (to Procedures). <span class="label">Derived:</span> Performing agent and Systems touched (rollups through Starts)</td>
-<td>None</td>
-</tr>
-<tr>
-<td>Skills</td>
-<td>When to use (text); Canonical text (URL); Implementations (text); Status is a select with the options Draft, Active and Retired</td>
-<td><span class="label">Creates:</span> Used by procedures (to Procedures). <span class="label">Derived:</span> Performing agents (rollup through Used by procedures)</td>
-<td>None</td>
-</tr>
-<tr>
-<td>Tasks (the workspace's existing database, or a new one at the top level if there is none)</td>
-<td>An existing task list keeps its own statuses and other properties. A new solo or starter list can use Name, Status (Not started, In progress, Done) and Due date. Growing teams adopt the full lifecycle set: New, Backlog, Ready, In progress, In review, Blocked, Done, Archived.</td>
-<td><span class="label">Creates:</span> a relation to Agents or to Positions (for example, Raised by agent) and, in a project-based business, a relation to Jobs</td>
-<td>A reverse on Agents or Positions, and on Jobs</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Derived values are best-effort.</strong> A formula can read a property of a related page directly (for example, prop("Reports to").map(current.prop("Name"))), so most derived values need no helper rollup. If Notion does not let a formula read a value that passes through two relations, add a helper rollup or formula on the database in between. If a formula can't be built or fails (for example, because it refers back to itself), leave the property out and have the agent follow the chain by reading Reports to, Position and Performed by. Record that choice on the workspace's own rules page.</p>
-<p><strong>Agent page: Front-end setup.</strong> An Agent page may hold a <strong>Front-end setup</strong> section in its body. Like a Trigger's Current implementation, it records how the agent is wired on its front end, described as the capabilities the agent needs rather than the settings of one platform: the channels through which the owner reaches it (such as texting or chat), its placement (such as pinned, or the default front door for everyday asks), and how it delegates or routes work to and from other agents. If the owner moves to a new front end, the new AI reads this section to know which capabilities to recreate, while procedures stay free of platform specifics.</p>
-<h3 id="meetings">Meetings</h3>
-<p>Meetings is an entity database. Each page is one meeting, call or walkthrough. Place it under the department page that runs the work (for example, Construction for site walkthroughs). If meetings span departments, place it under the administration department page (Family, in a household), as with People.</p>
-<div aria-label="Table: Meetings" class="table-wrap cols-2" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Property</th>
-<th scope="col">Type and use</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Name</td>
-<td>Title. What the meeting was, for example "Kitchen walkthrough".</td>
-</tr>
-<tr>
-<td>Date</td>
-<td>Date.</td>
-</tr>
-<tr>
-<td>Attendees</td>
-<td>Relation to People.</td>
-</tr>
-<tr>
-<td>Related to</td>
-<td>Relations to the records the meeting concerns, such as a job, a company or a person. A meeting may relate to several.</td>
-</tr>
-<tr>
-<td>Source</td>
-<td>Select, for example Recorder, Meeting-notes tool, Notion meeting notes or Manual notes.</td>
-</tr>
-<tr>
-<td>Calendar event</td>
-<td>URL of the event on the calendar, if there is one.</td>
-</tr>
-<tr>
-<td>Summary</td>
-<td>Text.</td>
-</tr>
-<tr>
-<td>Transcript</td>
-<td>URL, or a child page of the meeting's page, depending on where the capture tool puts it.</td>
-</tr>
-<tr>
-<td>Recording</td>
-<td>URL of the audio or video in the file store, if kept.</td>
-</tr>
-<tr>
-<td>Processing</td>
-<td>Select: To process, Processed, Not needed.</td>
-</tr>
-</tbody>
-</table></div>
-<p>The page body holds the decisions and the action items. Each action item is a row in Tasks, related to the meeting and, in a project-based business, to the job; give Tasks a relation to Meetings (reverse: Tasks) for this. As an entity database, Meetings has no "Last reviewed".</p>
-<p>Meeting records are Confidential (see the Data policy on <a href="/ai/agents/">Operating Model agent guide</a>). Create the database in a teamspace that every owner can see and no one outside the organization can.</p>
-<h3 id="capturing-and-processing-meetings">Capturing and processing meetings</h3>
-<p><strong>Capture is a system.</strong> Record the recorder or notes tool as a System (Access method: Connector, API or Manual). Choose the tool to suit the work: a pocket AI recorder for site walkthroughs; Notion's AI meeting notes; or a meeting-notes service such as Fireflies alongside Zoom, Microsoft Teams or Google Meet. These are examples, not requirements. Automation comes in degrees, and one procedure serves all of them:</p>
-<ol>
-<li>The owner adds a transcript or notes to a Meetings page by hand.</li>
-<li>The tool creates the notes in Notion itself. For example, Notion's meeting notes create a page; when it sits in the Meetings database, it is the meeting's record.</li>
-<li>A service sends each new transcript to an automation that creates the meeting's record.</li>
-</ol>
-<p><strong>Processing is a procedure.</strong> A procedure such as "Process a meeting" is performed by a position (for example, a meeting-notes position held by an agent), with the default Autonomy, Draft for approval. Its trigger is Other event ("a new transcript arrives") or On request. The steps, summarized: (1) find or create the meeting's record, and set its date, source and attendees, using the calendar event if there is one; (2) link it to the job, client or person it concerns; (3) write the summary and list the decisions; (4) propose a Task for each action item, and propose updates to records, such as a punch list on the job's page or a draft change order; (5) draft a follow-up message to the attendees; (6) mark the record Processed and report to the owner. Guardrails: follow the data policy; send nothing without approval.</p>
-<p><strong>Search.</strong> Keep the summary, decisions and key facts on the meeting's page so that they are found with the rest of the workspace. Where the capture tool can export the full text, keep the transcript as a child page of the meeting's page, so that later questions can be answered from it.</p>
-<p><strong>Consent.</strong> See the recording-consent note in the Data policy on <a href="/ai/agents/">Operating Model agent guide</a>.</p>
-<h3 id="the-calendar">The calendar</h3>
-<p>The calendar is a System with the Access method Connector (or Manual). It is not a database in Notion, and its events are not copied into Notion. Each fact has one source of truth:</p>
-<div aria-label="Table: The calendar" class="table-wrap cols-2" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">Fact</th>
-<th scope="col">Source of truth</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>When and where a scheduled event happens, who is invited, and whether it is cancelled</td>
-<td>The calendar</td>
-</tr>
-<tr>
-<td>What the event is about, what was decided and what came of it</td>
-<td>Notion: the job's, client's or person's page, or the Meetings record</td>
-</tr>
-<tr>
-<td>A date that belongs to a record (an expiration, a renewal, a due date)</td>
-<td>Notion: a property of the record, or the due date of a Task</td>
-</tr>
-<tr>
-<td>A recurrence that starts a procedure</td>
-<td>Notion: a Trigger of Type Schedule</td>
-</tr>
-</tbody>
-</table></div>
-<p>Link both ways where an event matters. The Notion record holds the event's URL in a Calendar event property, and the event's description holds the link to the record.</p>
-<p>Agents read the calendar to check availability. They propose events for an owner to approve, unless a procedure allows them to create certain events itself. A typical case is a procedure that creates an event from a record's date, such as a renewal. When the copy and the source differ, the source in the table wins, and the other is corrected with approval.</p>
-<h2 id="design-rules">Design rules</h2>
-<ul>
-<li><strong>Responsibilities and procedures are always separate records.</strong> A responsibility says why it matters and what done looks like. A procedure says how it gets done and who performs it. The implementation hangs off the procedure through Triggers, Performed by and Depends on.</li>
-<li><strong>A separate policy page exists only</strong> for department-wide policy or a detailed technical reference. Otherwise, steps live on the procedure page and shared policy on the role page.</li>
-<li><strong>Audits are ordinary procedures.</strong> An organization that wants a regular check, for example that its records match what is actually deployed, writes it as a procedure with its own steps, performing position and trigger.</li>
-<li><strong>A role that spans two departments</strong> is split into two roles, one in each department.</li>
-<li><strong>One automation per trigger, not per responsibility.</strong> Bundle responsibilities into one automation when they share the same trigger or timing, read the same data, belong to the same role and report to the same person. Split them when they need different timing, touch different systems or permissions, need high accuracy or failure isolation (money, documents, outgoing messages), or when the combined instructions get long enough that one part crowds out another.</li>
-</ul>
-<h2 id="setting-up-the-model">Setting up the model</h2>
-<p>This section is for an AI agent with access to the owner's Notion workspace that has been asked to set up this model. Read all of it before building anything.</p>
-<section class="callout"><h3 id="guardrails">Guardrails</h3>
-<p>These override the steps below whenever the two conflict.</p>
-<ul>
-<li>Survey the owner's existing workspace first. Treat this model as a reference, not a template to impose.</li>
-<li>Reuse existing databases (for example, an existing Tasks or People database) instead of creating parallel ones, and map this model's concepts onto what the owner already has.</li>
-<li>Propose any restructuring, renaming, moving or removing of the owner's existing pages, databases or properties, and get the owner's explicit approval before doing it.</li>
-<li>Interview the owner in plain terms and build the structure from the answers. Never ask the owner to design the structure: propose records in batches by area, each with sensible defaults, and ask one yes-or-no question per batch.</li>
-<li>Build the smallest setup that does what the owner needs first: only the records that the first procedure touches. A household whose first step is a single check can start with one area, one entity database and one procedure.</li>
-<li>Use the model's words as they come up in the owner's own work, and define each in one plain sentence the first time. In a household, use lighter words where the owner prefers them (for example, "area" for department and "duties" for role).</li>
-<li>Document today's work before automating anything, and leave the owner's current way of working as it is unless the owner asks to change it.</li>
-</ul>
-</section><h3 id="before-you-start-phase-a">Before you start Phase A</h3>
-<p>Work through <a href="/ai/onboarding/">Onboarding</a> and get the owner's yes to a specific first step. Then use only the steps below that this step needs:</p>
-<ul>
-<li><strong>One page:</strong> none of the databases. Write the page and stop. The steps below are for later.</li>
-<li><strong>One chain:</strong> the steps named under <a href="#move-from-one-page-to-one-chain">Move from one page to one chain</a>, creating only the pages, databases and rows that this work needs.</li>
-<li><strong>Full setup:</strong> all of the steps, in order, including copying in the three Operating Model pages. Do this only when the owner has explicitly approved a full setup.</li>
-</ul>
-<p>Steps 5 and 7 give the order for creating relations, and don't repeat every property. Take the full list of properties and options for each database from <a href="#starting-schemas">Starting schemas</a>.</p>
-<p>Confirming write access in Step 1 means checking your tool's permissions or asking the owner, not creating a test page.</p>
-<h3 id="phase-a-document-how-things-work-today">Phase A: document how things work today</h3>
-<p>In Phase A the owner's own position performs every procedure. Nothing about how the work is done changes.</p>
-<p id="step-1"><strong>Step 1. Read and survey.</strong> The owner gives you all three Operating Model pages, as pages or as files. Read all three. Survey the owner's workspace and confirm that you have write access. Build the structure in the owner's own Notion workspace.</p>
-<p id="step-1b"><strong>Step 1b. If the owner already runs agents.</strong> List every deployed agent, scheduled job, skill or instruction file and connected service on each platform the owner uses, and map each one:</p>
-<div aria-label="Table: Phase A: document how things work today" class="table-wrap cols-2" role="region" tabindex="0"><table>
-<thead>
-<tr>
-<th scope="col">On the platform</th>
-<th scope="col">In the model</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>An assistant or bot instance</td>
-<td>Agent, holding a position</td>
-</tr>
-<tr>
-<td>A scheduled job or event watcher</td>
-<td>Trigger, with its platform name and id in Current implementation</td>
-</tr>
-<tr>
-<td>The instructions a routine follows</td>
-<td>A procedure page, or a Skill record if two or more procedures share them</td>
-</tr>
-<tr>
-<td>A platform skill or instruction file</td>
-<td>A pointer to a procedure page if one procedure uses it, or to a Skill record if two or more do</td>
-</tr>
-<tr>
-<td>A connector or integration, a calendar or a meeting recorder</td>
-<td>System</td>
-</tr>
-<tr>
-<td>An orchestrator or dispatcher bot</td>
-<td>Agent with its own position; its routing rules are one procedure</td>
-</tr>
-</tbody>
-</table></div>
-<p>Record everything at its current Status before changing anything. Where one agent does several kinds of work, record one position with several roles for now, and propose splits using the automation rule above. Once a procedure page holds everything the old instructions said and the owner approves, rewrite that front end's instruction file as a pointer: "Fetch the procedure page at [link] and follow it. Record changes in Notion first, then implement them." Do this one routine at a time, and check its next run before the next. Where an existing routine conflicts with a default in the agent guide (for example, a routine that labels email), record the owner's choice on the workspace's own rules page rather than breaking the routine.</p>
-<p id="step-2"><strong>Step 2. Interview the owner about today.</strong> Ask, one topic at a time and by voice if the owner prefers:</p>
-<ol>
-<li>Who the owners are, and what each owner's position should be called (recommended: "Owner", or "Owner 1" and "Owner 2" when there are two).</li>
-<li>The main areas of the business or household. Propose departments from the answers.</li>
-<li>The things the owner looks up or tracks in each area (for example, in a business: projects, clients, subcontractors and permits; in a household: documents, vehicles, homes, accounts and activities). Ask also about meetings or walkthroughs the owner records or takes notes on. Propose an entity database for each kind of thing that the owner works with as a list.</li>
-<li>Two or three procedures as they actually run today, including paper and spreadsheets.</li>
-<li>The judgment behind decisions, not only the facts: why the owner picks one subcontractor over another, what makes a client or vendor difficult, what the owner always checks (in a household, which provider the family trusts and why). Record that judgment on the relevant entity page or procedure page, and treat it as Confidential (see the Data policy on <a href="/ai/agents/">Operating Model agent guide</a>).</li>
-<li>Which apps are already the record for something (in a business, accounting or job management; in a household, a bank or a school portal), which calendar the owner uses, whether the owner already records meetings and with what, where files live, and where Secret data lives.</li>
-</ol>
-<p id="step-3"><strong>Step 3. Create the pages.</strong> Use the workspace's existing home page, or create one. Create the three Operating Model pages under the home page with their full text, word for word and including the tables, so that later agents can read them. Don't summarize them. If you can't copy a page exactly, tell the owner. Create or reuse a page for each department, directly under the home page. If the owner has rules that apply only to their own workspace, put them on a page of their own and link it from the home page.</p>
-<p id="step-4"><strong>Step 4. Build the entity databases.</strong> Create each entity database the owner uses most as a full-page database under its department page, and fill in what is current. Create People as a full-page database under the administration department page (Family, in a household), or reuse the existing one.</p>
-<p id="step-5"><strong>Step 5. Build the registry core and write down today's procedures.</strong> Create these registry databases at the top level of the workspace. Each relation is created once, on the side named below, as a two-way relation; the reverse property then appears automatically on the other database, and you rename it to the name given.</p>
-<ol>
-<li><strong>Departments.</strong> Plain properties only.</li>
-<li><strong>Positions.</strong> Create Reports to (to Positions itself; reverse: Direct reports), Held by (to People; reverse on People: Positions) and Heads (to Departments; reverse on Departments: Head). Add Type (select: Internal, External).</li>
-<li><strong>Roles.</strong> Create Position (to Positions; reverse: Roles) and Department (to Departments; reverse: Roles).</li>
-<li><strong>Responsibilities.</strong> Create Role (to Roles; reverse: Responsibilities).</li>
-<li><strong>Procedures.</strong> Create Fulfills (to Responsibilities; reverse: Procedures) and Performed by (to Positions; reverse: Procedures performed). Add Autonomy (select: Draft for approval, Act then inform, Read only). Create Consulted (to Positions; reverse: Consulted on) and Informed (to Positions; reverse: Informed of) only when a procedure needs them.</li>
-<li><strong>Accountable position,</strong> last, on Positions and then on Roles, Responsibilities and Procedures (derived values are best-effort; see the starting schemas).</li>
-</ol>
-<p>Then seed the records: the owners' positions, the departments, and, for each procedure from Step 2, a role, a responsibility and the procedure itself, with the owner's position as Performed by. Leave Autonomy blank while the owner's position performs the procedure. Fill in Status and Last reviewed on every row.</p>
-<h3 id="phase-b-bring-in-one-or-two-agent-steps">Phase B: bring in one or two agent steps</h3>
-<p id="step-6"><strong>Step 6. Pick the agent steps.</strong> Propose one or two steps in today's procedures that an agent could take, each as a draft the owner approves. Ask, leading each question with your recommendation:</p>
-<ol>
-<li>Which step should the agent take first? From the answer, draft the role, responsibility, procedure steps, trigger and systems, and show them back as one yes-or-no question.</li>
-<li>Which front end does it, and in which position? Recommended: start with the assistant the owner is talking to, performing the procedure on request and acting in a new position that reports to the owner's position. Set up a dedicated front end (a saved project, a custom assistant or a bot with the standing instruction) once the owner wants the agent to run on its own or to hold the position for good. Don't let one general-purpose assistant stand in for several narrow positions as the setup grows. Once the owner has several specialist agents, recommend an Executive Assistant as a single front door as an option: one generalist agent holds the owner's main everyday channel, handles quick asks itself and routes specialized work to the right specialist, while each specialist keeps its own narrow position.</li>
-<li>How far may the agent go without asking? Recommended: Draft for approval.</li>
-<li>When should it run? Recommended: On request at first, with a schedule only once the owner trusts the output.</li>
-<li>Where should drafts land, and how will the owner approve them from a phone?</li>
-</ol>
-<p id="step-7"><strong>Step 7. Add the agent-phase databases.</strong> Create each at the top level of the workspace, in this order, with relations created once as in Step 5.</p>
-<ol>
-<li><strong>Systems.</strong> Add Access method (select: Connector, Browser, API, Manual) and Notes. Then add Depends on to Procedures (to Systems; reverse: Used by procedures).</li>
-<li><strong>Agents.</strong> Create Position (to Positions; reverse on Positions: Held by (agent)) and Has access to (to Systems; reverse: Agents with access). Add Platform, and record the agent's actual access in Notes.</li>
-<li><strong>Triggers.</strong> Create Starts (to Procedures; reverse: Triggers). Add Type (select: Schedule, Email on arrival, On request, Other event), Schedule or event, and Current implementation.</li>
-<li><strong>Skills,</strong> only when two or more procedures share know-how. Create Used by procedures (to Procedures; reverse: Skills used).</li>
-<li><strong>Tasks.</strong> If the workspace has no Tasks database, create one at the top level. If it has one, create the relation in it without changing its other properties unless the owner approves. Add a relation to Agents or to Positions (for example, "Raised by agent") and, in a project-based business, a relation to Jobs.</li>
-<li><strong>Derived properties,</strong> best-effort: Performing agent on Procedures (through Performed by, then Held by (agent)) and on Triggers (through Starts); Systems touched on Triggers; Performing agents on Skills; and Roles, Procedures and Triggers on Agents (through Position).</li>
-</ol>
-<p id="step-8"><strong>Step 8. Hand the first step to an agent.</strong> Extend the chain from Phase A for the first agent step:</p>
-<ol>
-<li><strong>Agent:</strong> the AI front end that does the step, with its Platform and the systems it has access to.</li>
-<li><strong>Position held by the agent:</strong> it reports to the owner's position, and it takes the role that owns the responsibility.</li>
-<li><strong>Procedure:</strong> change Performed by to the agent's position and set the Autonomy.</li>
-<li><strong>Trigger:</strong> what starts the procedure.</li>
-<li><strong>Systems,</strong> only if the procedure uses tools.</li>
-</ol>
-<p>Fill in the rest with defaults so that the owner meets no ceremony: Status is Active (Planned if the work is not running yet), Last reviewed is today's date, Type is Internal, the role takes the position's name, and Autonomy is Draft for approval. Keep Department, Role and Responsibility even when there is only one of each: they keep who is in charge, what the duties are, what outcome is needed and how it gets done as separate things, so that the setup can grow without being rebuilt. When the chain is built, show it to the owner in plain language, one line per record.</p>
-<p id="step-8b"><strong>Step 8b. Capture meetings (optional).</strong> When the owner records meetings or wants them captured, add this after the first agent step works:</p>
-<ol>
-<li><strong>Systems:</strong> add the recorder or notes tool, and the calendar if it is not yet recorded, with their Access methods.</li>
-<li><strong>Meetings database:</strong> create it as described under "Meetings", and add the relation from Tasks.</li>
-<li><strong>Procedure and trigger:</strong> write the procedure "Process a meeting" with its position, systems and Autonomy (Draft for approval), and its trigger.</li>
-<li><strong>Consent:</strong> point the owner to the recording-consent note in the Data policy on <a href="/ai/agents/">Operating Model agent guide</a>.</li>
-</ol>
-<p>Start by hand (the owner adds a transcript, and the agent processes it on request). Automate capture once the owner trusts the output.</p>
-<p id="step-9"><strong>Step 9. Write the home page.</strong> The home page is the human front door. Give it one short line for AI assistants that points to the Operating Model agent guide. Include a map of the department pages and the entity databases under each, where the registry databases are, where files live outside Notion, and where Secret data lives (a pointer only). Don't copy the rules; link to them. Record front-end mechanics, such as a routine's name and id, in the Trigger's Current implementation, and keep each front end's own instruction file a pointer to these pages.</p>
-<p id="step-10"><strong>Step 10. Record the owner's own rules.</strong> Write the owner's own data examples, sending policy and any other deviation from the defaults on the workspace's own rules page, and leave the agent guide unchanged. Never write a password, a full account number or a security answer on any page.</p>
-<p id="step-11"><strong>Step 11. Meet the quality bar and verify.</strong> The items below are checks, not requirements. Where the owner has chosen otherwise (for example, an existing structure that fails an item), record the choice on the workspace's own rules page and treat the item as passed. Check each item, fix what fails, and then give the owner a short summary and any open questions, each with your recommendation.</p>
-<ul class="checklist">
-<li>The home page links to the department pages and to the Operating Model agent guide.</li>
-<li>Each entity database is a full-page database under its department page, and the registry databases sit at the top level.</li>
-<li>All registry databases that exist have the properties and relations in the schema, and each relation works in both directions.</li>
-<li>Every position has at most one holder, and the reporting chain of every agent position and external position ends at an internal position held by a person.</li>
-<li>Every role has one position and one department, and every active role has at least one responsibility.</li>
-<li>Every responsibility is an outcome with "Why it matters" and "Done looks like", and its Accountable position names a person-held internal position.</li>
-<li>Every active procedure holds numbered steps that someone could follow cold, names its Performed by position and ends with guardrails. A procedure that an agent performs also names the systems it depends on and its triggers.</li>
-<li>Every trigger (a schedule, an arriving email, a request or another event) starts at least one procedure.</li>
-<li>Every agent has access to the systems its procedures depend on, and its actual access is recorded.</li>
-<li>Any calendar or recorder that procedures use is a System, and meeting transcripts are stored at the Confidential level.</li>
-<li>Every documentation page and registry row carries "Last reviewed" (People records and entity records excepted) and no "Maintained by" or model stamp. Page bodies describe only the current state, and Notion's built-in page history keeps the record of changes.</li>
-<li>No page contains Secret data.</li>
-<li>An owner has approved anything that sends messages, spends money or changes the owner's records.</li>
-<li>Names are consistent, with no placeholders, duplicates or orphan records, and grammar and spelling are correct throughout.</li>
-</ul>
-<h2 id="worked-example-a-subcontractor-insurance-check">Worked example: a subcontractor insurance check</h2>
-<p>This illustrative example traces one chain for a sole-proprietor home builder. The names and tools are invented.</p>
-<ol>
-<li><strong>Department: Administration.</strong> Purpose: "Contracts, insurance, licenses and compliance." Head: Owner. Its department page holds the insurance requirements policy, and the Companies database (one page per subcontractor or vendor) is a full-page database under it. The Jobs database sits under the page of the department that runs the work (for example, Construction).</li>
-<li><strong>Person-held position: Owner.</strong> Held by the builder. Type: Internal. It heads every department.</li>
-<li><strong>Agent position: Compliance Coordinator.</strong> Held by (agent): Compliance. Reports to: Owner. Type: Internal.</li>
-<li><strong>Role: Compliance Coordinator.</strong> Position: Compliance Coordinator. Department: Administration.</li>
-<li><strong>Accountable position: Owner, derived.</strong> The position is held by an agent, so its accountable position is the position it reports to.</li>
-<li><strong>Agent: Compliance.</strong> Has access to: email and the cloud drive.</li>
-<li><strong>Responsibility.</strong> "Every subcontractor working on an active job has a current certificate of insurance on file." Why it matters: an uninsured subcontractor exposes the business to claims and can delay a draw. Done looks like: before a subcontractor's coverage lapses, the owner has a drafted request to that company, and no one starts work on a job without coverage on file.</li>
-<li><strong>Procedure: Certificate of insurance check.</strong> Performed by: Compliance Coordinator. Depends on: email and the cloud drive. Autonomy: Draft for approval once the agent performs it; until then the Owner position performs it by hand. Steps, summarized: (1) list the companies linked to active jobs in the Jobs database; (2) read each company's insurance expiration date on its Companies page; (3) for any that expire within 30 days or are missing, draft a request to the company's contact; (4) create a task for each gap, related to the job; (5) report the results to the owner. Guardrails: follow the data policy; send nothing without approval.</li>
-<li><strong>Trigger.</strong> Type: On request ("run the insurance check"). Once the owner trusts the output, a second trigger can run it every Monday at 7:00 AM, recorded with its platform name and id in Current implementation.</li>
-<li><strong>The whole chain.</strong> The builder holds Owner. The agent Compliance holds the Compliance Coordinator position, which reports to Owner and has the Compliance Coordinator role in Administration. The role owns the responsibility, which the Certificate of insurance check fulfills and its trigger starts. Owner is the derived accountable position at every step.</li>
-</ol>
-<p>The responsibility names no tool, the procedure could be followed cold by another agent or a new hire, the trigger can change without rewriting the steps, and the facts the procedure reads live on the Companies and Jobs pages rather than in the procedure.</p>
+<p>In short: a position has a role, the role owns a responsibility, a procedure fulfills it, and a trigger starts it. Trace any job upward and you reach a person who stays accountable.</p>
+<h2 id="positions-and-accountability">Positions and accountability</h2>
+<p>Each position is held by one person or one agent, never both, or it is vacant. If you work alone, you hold every person-held position. Numbered seats, such as Estimator 1 and Estimator 2, matter only once more than one person does the same job.</p>
+<p>An agent holds one position. Until a dedicated assistant exists, the AI you already talk to can perform a procedure when you ask, acting in that position. Narrow seats are the target: a bookkeeper, an estimator, a house manager. Generic labels such as Helper or Bot 1 hide who owns the work.</p>
+<p>Accountability is read from the reporting chain, not typed in by hand. It always resolves to a position held by a person. The model uses the same meanings as RACI, even when the letters never appear: who does the work, who answers for the outcome, who is consulted, and who is told the result.</p>
+<p>An outside party who performs a step, such as a bookkeeper or an accountant, can hold an external position. Clients, subcontractors and vendors that you only track stay as records of people or companies, not as seats in the org chart.</p>
+<h2 id="what-lives-where">What lives where</h2>
+<p>The workspace is organized the way the organization is. Each department or area has a page. The databases of real-world things, such as jobs, clients, vehicles or documents, sit under that page. A separate operations registry describes who does the work, how, and when.</p>
+<p>Two kinds of records stay where they already are. The calendar holds when a scheduled event happens. An app that is already the record, such as accounting software, stays the record and is linked rather than copied. Files live in the drive. Secrets live only in a password manager.</p>
+<p>The calendar says when a meeting happens. A meeting record says what was decided and what work came out of it. Transcripts are confidential, and recording laws differ by place, so participants are told before anyone records.</p>
+<h2 id="document-today-then-hand-off-a-step">Document today, then hand off a step</h2>
+<p>Setup happens in two human stages.</p>
+<p><strong>Document how things work today.</strong> Your AI interviews you about the owners, the main areas, the things you look up, two or three procedures as they actually run, the judgment behind decisions, and which apps are already the record. Today's work is written down before anything is automated. Your current way of working stays as it is unless you ask to change it.</p>
+<p><strong>Hand off one or two steps.</strong> Once today's work is written down, one or two steps can move to an AI, as drafts you approve, running on request. A schedule waits until you trust the output. Drafts land somewhere you can approve from your phone. The first agent step should not move money, send messages on its own, or do real harm if it goes wrong.</p>
+<p>A household whose first step is a single check can start with one area, one list of things, and one procedure. A full org chart waits until two or three jobs are written down.</p>
+<h2 id="a-worked-chain">A worked chain</h2>
+<p>The <a href="/ai/examples/#chain-1-a-subcontractor-insurance-check-small-business">subcontractor insurance check</a> on the Samples page traces one job through every piece: department, positions, role, responsibility, procedure and trigger. The responsibility names no tool, the steps could be followed cold, and the trigger can change without rewriting how the work is done.</p>
+<p>Your AI uses the full setup spec, including the Notion schema and the build order, when a step you approved actually needs that structure.</p>
 </article>
 </div>
 <div class="wrap">
-  <nav class="next" aria-label="Previous and next page"><a rel="prev" href="/ai/model/">Previous: How It Works</a><a rel="next" href="/ai/agents/">Next: Agent Guide &amp; Starter Skills</a></nav>
+  <nav class="next" aria-label="Previous and next page"><a rel="prev" href="/ai/model/">Previous: How It Works</a><a rel="next" href="/ai/agents/">Next: Agents</a></nav>
 </div>
 </main>
 <footer class="site-foot">
   <div class="wrap">
     <h2>For AI assistants</h2>
-    <p class="page-raw"><a href="/ai/setup.md">Raw Markdown (.md)</a> <a href="/ai/changelog.md">Changelog</a></p>
-    <p>These plain Markdown files hold the complete instructions. Read <a href="/ai/onboarding/">Onboarding</a> first, then load other modules only when the owner's flavor and stage need them. Create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
+    <p>The Markdown files, <a href="/ai/llms.txt">/ai/llms.txt</a>, and <a href="/ai/changelog.md">/ai/changelog.md</a> are the full spec. These pages are the human guide.</p>
     <ul>
-      <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
-      <li><a href="/ai/onboarding.md">https://prothro.site/ai/onboarding.md</a></li>
-      <li><a href="/ai/tasks.md">https://prothro.site/ai/tasks.md</a></li>
-      <li><a href="/ai/model.md">https://prothro.site/ai/model.md</a></li>
-      <li><a href="/ai/setup.md">https://prothro.site/ai/setup.md</a></li>
-      <li><a href="/ai/agents.md">https://prothro.site/ai/agents.md</a></li>
-      <li><a href="/ai/examples.md">https://prothro.site/ai/examples.md</a></li>
       <li><a href="/ai/llms.txt">https://prothro.site/ai/llms.txt</a></li>
       <li><a href="/ai/changelog.md">https://prothro.site/ai/changelog.md</a></li>
     </ul>

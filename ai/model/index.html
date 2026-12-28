@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-1">
-<script src="/ai/ui.js?v=20261227-3" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-3">
+<script src="/ai/ui.js?v=20261228-3" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -37,6 +37,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
       <a href="/ai/setup/">Setup</a>
       <a href="/ai/agents/">Agents</a>
       <a href="/ai/examples/">Samples</a>
+      <a href="/ai/updates/">Updates</a>
     </nav>
     <button class="theme-toggle" type="button" aria-label="Switch color theme" aria-pressed="false">
       <svg class="theme-icon theme-icon-moon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false">
@@ -54,8 +55,9 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <header class="page-head">
   <div class="wrap">
     <h1>How It Works</h1>
-    <p class="deck">The overview, written for people: roles, responsibilities, procedures, triggers and decisions in one plain-language brain, with Notion as the worked reference.</p>
-    <p class="meta"><span>Last reviewed: December 26, 2026</span><span>Page title in Notion: “Operating Model”</span></p>
+    <p class="deck">Roles, responsibilities, procedures, triggers and decisions in one Shared Brain, with Notion as the worked reference.</p>
+    <p class="meta"><span>Last reviewed: December 28, 2026</span></p>
+    <p class="spec-link">For your AI: <a href="/ai/model.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
 </header>
 <div class="wrap layout">
@@ -84,20 +86,20 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </nav>
 </details>
 <article class="prose">
-<p>This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households. People and AI agents share one plain-language brain: roles, responsibilities, procedures, triggers, and the decisions behind the work. Notion is the worked reference implementation on this site. The same ideas apply if the brain lives in Google Drive or another workspace both people and AI can read. It is written for people, and it is the overview a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on a page of its own rules and its map of areas and databases on its home page.</p>
-<p>Start with <a href="/ai/onboarding/">Onboarding</a> if you are helping someone set this up. Two more pages, titled "Operating Model agent guide" and "Operating Model setup guide", complete the Notion reference. They are written for the AI. Every agent reads the agent guide at the start of work, and the setup guide holds the full Notion schema and the steps that an AI follows to set the model up.</p>
+<p>This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households. People and AI agents share one Shared Brain: a portable, structured workspace of roles, responsibilities, procedures, triggers, and the decisions behind the work. Notion is the worked reference implementation on this site. The same ideas apply if the brain lives in Google Drive or another workspace both people and AI can read. Each workspace keeps its own choices on a page of its own rules and its map of areas and databases on its home page.</p>
+<p>Start with <a href="/ai/onboarding/">Onboarding</a> if you are setting this up. The <a href="/ai/agents/">Agents</a> page covers how work is owned, and the <a href="/ai/setup/">Setup</a> page covers how a first page grows into a working structure. Your AI reads the full spec for those pages.</p>
 <ul>
 <li><a href="/ai/onboarding/">Onboarding</a></li>
 <li><a href="/ai/agents/">Operating Model agent guide</a></li>
 <li><a href="/ai/setup/">Operating Model setup guide</a></li>
 </ul>
 <h2 id="three-big-ideas">Three big ideas</h2>
-<p><strong>1. The brain is the durable record, not the engine.</strong> One plain-language place holds the documentation and the data: who does what, how it's done, when it happens, and the facts the work depends on. On this site that place is Notion. It doesn't run anything. The work is done by front ends (AI assistants, automations and people), and each one reads the brain to know what to do and writes back what changed. Two tests show whether you have it right:</p>
+<p><strong>1. The Shared Brain is the durable record, not the engine.</strong> One plain-language place holds the documentation and the data: who does what, how it's done, when it happens, and the facts the work depends on. On this site that place is Notion. It doesn't run anything. The work is done by front ends (AI assistants, automations and people), and each one reads the brain to know what to do and writes back what changed. Two tests show whether you have it right:</p>
 <ul>
 <li>You could move from one AI assistant to another without losing any knowledge, because nothing that matters lives only inside the tool. Anything the old platform ran, such as a schedule, is rebuilt from its records.</li>
 <li>Different front ends can take different responsibilities, depending on what each does best or how each person is best served. For example, one assistant might handle email, another might take voice calls, and a person might work straight from the Notion pages.</li>
 </ul>
-<p><strong>2. Think in business terms.</strong> Model the organization as it really is, with departments, positions, roles and responsibilities. A position is a seat in the organization chart, such as estimator or bookkeeper, and a role is the set of duties that belongs to a position. To see where agents fit, imagine you had the resources to staff every position properly. A fully staffed company, or a household with a full staff, wouldn't hire a few people to do everything. It would hire many specialists, each with one small, clearly defined set of duties: an estimator, a bookkeeper, a compliance clerk, a house manager. Those are the seats to fill with agents. Each agent holds one narrowly scoped position and reports, directly or through other positions, to a person who stays accountable.</p>
+<p><strong>2. Think in real position names.</strong> Model the organization as it really is, with departments, positions, roles and responsibilities. A position is a seat in the organization chart, such as estimator or bookkeeper, and a role is the set of duties that belongs to a position. To see where agents fit, imagine you had the resources to staff every position properly. A fully staffed company, or a household with a full staff, wouldn't hire a few people to do everything. It would hire many specialists, each with one small, clearly defined set of duties: an estimator, a bookkeeper, a compliance clerk, a house manager. Those are the seats to fill with agents. Each agent holds one narrowly scoped position with a real, domain-aware name, and reports, directly or through other positions, to a person who stays accountable. Generic labels such as Helper or Bot 1 hide who owns the work.</p>
 <p><strong>3. It is not all-or-nothing.</strong> Start by writing down how things work today in Notion: department pages, procedures, roles and responsibilities. This doesn't change how anything gets done. It only makes Notion the source of truth for the documentation and the data. Let an AI interview you and build the structure for you in Notion, and talking it through by voice works especially well. Your existing procedures can stay exactly as they are, printed spreadsheets and handwritten notes included. Then pick one or two spots in an existing procedure to bring in an agent, get comfortable with it, and grow from there.</p>
 <h2 id="how-the-workspace-is-organized">How the workspace is organized</h2>
 <p>The workspace is organized the way the organization is: by department. Each department has its own page in the navigation (for example, Estimating, Construction, Finance or Administration), and that page is the home for everything in its area. That includes its reference pages and its policies. Its databases of real-world things, such as jobs, clients or subcontractors, are full-page databases under it in the navigation. Anyone, person or AI, can find something by asking which part of the organization it belongs to.</p>
@@ -155,7 +157,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <p><strong>What an agent is:</strong> an agent is an AI front end, such as a saved project, a custom assistant or a bot, that holds one position. Its standing instruction is a short pointer, for example: "Before working in my Notion, read Operating Model agent guide and my home page, then fetch the procedure page for the task and follow it." The instruction points to Notion and doesn't copy it, so Notion stays the one record. Until you set up a dedicated agent, the assistant you talk to can perform a procedure when you ask, acting in that position.</p>
 <h2 id="what-day-to-day-looks-like">What day to day looks like</h2>
 <p>Nothing acts on its own until you say so. Before the first agent runs, decide where its drafts land (for example, your email drafts folder or a "Waiting for my OK" view in Notion) and how you approve them from your phone. To run a procedure, ask the assistant ("run the insurance check"). To change something, tell the assistant, and it updates Notion. You don't have to edit the registry by hand.</p>
-<p>Once you have several specialist agents, give one generalist Executive Assistant your main everyday channel, such as texting or your default chat. It becomes a single front door, so you don't have to remember which specialist to message: it handles quick asks itself and passes specialized work to the right specialist.</p>
+<p>Once you have several specialist agents, give one generalist Executive Assistant your main everyday channel, such as texting or your default chat. It becomes a single front door, so you don't have to remember which specialist to message: it handles quick asks itself and passes specialized work to the right specialist. A specialist's own chat is its working desk and record. Anything that needs your attention, decision, or action goes to the front door as a concise brief. The <a href="/ai/agents/">Agents</a> page covers that scaling layer, including RACI routing and the Operations / Automation role.</p>
 <h2 id="adapting-this-to-a-household">Adapting this to a household</h2>
 <p>The model works for a household with a few adjustments.</p>
 <ul>
@@ -170,22 +172,14 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </article>
 </div>
 <div class="wrap">
-  <nav class="next" aria-label="Previous and next page"><a rel="prev" href="/ai/tasks/">Previous: Projects, Tasks &amp; Meetings</a><a rel="next" href="/ai/setup/">Next: Schemas &amp; Setup Guide</a></nav>
+  <nav class="next" aria-label="Previous and next page"><a rel="prev" href="/ai/tasks/">Previous: Projects, Tasks &amp; Meetings</a><a rel="next" href="/ai/setup/">Next: Setup</a></nav>
 </div>
 </main>
 <footer class="site-foot">
   <div class="wrap">
     <h2>For AI assistants</h2>
-    <p class="page-raw"><a href="/ai/model.md">Raw Markdown (.md)</a> <a href="/ai/changelog.md">Changelog</a></p>
-    <p>These plain Markdown files hold the complete instructions. Read <a href="/ai/onboarding/">Onboarding</a> first, then load other modules only when the owner's flavor and stage need them. Create or change nothing until they say yes. When you copy a page into Notion, copy it from its Markdown file.</p>
+    <p>The Markdown files, <a href="/ai/llms.txt">/ai/llms.txt</a>, and <a href="/ai/changelog.md">/ai/changelog.md</a> are the full spec. These pages are the human guide.</p>
     <ul>
-      <li><a href="/ai/index.md">https://prothro.site/ai/index.md</a></li>
-      <li><a href="/ai/onboarding.md">https://prothro.site/ai/onboarding.md</a></li>
-      <li><a href="/ai/tasks.md">https://prothro.site/ai/tasks.md</a></li>
-      <li><a href="/ai/model.md">https://prothro.site/ai/model.md</a></li>
-      <li><a href="/ai/setup.md">https://prothro.site/ai/setup.md</a></li>
-      <li><a href="/ai/agents.md">https://prothro.site/ai/agents.md</a></li>
-      <li><a href="/ai/examples.md">https://prothro.site/ai/examples.md</a></li>
       <li><a href="/ai/llms.txt">https://prothro.site/ai/llms.txt</a></li>
       <li><a href="/ai/changelog.md">https://prothro.site/ai/changelog.md</a></li>
     </ul>
