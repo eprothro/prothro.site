@@ -54,7 +54,7 @@ The files:
 - [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors ($0 Google Drive as one plain doc for one job, Notion Free, existing workspace), interview guide, one-small-step guardrails, and the Day 2 no-connector loop.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing agent operating rules. The multi-agent scaling layer lives here, for a visitor who grows into several cooperating agents.
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing operating policies. The multi-agent scaling layer lives here, for a visitor who grows into several cooperating agents.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): **Load when** building or auditing the full Notion database schemas and relations.
 - [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later.
 - [Overview](https://prothro.site/ai/index.md): Landing page overview.
@@ -132,9 +132,9 @@ Onboarding is the first page to read. The rest are here when the work needs them
 - [Onboarding](https://prothro.site/ai/onboarding.md) (start here): The first conversation: your AI interviews you, looks without changing anything, and agrees on one small first step. [Web page](https://prothro.site/ai/onboarding/)
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): One connected Shared Brain for projects, tasks and meetings, with a light structure, team headquarters, and a maturity path. [Web page](https://prothro.site/ai/tasks/)
 - [How It Works](https://prothro.site/ai/model.md): The whole idea: roles, responsibilities, procedures, triggers and decisions in one Shared Brain, with Notion as the worked reference. [Web page](https://prothro.site/ai/model/)
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): One sample household's rules, three jobs traced from start to finish, a ten-minute voice interview, the weekly audit, a comparison of the main AI tools, and a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): One sample household's operating policies, three jobs traced from start to finish, a ten-minute voice interview, the weekly audit, a comparison of the main AI tools, and a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): The Notion schema and build reference, once onboarding has agreed on a step that needs it. [Web page](https://prothro.site/ai/setup/)
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): Standing agent rules, the agency ladder, and the multi-agent scaling layer. [Web page](https://prothro.site/ai/agents/)
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): Standing operating policies, the agency ladder, and the multi-agent scaling layer. [Web page](https://prothro.site/ai/agents/)
 - [Updates](https://prothro.site/ai/updates/): Human-scannable summary of playbook changes. Architectural notes for an AI live in [changelog.md](https://prothro.site/ai/changelog.md).
 
 ## How it fits together

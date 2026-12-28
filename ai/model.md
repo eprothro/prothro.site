@@ -8,7 +8,7 @@
 
 Last reviewed: December 26, 2026
 
-This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households. People and AI agents share one plain-language brain: roles, responsibilities, procedures, triggers, and the decisions behind the work. Notion is the worked reference implementation on this site. The same ideas apply if the brain lives in Google Drive or another workspace both people and AI can read. It is written for people, and it is the overview a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on a page of its own rules and its map of areas and databases on its home page.
+This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households. People and AI agents share one plain-language brain: roles, responsibilities, procedures, triggers, and the decisions behind the work. Notion is the worked reference implementation on this site. The same ideas apply if the brain lives in Google Drive or another workspace both people and AI can read. It is written for people, and it is the overview a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on an Operating policies page and its map of areas and databases on its home page.
 
 Start with [Onboarding](https://prothro.site/ai/onboarding.md) if you are helping someone set this up. Two more pages, titled "Operating Model agent guide" and "Operating Model setup guide", complete the Notion reference. They are written for the AI. Every agent reads the agent guide at the start of work, and the setup guide holds the full Notion schema and the steps that an AI follows to set the model up.
 
@@ -95,7 +95,7 @@ Once you have several specialist agents, give one generalist Executive Assistant
 
 The model works for a household with a few adjustments.
 
-- **More than one owner.** Both adults can be owners, each with a position of their own (Owner 1 and Owner 2). The household's own rules page says who approves what, and each procedure's approvals go to its accountable position.
+- **More than one owner.** Both adults can be owners, each with a position of their own (Owner 1 and Owner 2). The household's Operating policies page says who approves what, and each procedure's approvals go to its accountable position.
 - **Areas.** Start with three or four department pages, for example Money, Home, Family and Records. People sits under Family.
 - **Entity databases.** Create one for each kind of thing you look up often: Documents and IDs with expiration dates (under Records), Vehicles, Homes with their systems and maintenance, Accounts (with no Secret data), Activities and, if you keep notes or recordings of conversations such as a contractor walkthrough or a school conference, Meetings.
 - **First agent tasks.** Good first steps run on request: "What's expiring or due in the next 90 days?", a renewal reminder, or a maintenance check. Each creates a task only when something needs action.

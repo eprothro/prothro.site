@@ -8,21 +8,21 @@
 
 This page shows the Operating Model in use. It has three parts:
 
-1. A sample owner's operating rules page, showing how one owner overrides the defaults on the [Operating Model agent guide](https://prothro.site/ai/agents.md).
+1. A sample owner's Operating policies page, showing how one owner overrides the defaults on the [Operating Model agent guide](https://prothro.site/ai/agents.md).
 2. Three worked chains, each tracing a Role through its Responsibilities, Procedures and Triggers.
 3. Best practices from running the model, led by the voice interview pattern for standing up a new role or procedure.
 
 Everything here is illustrative. Names of people are replaced with positions (Owner 1, Owner 2), and the household examples are composites. Replace them with your own.
 
-## Sample: owner's operating rules
+## Sample: Operating policies
 
-The [Operating Model](https://prothro.site/ai/model.md) is written for any household or organization. Each workspace keeps its own choices on a page of its own rules, linked from its home page. Where a rule on that page differs from a default on the [Operating Model agent guide](https://prothro.site/ai/agents.md), the owner's page wins for that workspace. The sample below is one household's page.
+The [Operating Model](https://prothro.site/ai/model.md) is written for any household or organization. Each workspace keeps its own choices on an Operating policies page, linked from its home page. Where a rule on that page differs from a default on the [Operating Model agent guide](https://prothro.site/ai/agents.md), the owner's page wins for that workspace. The sample below is one household's page.
 
 This owner chose to let agents send some messages without asking first. That is this household's choice, not the default. Unless you decide otherwise, your agents only prepare drafts.
 
 ---
 
-### Household operating rules (sample)
+### Operating policies (household sample)
 
 This page holds this household's own choices for the operating model described on Operating Model. Where a rule here differs from a default on Operating Model agent guide, this page wins for this workspace.
 
@@ -272,7 +272,7 @@ Further reading:
 
 Writing at the right altitude slows the pile-up. The Operations / Automation role, the setup's IT guy, owns keeping the operating system healthy and current. The weekly audit is one of its procedures. In a multi-agent front end, a dedicated specialist can staff that role. In a single-AI setup, the one AI wears that role when it runs the procedure.
 
-Once a week, compare what's written in the brain with what's actually deployed, and review procedures against those prompt-engineering principles. Spot accumulated micro-rules, patched exceptions, and duplicated instructions across pages, then prune them or consolidate them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Read <https://prothro.site/ai/changelog.md>, evaluate new architectural recommendations against the owner's actual setup, and apply high-confidence, low-risk improvements within the owner's autonomy rules. Keep full notes in the role's own workspace. Escalate only lower-confidence or consequential questions through the front door, in plain language. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](#weekly-audit) in the sample rules is one way to run this.
+Once a week, compare what's written in the brain with what's actually deployed, and review procedures against those prompt-engineering principles. Spot accumulated micro-rules, patched exceptions, and duplicated instructions across pages, then prune them or consolidate them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Read <https://prothro.site/ai/changelog.md>, evaluate new architectural recommendations against the owner's actual setup, and apply high-confidence, low-risk improvements within the owner's autonomy rules. Keep full notes in the role's own workspace. Escalate only lower-confidence or consequential questions through the front door, in plain language. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](#weekly-audit) in the household sample is one way to run this.
 
 ### Choose the AI tools at the edges
 
@@ -329,11 +329,11 @@ Once you're past the first couple of procedures, two coordinating positions tend
 - Brings back the result, or the one question that needs the owner's decision.
 - Receives escalations from specialists. A specialist's own chat is its working desk and record, not a message the owner is assumed to see.
 
-**The Operations / Automation role (called the Automation Manager in the sample rules above).** This is the setup's IT guy. It owns keeping the operating system healthy and current, so the owner never has to become a Notion database administrator. The weekly audit is one of its procedures, not the role itself. It:
+**The Operations / Automation role (called the Automation Manager in the household sample above).** This is the setup's IT guy. It owns keeping the operating system healthy and current, so the owner never has to become a Notion database administrator. The weekly audit is one of its procedures, not the role itself. It:
 
 - **Turns decisions into records.** The owner says "check the insurance certificates on Fridays from now on", and the agent finds the right Trigger and updates it. It does the same for Roles, Responsibilities and Procedures.
 - **Keeps the other agents aligned.** When a rule changes, it finds every procedure and skill that relies on it, and it points out where two agents overlap or a job has no owner.
-- **Runs the weekly audit.** It compares what's written with what's actually running, reads <https://prothro.site/ai/changelog.md>, applies high-confidence, low-risk improvements within the owner's autonomy rules, keeps full notes in its own workspace, and escalates lower-confidence or consequential questions through the front door. The [weekly audit](#weekly-audit) in the sample rules is one example. See also [Prevent entropy as the setup grows](#prevent-entropy-as-the-setup-grows).
+- **Runs the weekly audit.** It compares what's written with what's actually running, reads <https://prothro.site/ai/changelog.md>, applies high-confidence, low-risk improvements within the owner's autonomy rules, keeps full notes in its own workspace, and escalates lower-confidence or consequential questions through the front door. The [weekly audit](#weekly-audit) in the household sample is one example. See also [Prevent entropy as the setup grows](#prevent-entropy-as-the-setup-grows).
 
 **When to add them.** Add the front door when you start to wonder which agent to ask. Staff the Operations / Automation role when keeping the records up to date starts to feel like a job. With one or two procedures, you don't need either as a dedicated seat: one AI can wear the IT-guy role when it runs the audit.
 
