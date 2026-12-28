@@ -893,6 +893,9 @@ dl {
 }
 
 .control > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   padding: 1.25rem 1.2rem 1.35rem;
   background: var(--sheet);
   border: 1px solid var(--rule);
@@ -934,7 +937,7 @@ dl {
 }
 
 .hub-note {
-  max-width: 40em;
+  max-width: none;
   margin-inline: auto;
   color: var(--ink-soft);
   font-size: 0.98rem;
