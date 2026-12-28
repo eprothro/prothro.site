@@ -4,17 +4,17 @@
 >
 > The last line of this file reads "End of setup.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
-> **Before you build anything,** follow [Onboarding](https://prothro.site/ai/onboarding.md): look at what the owner has, report what fits, and agree on one small first step. This page is an adaptable Notion schema blueprint. Load it when someone wants that level of structure.
+> **Before you build anything,** follow [Onboarding](https://prothro.site/ai/onboarding.md): look at what the owner has, report what fits, and agree on one small first step. This page is an adaptable Notion schema blueprint. Load it when someone wants that level of structure. If the owner's Shared Brain is in Google Drive, use [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) to build it. Use this page only as a reference for what each kind of record holds.
 >
-> Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model setup guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
+> Copy this page into the owner's Shared Brain only when the setup guide calls for it. When you do, title it "Operating Model setup guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
 
-Last reviewed: December 26, 2026
+Last reviewed: December 28, 2026
 
 This page is an adaptable reference blueprint for the operating model described on [Operating Model](https://prothro.site/ai/model.md), and for auditing or normalizing a workspace that already uses it. Pull from the schemas and relations when someone wants that level of structure. It is not a compliance checklist everyone has to implement. It is written for the AI agent doing that work and for anyone who wants the full picture. Read [Operating Model agent guide](https://prothro.site/ai/agents.md) first; everything here builds on it. Names, options and examples on this page are illustrative; replace them with the owner's own.
 
 ## Before you build
 
-Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page holds the assessment, interview, starting flavors, and the one-small-step guardrails. This page is the Notion schema blueprint to pull from when the approved step needs that structure. Don't run the schemas and numbered steps from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, [Onboarding](https://prothro.site/ai/onboarding.md) and the [setup guardrails](#guardrails) win.
+Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page holds the assessment, interview, starting flavors, and the one-small-step guardrails. This page is the Notion schema blueprint to pull from when the approved step needs that structure. Don't run the schemas and numbered steps from top to bottom. Use only the parts that the step the owner has approved needs. If a later step seems to ask for more than that, [Onboarding](https://prothro.site/ai/onboarding.md) and the [setup guardrails](#guardrails) win. For a Shared Brain in Google Drive, build with [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): each database becomes a Sheet tab, each row a record with a stable ID, each relation an ID or file link, and each page body a linked Doc.
 
 ## Move from one page to one chain
 
@@ -31,7 +31,7 @@ When the owner agrees to this step, tell them everything it adds, including any 
 | Outcome | A responsibility, with why it matters and what done looks like |
 | Done by | A position, its role, and the person or agent who holds it |
 | Starts when | A trigger |
-| Uses | Systems for the tools. Link to Notion pages and lists from the procedure's steps. |
+| Uses | Systems for the tools. Link to the Shared Brain's pages, Docs and lists from the procedure's steps. |
 | What the AI may do | The procedure's Autonomy |
 | Steps and Guardrails | The procedure page, in the layout the agent guide describes |
 | A table of facts, if there is one | An entity database under its area page (Step 4) |
@@ -72,15 +72,15 @@ These apply to most ways an AI connects to Notion. Your own tool's instructions 
 | **Trigger** | The replaceable "when" that starts a procedure: a schedule, an arriving email, a request or another event. | Could you change when or how it fires without rewriting the procedure's steps? |
 | **Skill** | Reusable know-how used by two or more procedures; otherwise it belongs in the procedure or on the role page. | Is it used by at least two procedures? |
 | **System** | A tool or service that procedures depend on and agents can reach. | Would losing access to it stop a procedure? |
-| **Agent** | An AI front end (a saved project, a custom assistant or a bot) with a standing instruction that points to the Notion pages, holding one position. | Is it a running front end that someone could message or schedule? |
+| **Agent** | An AI front end (a saved project, a custom assistant or a bot) with a standing instruction that points to the Shared Brain, holding one position. | Is it a running front end that someone could message or schedule? |
 
-**How they connect.** Every seat in the org chart is a position, held by one person or one agent. A position's roles are its job description. A platform's own "skills" are usually instruction files; they are pointers to a procedure page, or to a Skill record when two or more procedures share the text. A role belongs to one department and owns responsibilities (outcomes). A responsibility is delivered by procedures; each procedure is performed by a position, depends on systems and is started by triggers. In short: Position → Role → Responsibility → Procedure → Trigger, with Department grouping the roles. Every link runs both ways, so a position's page and an agent's page roll up everything they handle without a second list kept by hand.
+**How they connect.** Every seat in the org chart is a position, held by one person or one agent. A position's roles are its job description. A platform's own "skills" are usually instruction files; they are pointers to a procedure page, or to a Skill record when two or more procedures share the text. A role belongs to one department and owns responsibilities (outcomes). A responsibility is delivered by procedures; each procedure is performed by a position, depends on systems and is started by triggers. In short: Position → Role → Responsibility → Procedure → Trigger, with Department grouping the roles. Every link runs both ways, so a position's page and an agent's page roll up everything they handle without a second list kept by hand. This describes Notion. In Google Drive, store each link once and follow IDs in either direction.
 
 ## Positions, agents and accountability
 
 **Who holds a position.** Each position is held by exactly one person (**Held by**) or exactly one agent (**Held by (agent)**), never both, or it is vacant. A person may hold several positions; if you work alone, you hold every person-held position. Numbered seats (for example, "Estimator 1" and "Estimator 2") are useful once more than one person does the same job, so that a seat can be vacant or change holders without renaming.
 
-**Agents hold positions.** Each agent holds one position, and its roles, procedures and triggers come from that position. An agent's standing instruction is a pointer, for example: "Before working in my Notion, read Operating Model agent guide and my home page, then fetch the procedure page for the task and follow it." Until a dedicated front end exists, the assistant the owner talks to can perform a procedure on request, acting in that position. Narrow positions are the target. A broad position with roles in several departments is allowed while an existing setup is being normalized, and it is split when one part of its instructions crowds out another. The reporting chain of every agent position and external position ends at an internal position held by a person. An agent that coordinates other agents holds its own position, and its routing rules are one procedure of its own.
+**Agents hold positions.** Each agent holds one position, and its roles, procedures and triggers come from that position. An agent's standing instruction is a pointer, for example: "Before working in my Shared Brain, read Operating Model agent guide and my home page, then fetch the procedure page for the task and follow it." Until a dedicated front end exists, the assistant the owner talks to can perform a procedure on request, acting in that position. Narrow positions are the target. A broad position with roles in several departments is allowed while an existing setup is being normalized, and it is split when one part of its instructions crowds out another. The reporting chain of every agent position and external position ends at an internal position held by a person. An agent that coordinates other agents holds its own position, and its routing rules are one procedure of its own.
 
 **External positions.** A position's **Type** is Internal, or External for an outside party that performs a step in one of the organization's procedures (for example, a bookkeeper or an accountant). Clients, subcontractors and vendors that are only tracked are entities (People or Companies records), not positions. An external position is held by a People record and reports to an internal position.
 
@@ -101,7 +101,7 @@ The nine registry databases sit at the top level of the workspace. Entity databa
 - **Responsibilities:** one outcome each, owned by one role. The page body says why it matters and what done looks like, without naming tools.
 - **Procedures:** how a responsibility gets done. The page body holds the procedure's own steps.
 - **Triggers:** the replaceable "when". **Type** is Schedule, Email on arrival, On request or Other event. **Schedule or event** says exactly when, without naming a front end. **Current implementation** records how the trigger runs on its platform: the feature that runs it, its name and its id. An On request trigger needs no automation platform: the owner simply asks.
-- **Skills:** reusable know-how used by two or more procedures. The canonical text lives in Notion, and each front-end copy is a pointer.
+- **Skills:** reusable know-how used by two or more procedures. The canonical text lives in the Shared Brain, and each front-end copy is a pointer.
 - **Systems:** the tools and services that procedures depend on, each with an Access method (Connector, Browser, API or Manual), a status and notes. Examples are email, the calendar, the cloud drive, accounting software and a meeting recorder or notes tool.
 
 ### Starting schemas
@@ -229,7 +229,7 @@ In Phase A the owner's own position performs every procedure. Nothing about how 
 | A connector or integration, a calendar or a meeting recorder | System |
 | An orchestrator or dispatcher bot | Agent with its own position; its routing rules are one procedure |
 
-Record everything at its current Status before changing anything. Where one agent does several kinds of work, record one position with several roles for now, and propose splits using the automation rule above. Once a procedure page holds everything the old instructions said and the owner approves, rewrite that front end's instruction file as a pointer: "Fetch the procedure page at \[link\] and follow it. Record changes in Notion first, then implement them." Do this one routine at a time, and check its next run before the next. Where an existing routine conflicts with a default in the agent guide (for example, a routine that labels email), record the owner's choice on the workspace's Operating policies page rather than breaking the routine.
+Record everything at its current Status before changing anything. Where one agent does several kinds of work, record one position with several roles for now, and propose splits using the automation rule above. Once a procedure page holds everything the old instructions said and the owner approves, rewrite that front end's instruction file as a pointer: "Fetch the procedure page at \[link\] and follow it. Record changes in the Shared Brain first, then implement them." Do this one routine at a time, and check its next run before the next. Where an existing routine conflicts with a default in the agent guide (for example, a routine that labels email), record the owner's choice on the workspace's Operating policies page rather than breaking the routine.
 
 **Step 2. Interview the owner about today.** Ask, one topic at a time and by voice if the owner prefers:
 

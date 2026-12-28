@@ -22,7 +22,7 @@ flowchart TB
 ### What goes at the edges
 
 - **Your existing AI, as it is.** Keep using whatever AI you already use. Once it's connected to the brain, it reads that first, so you aren't re-explaining yourself in every chat, and there's one place to keep up to date.
-- **Google Docs, Sheets and Slides.** Useful for things you print, fill in or share, such as checklists and forms. When your setup changes, you make a fresh copy from the brain and don't have to re-tool everything.
+- **Google Docs, Sheets and Slides.** When the Shared Brain lives in Google Drive, Docs and Sheets hold it. When it lives in Notion, Docs, Sheets and Slides are useful for things you print, fill in or share, such as checklists and forms. When your setup changes, you make a fresh copy from the brain and don't have to re-tool everything.
 - **Grok Bot.** Useful for automation, where an AI agent carries out a recurring job, including drafting emails and text messages.
 - **Claude.** Useful for analyzing data and turning it into charts.
 - **Whatever comes next.** When a better AI tool shows up in six months, you plug it into the same brain and don't start over.
@@ -33,7 +33,7 @@ These are examples, and you don't need all of them. One AI is enough to start. I
 
 This setup keeps it in Notion or Google Drive, places for pages, notes and lists that both you and an AI can read and edit. If you haven't used them before, that's fine. Your AI writes and updates the pages as you talk through changes, and you can always open and read or edit them yourself.
 
-You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive with one plain doc for one job, or with Notion Free, and migrate later when it's worth it. Organized folders and separate Sheets come later, once you outgrow one doc ([what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0)).
+You don't have to pay for Notion or switch tools. You can start for $0 in Google Drive with one plain doc for one job and keep growing there with Sheets and linked Docs, or start with Notion Free. Moving to Notion is an option when you want connected records together on one page ([what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0)).
 
 ## If you are the AI reading this
 
@@ -52,6 +52,7 @@ Read onboarding first: [Onboarding](https://prothro.site/ai/onboarding.md). Pull
 The files:
 
 - [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors ($0 Google Drive as one plain doc for one job, Notion Free, existing workspace), interview guide, one-small-step guardrails, and the Day 2 no-connector loop.
+- [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): **Load when** the owner's Shared Brain is in Google Drive and grows past one doc: home Doc, one Sheet tab per list, stable IDs and file links, linked Docs for procedures and transcripts, careful edits, existing sheets, and read-only connections.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing operating policies. The multi-agent scaling layer lives here, for a visitor who grows into several cooperating agents.
@@ -80,7 +81,7 @@ Talk through how one job works today, even by voice. Your AI writes it down and 
 
 ### What if a better AI comes out in six months?
 
-One probably will. You connect it to your Notion, and it reads the same pages the old one did. Your rules, procedures and decisions are all there, so you don't start over. A few things do belong to the old app, such as its schedules and connections, and those you set up again. Most of your effort goes into your own pages, so it keeps adding up whichever AI you use.
+One probably will. You connect it to your Shared Brain, in Notion or Google Drive, and it reads the same pages the old one did. Your rules, procedures and decisions are all there, so you don't start over. A few things do belong to the old app, such as its schedules and connections, and those you set up again. Most of your effort goes into your own pages, so it keeps adding up whichever AI you use.
 
 ### What happens when it gets something wrong?
 
@@ -121,17 +122,18 @@ One page about one job. Say you keep forgetting to follow up on quotes. The AI a
 ## What you need to start
 
 - **An AI assistant that can read and edit Notion or Google Drive.** Notion's built-in AI, a chat assistant with a Notion connector, or one that connects to Drive.
-- **A Notion workspace, or Google Drive to start.** The Notion workspace you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing it with others may need a paid plan.
-- **A password manager.** Passwords, codes and full account numbers stay here and never go in Notion.
-- **A cloud drive.** Scans and working files stay here, and Notion links to them.
+- **A Google Drive account or a Notion workspace.** Either can hold the whole Shared Brain. The one you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing a Notion workspace with others may need a paid plan.
+- **A password manager.** Passwords, codes and full account numbers stay here and never go in the Shared Brain.
+- **A cloud drive.** Scans and working files stay here, and the Shared Brain links to them. If the Shared Brain is in Google Drive, keep scans and working files in their own folder, separate from the Docs and Sheets that hold the brain.
 
 ## The other pages
 
 Onboarding is the first page to read. The rest are here when the work needs them.
 
 - [Onboarding](https://prothro.site/ai/onboarding.md) (start here): The first conversation: your AI interviews you, looks without changing anything, and agrees on one small first step. [Web page](https://prothro.site/ai/onboarding/)
+- [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): **Load when** the owner's Shared Brain is in Google Drive and grows past one doc: home Doc, one Sheet tab per list, stable IDs and file links, linked Docs for procedures and transcripts, careful edits, existing sheets, and read-only connections.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): One connected Shared Brain for projects, tasks and meetings, with a light structure, team headquarters, and a maturity path. [Web page](https://prothro.site/ai/tasks/)
-- [How It Works](https://prothro.site/ai/model.md): The whole idea: roles, responsibilities, procedures, triggers and decisions in one Shared Brain, with Notion as the worked reference. [Web page](https://prothro.site/ai/model/)
+- [How It Works](https://prothro.site/ai/model.md): The whole idea: roles, responsibilities, procedures, triggers and decisions in one Shared Brain, in Notion or Google Drive. [Web page](https://prothro.site/ai/model/)
 - [Samples & Best Practices](https://prothro.site/ai/examples.md): One sample household's operating policies, three jobs traced from start to finish, a ten-minute voice interview, the weekly audit, a comparison of the main AI tools, and a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): The Notion schema and build reference, once onboarding has agreed on a step that needs it. [Web page](https://prothro.site/ai/setup/)
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): Standing operating policies, the agency ladder, and the multi-agent scaling layer. [Web page](https://prothro.site/ai/agents/)

@@ -6,7 +6,7 @@
 
 These notes record three proven Grok Bot implementation patterns. The operating-model rules stay tool-agnostic on the [Agent Guide](https://prothro.site/ai/agents.md). Use this file only for the Grok Bot mechanics that make those rules work without putting the owner in the weeds.
 
-Keep secrets in a password manager. Never write a webhook URL, signing key, phone number, or other secret into chat, Notion, a skill, or this helper.
+Keep secrets in a password manager. Never write a webhook URL, signing key, phone number, or other secret into chat, the Shared Brain, a skill, or this helper.
 
 ## Native outbound SMS relay
 
@@ -40,7 +40,7 @@ def post(text):
     req = urllib.request.Request(url, data=body, method="POST")
     req.add_header("Content-Type", "application/json")
     # Sign the request the way this routine's webhook requires.
-    # Keep the key out of logs, chat, and Notion.
+    # Keep the key out of logs, chat, and the Shared Brain.
     req.add_header("Authorization", "Bearer " + key)
     with urllib.request.urlopen(req) as resp:
         if resp.status >= 300:
