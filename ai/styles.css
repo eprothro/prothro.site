@@ -1432,11 +1432,6 @@ dl {
   list-style: none;
 }
 
-.prose .idea-recap > li,
-.prose .milestones > li {
-  padding-left: 0;
-}
-
 .prose .idea-recap > li + li,
 .prose .milestones > li + li {
   margin-top: 0;
@@ -2276,7 +2271,8 @@ details pre {
 
 /* ---------- Updates ---------- */
 
-.updates {
+.updates,
+.prose .updates {
   display: grid;
   gap: 1.35rem;
   margin: 0;
