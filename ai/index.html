@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-4">
-<script src="/ai/ui.js?v=20261228-4" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-5">
+<script src="/ai/ui.js?v=20261228-5" defer></script>
 <script src="/ai/copy.js?v=20261227-3" defer></script>
 </head>
 <body>
@@ -86,7 +86,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
     <figure class="brain-visual">
       <div class="brain-visual-board" role="img" aria-labelledby="brain-visual-title brain-visual-desc">
         <p class="sr-only" id="brain-visual-title">One Shared Brain that you and any AI can read</p>
-        <p class="sr-only" id="brain-visual-desc">You and any AI, such as ChatGPT, Claude, or Grok, read and operate from one portable workspace in Notion or Google Drive. The workspace holds rules, procedures, roles, and facts.</p>
+        <p class="sr-only" id="brain-visual-desc">You read, decide, and approve. The Shared Brain is your Notion or Google Drive, holding rules, procedures, roles, and facts. Your current AI, like ChatGPT, is enough on its own for everyday chat and writing. Claude, Grok Bot, Docs and Sheets, and whatever comes next are optional tools you add only when a job calls for them.</p>
         <div class="brain-you">
           <strong>You</strong>
           <span>read, decide, approve</span>
@@ -96,25 +96,36 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
           <strong>Your Notion or Google Drive</strong>
           <span>rules, procedures, roles, facts</span>
         </div>
-        <ul class="brain-ais">
-          <li><strong>ChatGPT</strong><span>any AI you already use</span></li>
-          <li><strong>Claude</strong><span>same brain, same pages</span></li>
-          <li><strong>Grok</strong><span>same brain, same pages</span></li>
-          <li><strong>Any later AI</strong><span>plug in, don’t start over</span></li>
-        </ul>
+        <div class="brain-toolbox">
+          <div class="brain-default">
+            <p class="brain-tool-kicker">Start here · enough on its own</p>
+            <strong>Your current AI (like ChatGPT)</strong>
+            <span>easy everyday chat, writing, and whatever you already use</span>
+            <span class="brain-default-note">With Google Drive or Notion, this is a complete start. You do not need a pile of extra tools.</span>
+          </div>
+          <div class="brain-optional">
+            <p class="brain-tool-kicker is-quiet">Optional · add only when a job calls for it</p>
+            <ul>
+              <li><strong>Claude</strong><span>visuals, data analysis, and charts</span></li>
+              <li><strong>Grok Bot</strong><span>automation, recurring jobs, email &amp; SMS</span></li>
+              <li><strong>Docs &amp; Sheets</strong><span>printable checklists and shareable files</span></li>
+              <li><strong>Whatever comes next</strong><span>plug in without starting over</span></li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <figcaption>One portable workspace in the middle. You and any AI can read it and work from it, so you stop re-explaining yourself.</figcaption>
+      <figcaption>Start with the AI you already use, plus Google Drive or Notion. Add other tools only when a job calls for them.</figcaption>
     </figure>
     <div class="edges">
       <h3>What goes at the edges</h3>
       <ul class="spokes">
-        <li><strong>Your existing AI, as it is</strong> <span>Keep using whatever AI you already use. Once it's connected to the brain, it reads that first, so you aren't re-explaining yourself in every chat, and there's one place to keep up to date.</span></li>
-        <li><strong>Google Docs, Sheets and Slides</strong> <span>Useful for things you print, fill in or share, such as checklists and forms. When your setup changes, you make a fresh copy from the brain and don't have to re-tool everything.</span></li>
-        <li><strong>Grok Bot</strong> <span>Useful for automation, where an AI agent carries out a recurring job, including drafting emails and text messages.</span></li>
-        <li><strong>Claude</strong> <span>Useful for analyzing data and turning it into charts.</span></li>
-        <li><strong>Whatever comes next</strong> <span>When a better AI tool shows up in six months, you plug it into the same brain and don't start over.</span></li>
+        <li><strong>Your current AI (like ChatGPT)</strong> <span>Easy to use, and already on hand. Keep using whatever AI you already chat with. Once it can read the Shared Brain, it looks there first, so you aren't explaining yourself again in every chat.</span></li>
+        <li><strong>Claude</strong> <span>Useful for visuals, data analysis, and charts, when a job needs that kind of work.</span></li>
+        <li><strong>Grok Bot</strong> <span>Useful for automation, recurring jobs, and email and SMS, when you want a job to keep running without starting from scratch each time.</span></li>
+        <li><strong>Docs &amp; Sheets</strong> <span>Optional. Handy for printable checklists and shareable files, when a specific job calls for something you can print, fill in, or send.</span></li>
+        <li><strong>Whatever comes next</strong> <span>Optional. When a better tool shows up later, you plug it into the same brain and don't start over.</span></li>
       </ul>
-      <p>These are examples, and you don't need all of them. One AI is enough to start. If you already use an AI and Google Workspace, you don't need a single new app—just these conventions to make what you already have more effective; add other tools only when a job calls for them. It helps to pick tools that can update their own setup from the brain, so you aren't copying every change into each one by hand (<a href="/ai/examples/#choose-the-ai-tools-at-the-edges">how the main options compare</a>).</p>
+      <p>These are examples, and you don't need all of them. The AI you already use, plus Google Drive or Notion, is enough to start. Add another tool only when a job actually calls for it. It helps to pick tools that can update themselves from the brain, so you aren't copying every change by hand (<a href="/ai/examples/#choose-the-ai-tools-at-the-edges">how the main options compare</a>).</p>
     </div>
     <div class="brain-home">
       <h3>Where the brain lives</h3>
@@ -127,16 +138,16 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
   <h2 id="ideas">Three big ideas</h2>
   <ol class="ideas">
     <li>
-      <h3>Keep what you know in one Shared Brain, not in the AI app</h3>
-      <p>The AI apps will keep changing, and you shouldn't be locked into whichever one is best today. Instead of putting your time into one app's settings and custom prompts, you talk through who does what, how it's done and the facts behind it. Your AI writes that down in plain pages. Those pages explain themselves to whatever AI you point at them, now or next year. People and AI do the work, and they write back what changed.</p>
+      <h3>One Shared Brain</h3>
+      <p>Keep how your life or business runs in one place you and any AI can read: your Notion or Google Drive. The AI apps will keep changing. What you write down stays yours, so you stop explaining yourself again in every chat.</p>
     </li>
     <li>
-      <h3>Think in real position names, not tool settings</h3>
-      <p>Picture the place fully staffed: a bookkeeper, an estimator, a house manager. Those are the seats an AI can fill. Each one has a real, domain-aware name and a small, clear set of duties, and answers to a person. Generic labels such as Helper or Bot 1 do not tell anyone who owns the work.</p>
+      <h3>Right tool for the job, no lock-in</h3>
+      <p>Start with the AI you already use. Add Claude, Grok Bot, Docs and Sheets, or whatever comes next only when a job actually needs it. Your pages stay in the Shared Brain, so switching tools does not mean starting over.</p>
     </li>
     <li>
-      <h3>It isn't all-or-nothing</h3>
-      <p>Talk through how one job works today, even by voice. Your AI writes it down and runs a step as a draft you approve. Refine it together, then add the next job when you trust the first. The rest can stay as it is.</p>
+      <h3>Start small, add as needed</h3>
+      <p>Write down one job that keeps coming back. Use it for real, tell your AI what felt off, then add the next piece when you are ready. You do not have to set up everything at once.</p>
     </li>
   </ol>
 </section>
@@ -200,7 +211,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <section class="wrap band" aria-labelledby="need">
   <h2 id="need">What you need to start</h2>
   <ul class="needs">
-    <li><strong>An AI assistant that can read and edit Notion or Google Drive</strong> <span>Notion's built-in AI, a chat assistant with a Notion connector, or one that connects to Drive.</span></li>
+    <li><strong>An AI assistant that can read and edit Notion or Google Drive</strong> <span>Notion's built-in AI, or a chat assistant that can open Notion or Drive.</span></li>
     <li><strong>A Notion workspace, or Google Drive to start</strong> <span>The Notion workspace you have is fine, and so is a new, empty one. You can create it after that first conversation. Sharing it with others may need a paid plan.</span></li>
     <li><strong>A password manager</strong> <span>Passwords, codes and full account numbers stay here and never go in Notion.</span></li>
     <li><strong>A cloud drive</strong> <span>Scans and working files stay here, and Notion links to them.</span></li>
