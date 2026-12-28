@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-11">
-<script src="/ai/ui.js?v=20261228-11" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-12">
+<script src="/ai/ui.js?v=20261228-12" defer></script>
 </head>
 <body>
 <a class="skip" href="#content">Skip to content</a>
@@ -146,27 +146,17 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </div>
 <p>Compared with the defaults, this owner changed four things: agents may send when they are highly confident of the owner’s intent; urgent requests reach the owner by text through one gatekeeping assistant; superseded document rows may be retired by the Records agent without asking; and escalations are written with a recommendation. Everything else records choices the defaults leave open, such as naming, notification channels, and where files live.</p>
 <h2 id="worked-chains">Three jobs, start to finish</h2>
-<p>Each example follows one real position from the area it belongs to down to what starts the work. The first is a small-business job. The next two are household jobs.</p>
-<h3 id="chain-1-a-subcontractor-insurance-check-small-business">A subcontractor insurance check</h3>
+<p>Each example follows one real position from the area it belongs to down to what starts the work. The first is a household job. The next is a small-business job. The last is another household job.</p>
+<h3 id="chain-2-the-monthly-spending-review-household">The monthly spending review</h3>
 <figure class="guide-visual trace-visual">
-  <p class="sr-only" id="trace-visual-title">The insurance check, from start to what the owner sees</p>
+  <p class="sr-only" id="trace-visual-title">The monthly spending review, from start to what the owners see and do</p>
   <ol class="trace-steps" aria-labelledby="trace-visual-title">
-    <li class="trace-step"><strong>What starts it</strong><span>The owner asks, “run the insurance check”, or later Mondays at 7:00 AM.</span></li>
-    <li class="trace-step"><strong>What the AI checks</strong><span>The companies on active jobs and each certificate’s expiration, flagging any that expire within 30 days or are missing.</span></li>
-    <li class="trace-step"><strong>What it prepares</strong><span>A drafted request and a task for each gap, with nothing sent without approval.</span></li>
-    <li class="trace-step"><strong>What the owner sees</strong><span>The results and the drafts to approve.</span></li>
+    <li class="trace-step"><strong>What starts it</strong><span>The 29th of each month, around 9:00 AM.</span></li>
+    <li class="trace-step"><strong>What the AI does</strong><span>Adds the new transactions and compares spending with the budget and last month.</span></li>
+    <li class="trace-step"><strong>What it prepares</strong><span>A warm review that flags unusual charges and asks about unclear ones.</span></li>
+    <li class="trace-step"><strong>What the owners see and do</strong><span>Read the review, reply with answers, and approve any budget change.</span></li>
   </ol>
 </figure>
-<p>This example traces one job for a sole-proprietor home builder. The names and tools are invented.</p>
-<ol class="chain">
-<li><strong>Area: Administration.</strong> Contracts, insurance, licenses, and compliance. The builder holds the Owner position and heads every area. The companies list, one page per subcontractor or vendor, lives under Administration. Jobs live under the area that runs the work, such as Construction.</li>
-<li><strong>Seat: Compliance Coordinator.</strong> Held by the Compliance agent. It reports to Owner. The builder stays accountable, because accountability always traces up to a person.</li>
-<li><strong>Outcome.</strong> Every subcontractor on an active job has a current certificate of insurance on file. An uninsured subcontractor exposes the business to claims and can delay a draw. Done looks like this: before coverage lapses, the owner has a drafted request to that company, and no one starts work without coverage on file.</li>
-<li><strong>Steps.</strong> List the companies on active jobs. Read each company’s insurance expiration. For any that expire within 30 days, or are missing, draft a request to the company’s contact. Create a task for each gap, related to the job. Report the results. Send nothing without approval. Until the agent performs the check, the Owner position does it by hand. Once the agent does it, it prepares drafts for approval.</li>
-<li><strong>What starts it.</strong> The owner asks, “run the insurance check.” Once the owner trusts the output, it can also run every Monday at 7:00 AM. Changing when it runs does not rewrite the steps.</li>
-</ol>
-<p>The outcome names no tool. Another person or AI could follow the steps cold. The facts live on the companies and jobs pages.</p>
-<h3 id="chain-2-the-monthly-spending-review-household">The monthly spending review</h3>
 <p>This household example is a composite. No real figures, links, or account details appear in it.</p>
 <ol class="chain">
 <li><strong>Area: Finance.</strong> Money, statements, budget, and accounts. Owner 1 heads the area.</li>
@@ -177,6 +167,16 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <li><strong>What starts it.</strong> The review runs monthly on the 29th around 9:00 AM. A reply in the review thread starts the reply steps. An owner asking Finances to change a budget line starts the budget update. The schedule can change without rewriting the steps.</li>
 </ol>
 <p>Owner 1 stays accountable at every step. The steps could be followed cold. No credentials or account numbers appear in the records.</p>
+<h3 id="chain-1-a-subcontractor-insurance-check-small-business">A subcontractor insurance check</h3>
+<p>This example traces one job for a sole-proprietor home builder. The names and tools are invented.</p>
+<ol class="chain">
+<li><strong>Area: Administration.</strong> Contracts, insurance, licenses, and compliance. The builder holds the Owner position and heads every area. The companies list, one page per subcontractor or vendor, lives under Administration. Jobs live under the area that runs the work, such as Construction.</li>
+<li><strong>Seat: Compliance Coordinator.</strong> Held by the Compliance agent. It reports to Owner. The builder stays accountable, because accountability always traces up to a person.</li>
+<li><strong>Outcome.</strong> Every subcontractor on an active job has a current certificate of insurance on file. An uninsured subcontractor exposes the business to claims and can delay a draw. Done looks like this: before coverage lapses, the owner has a drafted request to that company, and no one starts work without coverage on file.</li>
+<li><strong>Steps.</strong> List the companies on active jobs. Read each company’s insurance expiration. For any that expire within 30 days, or are missing, draft a request to the company’s contact. Create a task for each gap, related to the job. Report the results. Send nothing without approval. Until the agent performs the check, the Owner position does it by hand. Once the agent does it, it prepares drafts for approval.</li>
+<li><strong>What starts it.</strong> The owner asks, “run the insurance check.” Once the owner trusts the output, it can also run every Monday at 7:00 AM. Changing when it runs does not rewrite the steps.</li>
+</ol>
+<p>The outcome names no tool. Another person or AI could follow the steps cold. The facts live on the companies and jobs pages.</p>
 <h3 id="chain-3-a-weekly-health-and-habit-check-in-household">A weekly health and habit check-in</h3>
 <p>This example shows a role that was stood up with a voice interview. The habits, goals, and thresholds are invented. Health details belong only in the private workspace.</p>
 <ol class="chain">
