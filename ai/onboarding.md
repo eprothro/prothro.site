@@ -55,11 +55,34 @@ Agree on the right starting flavor for their situation. Don't push a heavier set
 
 | Flavor | When it fits | What you do now |
 | --- | --- | --- |
-| **$0 in Google Drive** | They want to try this with plain docs and folders, or they already live in Drive. | Start with one plain doc for one job. Add organized folders and Sheets only later, once they outgrow one doc. Migrate later only if it is worth it. Details: [what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0). |
+| **$0 in Google Drive** | They already live in Drive, or they want a free home they can keep using as the setup grows. | Start with one plain doc for one job. Add a Sheet and linked Docs only later, once they outgrow one doc, following [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). Details: [what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0). |
 | **Notion Free, 1-page start** | They are willing to try Notion, and one job is enough to prove the idea. | One page about one job. No databases yet. |
 | **Existing workspace, team setup, or AI agent stack** | They already have Notion, Drive, agents, or automations. | Fold into what they have. Leave working tools running. Load later modules only for the gaps that matter. |
 
-If they have no Notion account yet, the first page can sit in any document they already use.
+If they have no Notion account yet, the first page can sit in any document they already use. See the next section for how to recommend Google Drive or Notion.
+
+## Helping the owner choose between Google Drive and Notion
+
+Both Google Drive and Notion can run the whole Shared Brain. Google Drive is a complete home, and the owner can stay there as the setup grows. Recommend Notion when what the owner told you shows they would get real value from it, and explain that value in terms of their own work.
+
+**When Google Drive fits.** The owner already lives in Google, wants to avoid a new app or a new cost, and mostly expects to ask their AI for answers. A few jobs, a few lists, and one or two people usually work well there.
+
+**When Notion is worth it.** Look for these signs in the interview and in what you can see:
+
+- The owner runs several projects, clients or jobs at once, and keeps losing track of which tasks, meetings and decisions belong to which one.
+- The owner, or the people they work with, want to open something themselves and see everything about it, rather than asking the AI each time.
+- Several people share the work and need to see the same up-to-date tasks, statuses and history.
+- The owner already has a Notion workspace they like, or has outgrown the limits of Notion Free.
+
+**How to explain it.** Use one example from their own situation. For instance, to a contractor juggling several jobs: "Right now, to see where the Miller job stands, you check your texts, your notes and a spreadsheet. In Notion, you'd open the Miller job and see its open tasks, the notes from your last meeting, and what changed, all on one page. Your office manager would see the same page. In Google Drive, I can still pull that together for you by following links between a Sheet and several Docs."
+
+Give a clear recommendation and the reason for it, then let the owner decide. If Notion fits, say so plainly. If Google Drive fits, say that just as plainly and don't bring up paying for Notion again unless their situation changes.
+
+If you are recommending Notion, put the recommendation in the assessment you give at the end of the interview, alongside the first step, so the owner leaves knowing which tool you suggest and why.
+
+**Cost.** Separate the choice of tool from the decision to pay. The owner can try Notion on Notion Free and pay only if they need more room, want to share with other people, or need a paid feature. Notion Free is more limited once a second person joins the workspace, so a team that shares the work is the most common case for a paid plan. If they ask about cost, check the current pricing together with them, including how many people would need access. Don't quote a price from memory.
+
+**Later on.** Revisit the choice when the owner adds structure or says that keeping track of connected records has become hard. If they choose to stay in Google Drive, help them grow there with [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md).
 
 ## Report in plain English
 
@@ -117,12 +140,12 @@ Then do the job once with the owner watching. When they tell you what was off, u
 
 This loop is for a plain ChatGPT, Claude, or Grok user with no live Notion or Google Drive connector. The Shared Brain still works. The owner carries the doc in and out. You do not ask them to re-explain how things run.
 
-If you can already read and edit Notion or Drive, update the pages yourself. Use this loop only when you cannot open the owner's files.
+If you can already read and edit Notion or Drive, update the pages yourself. Use this loop when you cannot open the owner's files. If you can read their Google Drive files but cannot write to them, read the files yourself and give the owner the exact update to apply, as described in [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md).
 
 ### Start Day 2 in a new chat
 
 1. The owner opens a fresh chat.
-2. They paste the doc, attach an export, or share a link you can open. If you cannot open a link, ask them to paste or attach the text. Do not invent missing sections.
+2. They paste the doc, attach an export, or share a link you can open. If you cannot open a link, ask them to paste or attach the text. Do not invent missing sections. If the Shared Brain spans several files, ask for the home Doc and the files the job uses.
 3. They add a dead-simple starting line, then the job. A useful line is: `Read this Shared Brain and pick up where we left off. Don't ask me to re-explain how things run.`
 4. Read the pasted or attached Shared Brain first. Follow what is written. Ask only for what the doc does not already say.
 
@@ -139,6 +162,7 @@ If the owner forgets to paste the update back, the next chat is working from a s
 
 Create or change nothing until the owner says yes to that step, and then do only what was approved. After the assessment, load another module only when their flavor and stage actually need it:
 
+- [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) when the owner's Shared Brain is in Google Drive and they are ready to grow past one doc.
 - [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) when they want task, project, or meeting management, or to lay out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos.
 - [Operating model](https://prothro.site/ai/model.md) when you are designing roles, responsibilities, procedures, triggers, and accountability, or how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent guide](https://prothro.site/ai/agents.md) when you are connecting AI agents or setting standing operating policies.

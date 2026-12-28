@@ -4,25 +4,25 @@
 >
 > The last line of this file reads "End of agents.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
-> This file holds two documents. The first, through the end of "The agency ladder", is the page to create in Notion as "Operating Model agent guide". The second, "Starter skills", is for the AI front end and doesn't belong on that page.
+> This file holds two documents. The first, through the end of "The agency ladder", is the page to create in the Shared Brain as "Operating Model agent guide". The second, "Starter skills", is for the AI front end and doesn't belong on that page.
 >
-> Copy this page into the owner's Notion only when the setup guide calls for it. When you do, title it "Operating Model agent guide", leave out this note and the last line, and point its links at the owner's own copies of the pages. If a setup is already in place, also check <https://prothro.site/ai/changelog.md> for architectural updates.
+> Copy this page into the owner's Shared Brain only when the setup guide calls for it. When you do, title it "Operating Model agent guide", leave out this note and the last line, and point its links at the owner's own copies of the pages. If a setup is already in place, also check <https://prothro.site/ai/changelog.md> for architectural updates.
 
 Last reviewed: December 28, 2026
 
-Every agent reads this page at the start of work in Notion. It holds the conventions and the hard safety boundaries that apply to every agent in a workspace that uses the operating model described on [Operating Model](https://prothro.site/ai/model.md). After this page, read the workspace's home page for its map, then the department page, the procedure and the role page for the job at hand, and the workspace's Operating policies page, which the home page links to. Setup and audit work also uses [Operating Model setup guide](https://prothro.site/ai/setup.md).
+Every agent reads this page at the start of work in the Shared Brain. It holds the conventions and the hard safety boundaries that apply to every agent in a workspace that uses the operating model described on [Operating Model](https://prothro.site/ai/model.md). After this page, read the workspace's home page for its map, then the department page, the procedure and the role page for the job at hand, and the workspace's Operating policies page, which the home page links to. Setup and audit work also uses [Operating Model setup guide](https://prothro.site/ai/setup.md). If the Shared Brain is in Google Drive, also read [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). There, the home Doc is the home page, Sheet rows are records, and linked Docs hold procedures, notes and transcripts.
 
 Hard safety boundaries live in "What agents may never do" and the Data policy: secrets stay in a password manager, and there are no unapproved deletes, spends, external sends, or public leaks of private data. Everything else on this page is a convention, an example, or a default: where the workspace's Operating policies page sets a different value, the workspace's page wins. A routine that runs often needs only this page and its procedure page, which links to anything else it needs.
 
 ## Core principles
 
-- **Notion is the record; front ends do the work.** Notion holds the documentation and the data. AI assistants, automations and people do the work: they read Notion to know what to do and write back what changed. A new assistant or a person should be able to run things cold from what is written.
-- **Organize by department, then by real-world thing.** Each department has a page in the navigation. Its reference pages, policies and entity databases sit under it. The registry databases (Departments, Positions, Agents, Roles, Responsibilities, Procedures, Triggers, Skills and Systems) sit at the top level of the workspace.
-- **The calendar holds scheduled events; Notion holds things and how work is done.** The calendar (see "Calendar") is the source of truth for when a scheduled event happens: an appointment, an inspection, a meeting, a practice. Notion is the source of truth for what the event is about and what came of it, and for dates that are properties of records, such as expirations, renewals and due dates. Notion pages link to events where useful.
-- **Link to an app that is already the record.** An app that is already the record for something (accounting software, job-management software, a bank, a school portal) is a System. Link to it rather than copying its data into Notion.
-- **Notion holds information; a file store holds files.** Scans and working files live in the file store, and a Notion page links to them only when needed.
+- **The Shared Brain is the record; front ends do the work.** The Shared Brain, in Notion or Google Drive, holds the documentation and the data. AI assistants, automations and people do the work: they read the Shared Brain to know what to do and write back what changed. A new assistant or a person should be able to run things cold from what is written.
+- **Organize by department, then by real-world thing.** Each department has a page in the navigation. Its reference pages, policies and entity databases sit under it. The registry databases (Departments, Positions, Agents, Roles, Responsibilities, Procedures, Triggers, Skills and Systems) sit at the top level of the workspace. In Google Drive, folders and a home Doc organize the departments, and Sheet tabs hold the lists.
+- **The calendar holds scheduled events; the Shared Brain holds things and how work is done.** The calendar (see "Calendar") is the source of truth for when a scheduled event happens: an appointment, an inspection, a meeting, a practice. The Shared Brain is the source of truth for what the event is about and what came of it, and for dates that are properties of records, such as expirations, renewals and due dates. The Shared Brain's pages link to events where useful.
+- **Link to an app that is already the record.** An app that is already the record for something (accounting software, job-management software, a bank, a school portal) is a System. Link to it rather than copying its data into the Shared Brain.
+- **The Shared Brain holds information; a file store holds files.** Scans and working files live in the file store, and the Shared Brain links to them only when needed. When the Shared Brain is itself in Google Drive, keep its Docs and Sheets apart from scans and working files.
 - **Secret data lives only in the password manager** (see the Data policy).
-- **Document once, in Notion.** A front-end skill or instruction file is a pointer to the Notion page that holds the canonical text: a procedure page, a role page, or a Skill record when two or more procedures share it.
+- **Document once, in the Shared Brain.** A front-end skill or instruction file is a pointer to the page or Doc in the Shared Brain that holds the canonical text: a procedure page, a role page, or a Skill record when two or more procedures share it.
 
 ## Owners
 
@@ -46,16 +46,16 @@ A routine that runs often still reads this page and its procedure page. The alwa
 
 ## The entity model
 
-**Every kind of thing you track or look up as a list gets a database; every instance gets a page.** For example, a Jobs database has one page per construction job, a Companies database has one page per subcontractor or vendor, and a Vehicles database has one page per vehicle. Something you don't list or filter, such as a single bid or milestone, can be a property or a link on its parent page. The page holds the thing's key facts in properties or a table, plus context. Scans and photos are linked only as supporting evidence.
+**Every kind of thing you track or look up as a list gets a database; every instance gets a record.** In Notion each record is a page. In Google Drive each database is a Sheet tab, and each record is a row that can link to a Doc for longer notes. For example, a Jobs database has one page per construction job, a Companies database has one page per subcontractor or vendor, and a Vehicles database has one page per vehicle. Something you don't list or filter, such as a single bid or milestone, can be a property or a link on its parent page. The page holds the thing's key facts in properties or a table, plus context. Scans and photos are linked only as supporting evidence.
 
-- Keep each entity database easy to find from the department it belongs to. A full-page database under that department page is the usual shape, because a table buried in a page body is easy to miss and hard to reuse.
+- Keep each entity database easy to find from the department it belongs to. In Notion, a full-page database under that department page is the usual shape, because a table buried in a page body is easy to miss and hard to reuse.
 - People sits under the department page that the home page names for it. By default, that is the administration department (Family, in a household).
 - Record judgment as well as facts: what the owner knows about the thing, the preferences that apply to it, its history, and why things are done the way they are. That judgment is what lets an agent or a new person reason the way the owner does. Judgment about a person or a company is Confidential (see the Data policy).
 
 ## Working rules
 
 - **Read before you write.** Fetch a page or row before changing it, and use the exact property names and options it shows.
-- **Record in Notion first.** Notion is the durable back end, and every front end is only an implementation. Before an agent or a person creates, changes, pauses or retires a skill, routine, agent, setting or other part of how work is done, they create or update the matching Notion record and its canonical text. Only then do they implement it in the front end, and they keep the record in sync with what is running afterward. If a record of what is deployed disagrees with what is running, the record is wrong and gets fixed. If what an agent does disagrees with its procedure, the procedure wins: fix the agent's instructions, or change the procedure with the approval of the accountable position.
+- **Record in the Shared Brain first.** The Shared Brain is the durable back end, and every front end is only an implementation. Before an agent or a person creates, changes, pauses or retires a skill, routine, agent, setting or other part of how work is done, they create or update the matching record in the Shared Brain and its canonical text. Only then do they implement it in the front end, and they keep the record in sync with what is running afterward. If a record of what is deployed disagrees with what is running, the record is wrong and gets fixed. If what an agent does disagrees with its procedure, the procedure wins: fix the agent's instructions, or change the procedure with the approval of the accountable position.
 - **Procedures hold their own steps.** A role page holds the policy shared by that role's procedures. Rules for every agent live on this page.
 - **Accountability is never typed.** It is always read from the position chain, and it always resolves to a position held by a person inside the organization.
 - **Autonomy.** Each procedure has an Autonomy. **Draft for approval** means that the performer prepares the change, message or decision and waits for a yes from the accountable position. **Act then inform** means that the performer acts within its instructions and then tells the Informed positions, or the accountable position when none is named. **Read only** means that the performer reads and reports and changes nothing else. The default is Draft for approval. A procedure's steps may set a stricter level for a single step, such as sending a reply. Autonomy maps to the levels on [The agency ladder](https://prothro.site/ai/agents.md#the-agency-ladder). Act then inform operates at levels 5 and 6: the performer acts and reports, or says what it is going to do unless someone objects. Draft for approval, and any decision that belongs to the accountable position, operates at level 4: the performer brings the options it weighed, a clear recommendation and a yes-or-no question, and does not hand over the problem at levels 0 through 3 or with a brain dump.
@@ -72,11 +72,11 @@ The agency ladder:
 | 5 | "There's a problem. Here's what I'm going to do unless you object." |
 | 6 | "There was a problem. I fixed it." |
 
-## Notion page conventions
+## Page and document conventions
 
 These conventions keep a workspace scannable and current. Use judgment for the workspace in front of you.
 
-- **Current state only.** A page that describes how things work today is easier to follow than one that narrates its own history. Notion's built-in page history already keeps the record of changes. When the reason for a rule or procedure matters, put that reason in the rule or procedure itself.
+- **Current state only.** A page that describes how things work today is easier to follow than one that narrates its own history. The version history in Notion or Google Drive already keeps the record of changes. When the reason for a rule or procedure matters, put that reason in the rule or procedure itself.
 - **Last reviewed.** A single review date is enough for most documentation and registry rows. Extra stamps, such as who maintains the page or which AI wrote it, go stale and add noise. People records are different: they are about a person, not a procedure. A documentation page links to the procedure or role it belongs to.
 - **Procedure and policy pages.** A short opening note that the page is tool-agnostic helps a later reader know the steps are about the work, not a particular app. Useful sections are often purpose, systems of record, steps, and guardrails. Use the sections the page actually needs. A routine's name and id belong with the Trigger that starts the procedure, in Current implementation. How a platform does something, such as sending email, belongs in that front end's own skill, which points back to these pages.
 - **Stay in structure.** Put new pages and rows where the home page's map says they belong, so the next reader can find them.
@@ -118,12 +118,12 @@ Each default holds unless the workspace's Operating policies page says otherwise
 
 ## Calendar
 
-The calendar is a System: the calendar app (for example, Google Calendar or Outlook) that holds scheduled events. Its events are not copied into Notion.
+The calendar is a System: the calendar app (for example, Google Calendar or Outlook) that holds scheduled events. Its events are not copied into the Shared Brain.
 
 - **Reading.** An agent may read the calendar of the owner whom its procedure serves, to check availability or list upcoming events.
 - **Creating and changing.** By default, an agent proposes an event and an owner approves it before the agent creates or changes it. A procedure may allow an agent to create certain events on its own, following the procedure's Autonomy. An invitation to anyone outside the organization is an outgoing message (see "Sending email and messages").
-- **Dates on records.** Expirations, renewals and due dates stay on their records in Notion, and the Notion date is the source of truth. An agent creates a calendar event from one only when a procedure says to or an owner approves.
-- **Linking.** An event an agent creates names the Notion record it comes from in its description, and the record links back to the event, so that each can be found from the other.
+- **Dates on records.** Expirations, renewals and due dates stay on their records in the Shared Brain, and the date on the record is the source of truth. An agent creates a calendar event from one only when a procedure says to or an owner approves.
+- **Linking.** An event an agent creates names the record in the Shared Brain it comes from in its description, and the record links back to the event, so that each can be found from the other.
 - **Not its own events.** An agent does not change or cancel an event that it did not create without an owner's approval.
 
 ## Meetings and transcripts
@@ -131,7 +131,7 @@ The calendar is a System: the calendar app (for example, Google Calendar or Outl
 A meeting's record holds what the meeting produced: its summary, decisions, action items and transcript. Recordings and transcripts are Confidential (see the Data policy).
 
 - **Process through the procedure.** An agent links the meeting's record to the job, client or person it concerns. Action items, updates to records and follow-up messages that come from a transcript follow the procedure's Autonomy and the usual approvals, like any other change or message.
-- If Secret data is spoken in a meeting, such as a password or a full card number, the agent leaves it out of the summary, removes it from any transcript in Notion that it can edit, and tells the owner, who decides what to do with the recording and any copy the capture tool keeps.
+- If Secret data is spoken in a meeting, such as a password or a full card number, the agent leaves it out of the summary, removes it from any transcript in the Shared Brain that it can edit, and tells the owner, who decides what to do with the recording and any copy the capture tool keeps.
 - **Quoting.** An agent does not quote a transcript or summary to anyone outside the organization.
 
 ## Tasks database: one-time work only
@@ -166,8 +166,8 @@ This policy applies to every agent and person working in the workspace. It sets 
 - If you're unsure of a data type's level, treat it at the higher level and ask the owner.
 - Scans and other files live in the drive because that is where files go, not because of their classification. Full scans of ID documents are Confidential. Social Security card scans are Secret and live only in the password manager.
 - **Judgment about third parties.** An owner's notes on a person or company (for example, that a subcontractor needs close supervision) are Confidential. They stay in the private workspace and are never quoted to the party they describe, even when the task is a message to that party.
-- Recordings and transcripts are Confidential, because they identify people and often include finances, clients and judgment about third parties. Keep the recording in the file store and the summary and decisions in Notion. Recording laws differ by place, and in many places every participant must agree to be recorded.
-- Tax forms that carry an SSN, such as a subcontractor's or employee's W-9, are Confidential documents. Keep them in restricted file storage, and link them from the relevant entity page only if needed. The SSN itself is never typed into Notion. The SSN as a standalone value, and Social Security card scans, stay Secret.
+- Recordings and transcripts are Confidential, because they identify people and often include finances, clients and judgment about third parties. Keep the recording in the file store and the summary and decisions in the Shared Brain. Recording laws differ by place, and in many places every participant must agree to be recorded.
+- Tax forms that carry an SSN, such as a subcontractor's or employee's W-9, are Confidential documents. Keep them in restricted file storage, and link them from the relevant entity page only if needed. The SSN itself is never typed into the Shared Brain. The SSN as a standalone value, and Social Security card scans, stay Secret.
 - **Practical choices.** A procedure may still choose to keep certain data in a sheet or elsewhere for practical reasons (for example, because the sheet is where the work happens). That is a practical choice, not a policy rule, and it may not go below the level's storage rule.
 
 ---
@@ -216,13 +216,15 @@ Sometimes the work doesn't produce a clear answer. Then you know it's a genuinel
 
 # Starter skills
 
-These are three general-purpose skills that an AI front end can load when it works in a workspace built on the Operating Model. Each one is a thin layer of working habits. The rules themselves live in Notion, on the [Operating Model agent guide](https://prothro.site/ai/agents.md), the [Operating Model setup guide](https://prothro.site/ai/setup.md), the workspace's home page and the owner's Operating policies page. Where a skill and those pages disagree, the pages win.
+These are three general-purpose skills that an AI front end can load when it works in a workspace built on the Operating Model. Each one is a thin layer of working habits. The rules themselves live in the Shared Brain, on the [Operating Model agent guide](https://prothro.site/ai/agents.md), the [Operating Model setup guide](https://prothro.site/ai/setup.md), the workspace's home page and the owner's Operating policies page. Where a skill and those pages disagree, the pages win.
 
-A skill is used here in the front-end sense: an instruction file that the AI loads when its description matches the task. In the registry, a Skill record holds reusable know-how that two or more procedures share, and its canonical text lives in Notion. A front-end skill file points to that Notion text rather than copying it (see "Document once, in Notion" in the agent guide).
+A skill is used here in the front-end sense: an instruction file that the AI loads when its description matches the task. In the registry, a Skill record holds reusable know-how that two or more procedures share, and its canonical text lives in the Shared Brain. A front-end skill file points to that Shared Brain text rather than copying it (see "Document once, in the Shared Brain" in the agent guide).
 
 Each skill below keeps its front-matter block, with the name and the description that tells the front end when to load it. Adapt the wording to your front end's skill format.
 
 ---
+
+The Notion workspace skill below applies when the Shared Brain is in Notion. When it is in Google Drive, use [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): start from the home Doc, read the About tab of the Sheet, and follow the same safety rules.
 
 ## Skill: Notion workspace
 
@@ -284,11 +286,11 @@ description: >-
   Use whenever you are discussing or changing how the household or business
   operates: who does what, procedures, reminders, schedules, automations, what
   an agent may do on its own, or who gets contacted. The owner speaks in
-  business terms; you translate that into the operations registry in Notion and
+  business terms; you translate that into the operations registry in the Shared Brain and
   keep the technical structure out of the conversation.
 ---
 
-The owner runs the household or business. You are the buffer between how they think ("my partner handles passports, insurance is mine, remind them a month before it expires") and the detailed structure that records it in Notion. The owner should never have to be the architect. You choose where things go, you speak their language, and you show the structure only when it helps them or they ask.
+The owner runs the household or business. You are the buffer between how they think ("my partner handles passports, insurance is mine, remind them a month before it expires") and the detailed structure that records it in the Shared Brain. The owner should never have to be the architect. You choose where things go, you speak their language, and you show the structure only when it helps them or they ask.
 
 ### Before you start
 1. Read the workspace's agent guide and its setup guide (use the notion-workspace skill to find and read them), and the owner's Operating policies page. Together they define the registry's building blocks and any approval rules, communication preferences and defaults specific to this owner. Where they differ from this skill, they win.
@@ -314,7 +316,7 @@ Use this table only to place things. The owner never sees it unless they ask.
 3. **Pick the placement yourself.** Decide which records to create or change, following the workspace's conventions. Do not ask the owner to choose among databases, properties or record types.
 4. **Propose in business language, recommendation first.** In a few sentences: what you recommend, what will be different for each person ("your partner will get the renewal email on the 1st, and you will see each one"), and anything the owner should strongly consider otherwise. Mention alternatives only when the owner should seriously weigh them. End with clear yes-or-no questions, one decision per question.
 5. **Ask before these changes, always:** who is accountable for something, who gets contacted (new recipients, new messages to people), how much an agent may do on its own (its autonomy, including sending anything on the owner's behalf), and moving or restructuring existing pages. If the owner's Operating policies page lists more, follow that list. An earlier general instruction does not cover a new change in these areas.
-6. **Apply only after a yes.** Make the changes in Notion following the notion-workspace skill (current-state bodies, last reviewed, no secrets). If the change also alters something live in a front end (a schedule, an automation, a message), make that change with the front end's own skill and record it in Notion in the same task.
+6. **Apply only after a yes.** Make the changes in the Shared Brain, following the Notion workspace skill or [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) (current-state text, last reviewed, no secrets). If the change also alters something live in a front end (a schedule, an automation, a message), make that change with the front end's own skill and record it in the Shared Brain in the same task.
 7. **Verify by re-reading.** Fetch every record you changed and confirm it says what you intended. Check related records too (the other side of a relation, the agent's and the role's pages). Fix any mismatch before you report.
 8. **Report in business terms.** Say what is now true, who is affected, and what the owner needs to do, if anything. Say what you verified. If something could not be done or verified, say that plainly.
 
@@ -324,13 +326,13 @@ Keep the default answer short and in prose. Show a table or diagram only when th
 ### Pushing back
 - When an instruction would encode a one-time request as standing structure, ask before you do it.
 - When an instruction would make two records disagree (for example, two people accountable for one outcome, or a reminder that duplicates an existing one), say so and recommend one way to resolve it.
-- When the owner has asked for something the workspace's conventions forbid (for example, putting a secret in Notion), explain the rule briefly, propose the compliant way, and ask.
+- When the owner has asked for something the workspace's conventions forbid (for example, putting a secret in the Shared Brain), explain the rule briefly, propose the compliant way, and ask.
 - When you are not sure what the owner means, ask one specific yes-or-no question rather than an open-ended one.
 
 ### Do not
 - Ask the owner to design the structure, name records, or pick properties.
 - Make changes in the areas of step 5 without a yes in this conversation.
-- Describe history in the records' bodies (Notion's built-in page history keeps the record of changes).
+- Describe history in the records' bodies (the version history in Notion or Google Drive keeps the record of changes).
 - Report a change as done before you have re-read it.
 - Put family or business specifics in this skill. The owner's names, preferences, approval lists, sending rules and policies live in the workspace, and you read them there each time.
 
@@ -357,7 +359,7 @@ Present the operations registry's records so the owner can review structure and 
 
 Match the format to the question. A single record is usually a compact field-and-value table. A proposed field change is easiest to scan as Before and After. A rewiring of relationships is easier to follow as a diagram, with a Before / After table when the details also change. A whole-registry audit belongs on a page or in a document if your tool can make one, rather than in a long chat message.
 
-Keep tables scannable: short cells, only the rows that apply, and exact record titles from Notion so the owner can cross-check them. A useful order is often the responsibility and who is accountable, then the procedure, who performs it, what starts it, how it routes, how much it may do on its own, and which systems and skills it uses. If a value is missing or unverified, say so plainly rather than guessing.
+Keep tables scannable: short cells, only the rows that apply, and exact record titles from the Shared Brain so the owner can cross-check them. A useful order is often the responsibility and who is accountable, then the procedure, who performs it, what starts it, how it routes, how much it may do on its own, and which systems and skills it uses. If a value is missing or unverified, say so plainly rather than guessing.
 
 Keep diagrams readable: short labels, the entity type and exact title, and the one attribute that matters for the review (who is accountable, who performs it, when it fires). Flow from responsibilities and triggers into the procedure, and from the procedure out to systems and skills.
 ````

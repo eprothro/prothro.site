@@ -12,6 +12,8 @@ Align with them on the right starting flavor for their situation (for example, $
 
 The core is the Shared Brain: one portable, structured workspace, in Notion or Google Drive, that the owner and any single AI can read and operate. One AI reading that workspace is enough to start. Do not open with specialists, routing, a front door, or multi-agent scaffolding.
 
+Google Drive and Notion can each hold the whole Shared Brain. If the owner's Shared Brain is in Google Drive and they are ready to grow past one doc, load [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). Help the owner choose between the two based on their own situation, as described in onboarding.
+
 If the owner has no live Notion or Google Drive connector, use the Day 2 loop on onboarding: they paste or attach the doc in a fresh chat, and you give them the updated section to drop back in.
 
 Multi-agent RACI routing, generalist-to-specialist delegation, two-tier outbound comms, always-loaded specialist ownership, and the Operations / Automation role are an optional later scaling layer. Load that layer only when the owner grows into several cooperating agents. A single AI reading one workspace does not need it. When that one AI runs the weekly anti-entropy audit procedure, it simply wears the Operations / Automation role.
@@ -29,11 +31,12 @@ Recommended prompt for the owner to give you:
 ## Progressive reading map
 
 - [Onboarding](https://prothro.site/ai/onboarding.md) — **Start here (read first):** Shared Brain mental model, start with one AI, tool-agnostic flavors ($0 Google Drive as one plain doc for one job, Notion Free, existing workspace), interview guide, one-small-step guardrails, and the Day 2 no-connector loop. Multi-agent routing is only a later growth path.
+- [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) — **Load when** the owner's Shared Brain is in Google Drive and grows past one doc: home Doc, one Sheet tab per list, stable IDs and file links, linked Docs for procedures and transcripts, careful edits, existing sheets, and read-only connections.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md) — **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md) — **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing operating policies. This is also the optional later scaling layer: front-door RACI routing, specialist delegation, two-tier outbound comms, always-loaded ownership, and the Operations / Automation role. Do not build that layer on Day 1 for a single-AI owner.
-- [Schemas & Setup Guide](https://prothro.site/ai/setup.md) — **Load when** building or auditing the full Notion database schemas and relations.
-- [Samples & Best Practices](https://prothro.site/ai/examples.md) — **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later.
+- [Schemas & Setup Guide](https://prothro.site/ai/setup.md) — **Load when** building or auditing the full Notion database schemas and relations. For Google Drive, use [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) instead.
+- [Samples & Best Practices](https://prothro.site/ai/examples.md) — **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later, and the owner can stay in Drive.
 - [Overview](https://prothro.site/ai/index.md) — Landing page overview, anchored on the Shared Brain and the starting prompt.
 - [Changelog](https://prothro.site/ai/changelog.md) — Architectural updates for an adopter's AI.
 

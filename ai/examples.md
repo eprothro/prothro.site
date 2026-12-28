@@ -16,7 +16,7 @@ Everything here is illustrative. Names of people are replaced with positions (Ow
 
 ## Sample: Operating policies
 
-The [Operating Model](https://prothro.site/ai/model.md) is written for any household or organization. Each workspace keeps its own choices on an Operating policies page, linked from its home page. Where a rule on that page differs from a default on the [Operating Model agent guide](https://prothro.site/ai/agents.md), the owner's page wins for that workspace. The sample below is one household's page.
+The [Operating Model](https://prothro.site/ai/model.md) is written for any household or organization. Each workspace keeps its own choices on an Operating policies page, linked from its home page. Where a rule on that page differs from a default on the [Operating Model agent guide](https://prothro.site/ai/agents.md), the owner's page wins for that workspace. The sample below is one household's page. This household keeps its Shared Brain in Notion; a household in Google Drive keeps the same choices in Docs and Sheets.
 
 This owner chose to let agents send some messages without asking first. That is this household's choice, not the default. Unless you decide otherwise, your agents only prepare drafts.
 
@@ -70,7 +70,7 @@ The Operations / Automation role is this household's IT guy: it owns keeping the
 
 #### Org chart
 
-Owner 1 and Owner 2 each hold an owner position. Every position held by an agent reports to Owner 1. In the chart, an arrow points from a position to the position it reports to. The chart is drawn from the Positions database (Held by, Held by (agent) and Reports to) and is updated whenever a position or a reporting line changes (the "Record in Notion first" rule).
+Owner 1 and Owner 2 each hold an owner position. Every position held by an agent reports to Owner 1. In the chart, an arrow points from a position to the position it reports to. The chart is drawn from the Positions database (Held by, Held by (agent) and Reports to) and is updated whenever a position or a reporting line changes (the "Record in the Shared Brain first" rule).
 
 ```mermaid
 flowchart BT
@@ -190,13 +190,13 @@ This example shows a role that was stood up with a voice interview (see "Best pr
 3. **Agent position: Health Manager.** Held by (agent): Health. Reports to: Owner 1. Type: Internal.
 4. **Role: Health Manager.** Position: Health Manager. Department: Health. Purpose: "Helps each person keep the habits they chose, and learns over time what works for them."
 5. **Accountable position: Owner 1, derived.**
-6. **Agent: Health.** Position: Health Manager. Has access to: the Health database in Notion and the owner's chat.
+6. **Agent: Health.** Position: Health Manager. Has access to: the Health list in the Shared Brain and the owner's chat.
 7. **Responsibilities (outcomes).**
    - "Each person knows whether they are keeping the habits they chose, and small slips are noticed early." Why it matters: a habit only shows whether it works if it is kept long enough to judge, and a missed day is easier to recover from when someone notices it soon. Done looks like: once a week, each person gets a short check-in that says what they planned, what they logged, and one question about anything that got in the way.
    - "The household's picture of what works for each person stays current." Why it matters: the check-ins are only useful if they reflect each person's current goals, routines and preferences. Done looks like: each person's Health Profile records their goals, current habits, what they are trying to find out, and what they have decided to stop.
 8. **Procedures.**
-   - *Weekly habit check-in* (fulfills the first responsibility). Performed by: Health Manager. Depends on: Notion. Autonomy: Act then inform. Steps, summarized: (1) read each person's Health Profile for the habits they chose and what they are trying to find out; (2) read the week's log of what they reported; (3) compare the two, and note missed days and anything the person said about them; (4) send a short check-in in the owner's chat: what was planned, what was logged, and one question; (5) record the reply on the person's profile or log. Guardrails: follow the data policy; health information is Confidential; do not give medical advice beyond what the profile records; never shame a missed day.
-   - *Update the Health Profile* (fulfills the second responsibility). Performed by: Health Manager. Depends on: Notion. Autonomy: Draft for approval. Steps, summarized: (1) when a person states a new goal, habit or preference, or decides to stop one, propose the change to their profile; (2) when several weeks of check-ins show a consistent pattern, propose what it suggests, with the reasoning; (3) make the change only after the person approves it. Guardrails: never change a goal without the person's approval.
+   - *Weekly habit check-in* (fulfills the first responsibility). Performed by: Health Manager. Depends on: the Shared Brain. Autonomy: Act then inform. Steps, summarized: (1) read each person's Health Profile for the habits they chose and what they are trying to find out; (2) read the week's log of what they reported; (3) compare the two, and note missed days and anything the person said about them; (4) send a short check-in in the owner's chat: what was planned, what was logged, and one question; (5) record the reply on the person's profile or log. Guardrails: follow the data policy; health information is Confidential; do not give medical advice beyond what the profile records; never shame a missed day.
+   - *Update the Health Profile* (fulfills the second responsibility). Performed by: Health Manager. Depends on: the Shared Brain. Autonomy: Draft for approval. Steps, summarized: (1) when a person states a new goal, habit or preference, or decides to stop one, propose the change to their profile; (2) when several weeks of check-ins show a consistent pattern, propose what it suggests, with the reasoning; (3) make the change only after the person approves it. Guardrails: never change a goal without the person's approval.
 9. **Triggers.**
 
 | Trigger | Type | Schedule or event | Current implementation | Starts |
@@ -226,7 +226,7 @@ When standing up a new role or procedure, have the AI interview the owner out lo
 3. **Capture judgment, not only steps.** The reasons behind decisions, preferences and exceptions are what let an agent act the way the owner would.
 4. **The AI turns the conversation into a draft**: the Role, its Responsibilities (each with why it matters and what done looks like), and each Procedure with numbered steps, systems and guardrails, plus the Trigger that starts it. Platform details stay off the procedure.
 5. **The owner reviews the draft** and corrects it before anything is built. The AI asks yes-or-no questions about each part, leading with its recommendation.
-6. **Record the approved version in Notion first**, then set up the front end to point to it.
+6. **Record the approved version in the Shared Brain first**, then set up the front end to point to it.
 
 **Why it works.** The owner talks, and the AI does the structuring. The owner never has to learn the registry's terms or design databases. A short conversation also surfaces the exceptions and preferences that decide whether an agent is trusted with the work.
 
@@ -243,7 +243,7 @@ When standing up a new role or procedure, have the AI interview the owner out lo
 - A procedure says what to do and names its systems of record by description. It does not name a routine, a bot setting or a platform feature.
 - How a trigger runs on its platform (the feature, its name and its id) goes in the Trigger's Current implementation property.
 - How an agent is wired on its front end goes in the Front-end setup section of its Agent page, described as the capabilities it needs.
-- How a platform does something, such as sending email, goes in that front end's own skill, which points back to Notion.
+- How a platform does something, such as sending email, goes in that front end's own skill, which points back to the Shared Brain.
 - This is what lets the owner move to a different AI without rewriting the procedures.
 
 ### Prevent entropy as the setup grows
@@ -280,8 +280,8 @@ Once a week, compare what's written in the brain with what's actually deployed, 
 
 **What to look for in a tool:**
 
-- **It can read and edit Notion.** Then its own instructions can be a short pointer to your pages, and the rules stay in one place.
-- **It can set itself up and keep itself up to date.** When a procedure changes, you say so once. The AI updates the Notion record first, and then its own skills, schedules and triggers to match. You approve the change and don't copy and paste it.
+- **It can read and edit the Shared Brain, in Notion or Google Drive.** Then its own instructions can be a short pointer to your pages, and the rules stay in one place.
+- **It can set itself up and keep itself up to date.** When a procedure changes, you say so once. The AI updates the Shared Brain first, and then its own skills, schedules and triggers to match. You approve the change and don't copy and paste it.
 - **It can start work without you,** on a schedule or when something arrives, if the job calls for that.
 - **It asks first** before it sends, spends or deletes anything.
 
@@ -289,12 +289,12 @@ Once a week, compare what's written in the brain with what's actually deployed, 
 
 | Tool | Good for | Watch for |
 | --- | --- | --- |
-| **Grok Bot** | Setting itself up from a conversation. It can create and update its own skills, routines and schedules from what's written in Notion. It suits recurring work, work that starts when something arrives, and drafting emails and text messages, and several bots can hand work to each other. | It needs a paid plan, and there is no permanent free tier. After you change a procedure, ask it to update itself, or give it a routine that checks Notion for changes. |
-| **Claude** | Analyzing data, making charts, reasoning through complicated questions and writing clearly. It connects to Notion, can help write its own skills, and can run scheduled tasks on paid plans. | Project instructions and custom setups have usually needed more upkeep by hand. Keep them to a short pointer to Notion. |
+| **Grok Bot** | Setting itself up from a conversation. It can create and update its own skills, routines and schedules from what's written in the Shared Brain. It suits recurring work, work that starts when something arrives, and drafting emails and text messages, and several bots can hand work to each other. | It needs a paid plan, and there is no permanent free tier. After you change a procedure, ask it to update itself, or give it a routine that checks the Shared Brain for changes. |
+| **Claude** | Analyzing data, making charts, reasoning through complicated questions and writing clearly. It connects to Notion, can help write its own skills, and can run scheduled tasks on paid plans. | Project instructions and custom setups have usually needed more upkeep by hand. Keep them to a short pointer to the Shared Brain. |
 | **ChatGPT** | General chat and voice. Many people already know it, so it's a good place to start if it's what you use. It can connect to Notion and run scheduled tasks. | You edit a project's instructions by hand in its settings, so they easily become a silo. Custom GPTs were retired for most accounts in December 2026, and instructions kept only there had to be moved. |
 | **Notion AI** | Quick edits, summaries and questions, right inside the brain, with nothing to connect. | Regular use needs a Business or Enterprise plan. On those plans its custom agents can run on a schedule and handle email, but text messages and work that mostly happens in other apps usually fit better elsewhere. |
 
-You don't have to pick only one, and the one you already use is a fine place to start. Whichever you use, keep the rules in Notion and give each tool a short pointer to them. A change is then made once, and a new tool starts from the same pages.
+You don't have to pick only one, and the one you already use is a fine place to start. Whichever you use, keep the rules in the Shared Brain and give each tool a short pointer to them. A change is then made once, and a new tool starts from the same pages.
 
 ### What it costs and how to start for $0
 
@@ -304,32 +304,32 @@ These prices are a snapshot from December 2026, in US dollars before tax, for on
 
 | Setup | What you use | Cost | What you get |
 | --- | --- | --- | --- |
-| **Start for $0** | One plain Google Doc for one job, or Notion Free (if it's only you), plus Claude Free or ChatGPT Free. | $0/mo | A way to test the brain idea and write down your first job, with no commitment. A new one-person Notion Free account is capped at 5,000 blocks (1,000 if you add a second workspace member). Each paragraph, list item or table row counts as a block. Google Drive avoids that limit. Organized folders and separate Sheets are the later growth shape, added only once the owner outgrows one doc. |
-| **Everyday solo setup** | Notion Plus ($10/mo billed yearly, $12 monthly), plus Claude Pro ($20/mo, or $17/mo billed yearly) or ChatGPT Plus ($20/mo), plus Google Docs and Sheets. | About $27–$32/mo, or about $20/mo if you stay on Drive | Unlimited Notion blocks, scheduled tasks, and stronger analysis and visuals. |
-| **Full multi-agent setup** | Notion Plus ($10/mo billed yearly), plus Grok Premium ($30/mo, or $25/mo billed yearly), plus Google Docs and Sheets. Claude Pro ($20/mo) is optional, for deep analysis and charts. | About $35–$60/mo, or about $95–$130/mo if heavy use of several bots moves you up to Grok Super ($100/mo, or $84/mo billed yearly) | Bots that set themselves up and can keep their own skills and routines in step with Notion, bots that hand work to each other, easier email and text message workflows, and each tool doing what it's best at. |
+| **Start for $0** | One plain Google Doc for one job, or Notion Free (if it's only you), plus Claude Free or ChatGPT Free. | $0/mo | A way to test the brain idea and write down your first job, with no commitment. A new one-person Notion Free account is capped at 5,000 blocks (1,000 if you add a second workspace member). Each paragraph, list item or table row counts as a block. Google Drive avoids that limit. A Sheet with tabs and linked Docs is the later growth shape in Google Drive, added only once the owner outgrows one doc. |
+| **Everyday solo setup** | Notion Plus ($10/mo billed yearly, $12 monthly), plus Claude Pro ($20/mo, or $17/mo billed yearly) or ChatGPT Plus ($20/mo), plus Google Docs and Sheets. | About $27–$32/mo, or about $20/mo if you stay on Drive | Unlimited Notion blocks, with each project's tasks, meeting notes and history together on its page; scheduled tasks; and stronger analysis and visuals. |
+| **Full multi-agent setup** | Notion Plus ($10/mo billed yearly), plus Grok Premium ($30/mo, or $25/mo billed yearly), plus Google Docs and Sheets. Claude Pro ($20/mo) is optional, for deep analysis and charts. | About $35–$60/mo, or about $95–$130/mo if heavy use of several bots moves you up to Grok Super ($100/mo, or $84/mo billed yearly) | Bots that set themselves up and can keep their own skills and routines in step with the Shared Brain, bots that hand work to each other, easier email and text message workflows, and each tool doing what it's best at. |
 
 Notion Plus is priced per member, so a second member adds to the cost. Among the free plans, Claude can connect to both Google Drive and Notion. ChatGPT Free is more limited there, so you may need to paste text in or upload files.
 
-#### Starting in Google Drive before paying for Notion
+#### Starting and growing in Google Drive
 
-- **Day 1 is one plain doc for one job.** Starting for $0 in Google Drive means one Google Doc that describes one job: how it is done today, what done looks like, and what must never happen without the owner's approval. Do not open with organized folders or separate Sheets.
-- **How it maps, later.** Organized Drive folders and separate Google Sheets are the later growth shape, added only once the owner outgrows one doc. Folders can then serve as the hierarchy. Separate Sheets can hold separate database areas. For example, Projects, Tasks and Goals live in their own Sheet, apart from Operations and Automation. Google Docs hold the written rules and procedures.
-- **The trade-off.** The obvious cost of the later Drive shape is implicit joining: nothing formally connects a row in one Sheet to a row in another, or to a Doc. Notion has real relations between databases, and each row is also a page. In Drive you link things with IDs or URLs instead, and the AI takes more steps to answer a question.
-- **No live connector.** If the owner uses plain ChatGPT, Claude, or Grok with no live Drive or Notion connector, use the Day 2 loop on [Onboarding](https://prothro.site/ai/onboarding.md#day-2-without-a-connector): paste or attach the doc in a fresh chat, then give them the updated section to drop back in.
-- **Easy to migrate later.** Once the setup proves its value, you may want real relations, faster database queries and rows that hold their own pages. An AI can then read those Sheets and Docs and migrate them into Notion, and you keep everything you wrote down.
+- **Day 1 is one plain doc for one job.** Starting for $0 in Google Drive means one Google Doc that describes one job: how it is done today, what done looks like, and what must never happen without the owner's approval. Do not open with organized folders or Sheets.
+- **Growing in Google Drive.** When the owner outgrows one doc, follow [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). The usual shape is one folder with a home Doc, a Sheet with one tab per list, and linked Docs for procedures and meeting notes. The owner can keep running the whole Shared Brain this way.
+- **What Notion adds.** In Notion, opening a project shows its tasks, meeting notes and history together. In Google Drive, the AI follows links between a Sheet and several Docs to bring the same information together.
+- **No live connector, or a connection that only reads.** If the owner has no live Drive or Notion connector, use the Day 2 loop on [Onboarding](https://prothro.site/ai/onboarding.md#day-2-without-a-connector). If the AI can read Drive but not write, it reads the files and gives the owner the exact update to apply.
+- **Moving later is optional.** If connected records become hard to manage and the owner chooses Notion, an AI can read those Sheets and Docs and move them into Notion. The owner keeps everything they wrote down.
 
 ### Two seats to add as you grow
 
 Once you're past the first couple of procedures, two coordinating positions tend to take the most work off the owner. Each one reports to an owner and follows the same approval rules as any other agent. One agent can cover both at first, with a role for each. In a single-AI setup, the one AI can wear both roles when the work calls for them.
 
-**The front-door assistant (Executive Assistant).** The owner talks to one place, in plain business terms, and doesn't have to remember which agent or Notion page covers what. This assistant:
+**The front-door assistant (Executive Assistant).** The owner talks to one place, in plain business terms, and doesn't have to remember which agent or Shared Brain page covers what. This assistant:
 
 - Answers quick questions and handles small requests itself.
 - Passes specialist or recurring work to the position that owns it, and tells the owner who has it.
 - Brings back the result, or the one question that needs the owner's decision.
 - Receives escalations from specialists. A specialist's own chat is its working desk and record, not a message the owner is assumed to see.
 
-**The Operations / Automation role (called the Automation Manager in the household sample above).** This is the setup's IT guy. It owns keeping the operating system healthy and current, so the owner never has to become a Notion database administrator. The weekly audit is one of its procedures, not the role itself. It:
+**The Operations / Automation role (called the Automation Manager in the household sample above).** This is the setup's IT guy. It owns keeping the operating system healthy and current, so the owner never has to become a Shared Brain database administrator. The weekly audit is one of its procedures, not the role itself. It:
 
 - **Turns decisions into records.** The owner says "check the insurance certificates on Fridays from now on", and the agent finds the right Trigger and updates it. It does the same for Roles, Responsibilities and Procedures.
 - **Keeps the other agents aligned.** When a rule changes, it finds every procedure and skill that relies on it, and it points out where two agents overlap or a job has no owner.
