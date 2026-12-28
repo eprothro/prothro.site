@@ -1272,8 +1272,7 @@ dl {
 }
 
 .brain-you,
-.brain-core-card,
-.brain-ais li {
+.brain-core-card {
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1293,7 +1292,8 @@ dl {
 
 .brain-you strong,
 .brain-core-card strong,
-.brain-ais strong {
+.brain-default strong,
+.brain-optional strong {
   font-family: var(--serif);
   font-weight: 600;
   letter-spacing: -0.02em;
@@ -1301,8 +1301,7 @@ dl {
 }
 
 .brain-you span,
-.brain-core-card span,
-.brain-ais span {
+.brain-core-card span {
   margin-top: 0.18rem;
   color: var(--ink-soft);
   font-size: 0.78rem;
@@ -1339,25 +1338,94 @@ dl {
   color: var(--cream-soft);
 }
 
-.brain-ais {
+.brain-toolbox {
+  display: grid;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.brain-tool-kicker {
+  margin: 0 0 0.4rem;
+  color: var(--gold-deep);
+  font-family: var(--sans);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.brain-tool-kicker.is-quiet {
+  margin-bottom: 0.5rem;
+  color: var(--ink-faint);
+  letter-spacing: 0.06em;
+}
+
+.brain-default {
+  padding: 0.95rem 0.95rem 1rem;
+  background:
+    linear-gradient(180deg, rgba(242, 193, 78, 0.2), rgba(242, 193, 78, 0.08)),
+    var(--sheet);
+  border: 1.5px solid rgba(196, 146, 42, 0.55);
+  border-radius: 0.95rem;
+  box-shadow:
+    0 0 0 4px rgba(242, 193, 78, 0.12),
+    0 10px 22px var(--node-shadow);
+}
+
+.brain-default strong {
+  display: block;
+  font-size: 1.05rem;
+}
+
+.brain-default span {
+  display: block;
+  margin-top: 0.28rem;
+  color: var(--ink-soft);
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.brain-default .brain-default-note {
+  margin-top: 0.5rem;
+  color: var(--ink);
+  font-size: 0.78rem;
+}
+
+.brain-optional {
+  padding: 0.15rem 0.1rem 0;
+}
+
+.brain-optional ul {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.65rem;
+  gap: 0.5rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.brain-ais li {
-  min-height: 3.4rem;
-  padding: 0.55rem 0.5rem 0.6rem;
+.brain-optional li {
+  min-width: 0;
+  padding: 0.55rem 0.55rem 0.6rem;
   background: var(--paper-hi);
-  border: 1px solid var(--rule-strong);
-  border-radius: 0.85rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.75rem;
+  overflow-wrap: anywhere;
 }
 
-.brain-ais strong {
-  font-size: 0.95rem;
+.brain-optional strong {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+.brain-optional span {
+  display: block;
+  margin-top: 0.16rem;
+  color: var(--ink-faint);
+  font-size: 0.74rem;
+  line-height: 1.35;
 }
 
 .brain-visual figcaption {
@@ -1376,18 +1444,24 @@ dl {
   }
 
   .brain-visual-board {
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.2fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.05fr) minmax(0, 1.45fr);
     align-items: center;
     gap: 1rem 1.15rem;
-    max-width: 48rem;
+    max-width: 58rem;
   }
 
   .brain-you {
     min-width: 0;
   }
 
-  .brain-ais {
+  .brain-optional ul {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 64rem) {
+  .brain-visual {
+    grid-column: 1 / -1;
   }
 }
 
@@ -1461,6 +1535,86 @@ dl {
 @media (min-width: 46rem) {
   .day2-loop {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+.prose .idea-recap,
+.prose .milestones {
+  padding-left: 0;
+  list-style: none;
+}
+
+.prose .idea-recap > li,
+.prose .milestones > li {
+  padding-left: 0;
+}
+
+.prose .idea-recap > li + li,
+.prose .milestones > li + li {
+  margin-top: 0;
+}
+
+.idea-recap {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1.15rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.idea-recap li {
+  padding: 0.85rem 0.95rem 0.95rem;
+  background: var(--sheet);
+  border: 1px solid var(--rule);
+  border-radius: 0.85rem;
+}
+
+.idea-recap strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.idea-recap span {
+  display: block;
+  margin-top: 0.28rem;
+  color: var(--ink-soft);
+}
+
+.milestones {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1.05rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.milestones li {
+  padding: 0.95rem 1rem 1.05rem;
+  background: var(--linen);
+  border: 1px solid var(--rule);
+  border-radius: 0.9rem;
+}
+
+.milestones strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.milestones span {
+  display: block;
+  margin-top: 0.3rem;
+  color: var(--ink-soft);
+}
+
+@media (min-width: 46rem) {
+  .idea-recap {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
@@ -1758,6 +1912,9 @@ dl {
 .prose section,
 .prose .sheet,
 .prose .copy-block,
+.prose .day2-loop,
+.prose .idea-recap,
+.prose .milestones,
 .prose hr {
   max-width: none;
 }
@@ -2364,6 +2521,21 @@ details pre {
 /* Dark-mode craft: keep inverted surfaces distinct from the obsidian ground. */
 
 @media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brain-default {
+    background:
+      linear-gradient(180deg, rgba(242, 193, 78, 0.16), rgba(242, 193, 78, 0.06)),
+      var(--sheet);
+    border-color: rgba(242, 193, 78, 0.48);
+    box-shadow:
+      0 0 0 4px rgba(242, 193, 78, 0.12),
+      0 10px 22px rgba(0, 0, 0, 0.28);
+  }
+
+  :root:not([data-theme="light"]) .brain-optional li {
+    background: var(--paper-deep);
+    border-color: rgba(244, 238, 228, 0.1);
+  }
+
   :root:not([data-theme="light"]) .hub-core,
   :root:not([data-theme="light"]) .brain-core-card {
     background:
@@ -2395,6 +2567,21 @@ details pre {
     background: #1b1713;
     border-top: 1px solid rgba(244, 238, 228, 0.11);
   }
+}
+
+:root[data-theme="dark"] .brain-default {
+  background:
+    linear-gradient(180deg, rgba(242, 193, 78, 0.16), rgba(242, 193, 78, 0.06)),
+    var(--sheet);
+  border-color: rgba(242, 193, 78, 0.48);
+  box-shadow:
+    0 0 0 4px rgba(242, 193, 78, 0.12),
+    0 10px 22px rgba(0, 0, 0, 0.28);
+}
+
+:root[data-theme="dark"] .brain-optional li {
+  background: var(--paper-deep);
+  border-color: rgba(244, 238, 228, 0.1);
 }
 
 :root[data-theme="dark"] .hub-core,
