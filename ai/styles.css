@@ -1356,6 +1356,11 @@ dl {
   border-radius: 0.85rem;
 }
 
+.brain-ais li:not(:first-child) {
+  border-style: dashed;
+  border-color: var(--rule);
+}
+
 .brain-ais strong {
   font-size: 0.95rem;
 }
