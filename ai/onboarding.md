@@ -113,6 +113,28 @@ A yes covers what you listed, and nothing else. Add beside what they already hav
 
 Then do the job once with the owner watching. When they tell you what was off, update the page yourself, and use it for real a few times. Stopping is fine, because each step is useful by itself.
 
+## Day 2 without a connector
+
+This loop is for a plain ChatGPT, Claude, or Grok user with no live Notion or Google Drive connector. The Shared Brain still works. The owner carries the doc in and out. You do not ask them to re-explain how things run.
+
+If you can already read and edit Notion or Drive, update the pages yourself. Use this loop only when you cannot open the owner's files.
+
+### Start Day 2 in a new chat
+
+1. The owner opens a fresh chat.
+2. They paste the doc, attach an export, or share a link you can open. If you cannot open a link, ask them to paste or attach the text. Do not invent missing sections.
+3. They add a dead-simple starting line, then the job. A useful line is: `Read this Shared Brain and pick up where we left off. Don't ask me to re-explain how things run.`
+4. Read the pasted or attached Shared Brain first. Follow what is written. Ask only for what the doc does not already say.
+
+### Close the session
+
+1. Before the chat ends, give the owner the updated section, or a copy-paste update, to drop back into their doc.
+2. A useful close is: `Give me the updated section to paste back into my doc, so the Shared Brain stays current.`
+3. Write the update as the current state of that section, not as a chat recap. Keep secrets out of the doc.
+4. Tell the owner where to paste it. The Shared Brain stays current for the next chat, and for any other AI they point at it.
+
+If the owner forgets to paste the update back, the next chat is working from a stale doc. Ask them to paste the latest version before you continue.
+
 ## Wait for an explicit yes
 
 Create or change nothing until the owner says yes to that step, and then do only what was approved. After the assessment, load another module only when their flavor and stage actually need it:

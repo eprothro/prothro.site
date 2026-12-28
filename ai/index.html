@@ -21,8 +21,8 @@
 <script>
 try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}
 </script>
-<link rel="stylesheet" href="/ai/styles.css?v=20261228-3">
-<script src="/ai/ui.js?v=20261228-3" defer></script>
+<link rel="stylesheet" href="/ai/styles.css?v=20261228-4">
+<script src="/ai/ui.js?v=20261228-4" defer></script>
 <script src="/ai/copy.js?v=20261227-3" defer></script>
 </head>
 <body>
@@ -80,39 +80,31 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </div>
 <section class="wrap band" aria-labelledby="hub">
   <div class="band-head">
-    <h2 id="hub">One Shared Brain, with your AIs and tools around it</h2>
-    <p>Think of that place as one Shared Brain in the middle. It holds your rules, procedures, roles and facts. Different AIs and everyday tools sit at the edges, and each one works from the same brain. You can add, swap or drop one, and the brain stays as it is. One AI is enough to start.</p>
+    <h2 id="hub">One Shared Brain that you and any AI can read</h2>
+    <p>Think of that place as one portable workspace in the middle: your Notion or Google Drive. It holds your rules, procedures, roles and facts. You and any AI, such as ChatGPT, Claude, or Grok, can read it and work from it. You can add, swap or drop an AI, and the brain stays as it is. One AI is enough to start.</p>
   </div>
   <div class="hub">
-    <figure class="hub-map">
-      <div class="hub-map-board" role="img" aria-labelledby="hub-map-title hub-map-desc">
-        <p class="sr-only" id="hub-map-title">One Shared Brain, with AIs and tools around it</p>
-        <p class="sr-only" id="hub-map-desc">One Shared Brain sits in the middle and holds rules, procedures, roles and facts. Your existing AI, used as it is, and Docs, Sheets and Slides for printables and forms are the starting pair. Claude for analysis and charts, Grok Bot for automation, email and SMS, and whatever comes next are optional tools you can plug in.</p>
-        <svg class="hub-spokes tall" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M50 34.73V15.68"/>
-          <path d="M62.39 40.51L69.59 35.58"/>
-          <path class="spoke-next" d="M58.84 60.68L76.56 84.1"/>
-          <path class="spoke-next" d="M41.16 60.68L23.44 84.1"/>
-          <path class="spoke-next" d="M37.94 40.12L27.05 32.1"/>
-        </svg>
-        <svg class="hub-spokes wide" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M50 32.18V14.99"/>
-          <path d="M62.52 40.97L74 33.61"/>
-          <path class="spoke-next" d="M59.12 61.92L74.84 84.18"/>
-          <path class="spoke-next" d="M40.87 61.92L25.16 84.18"/>
-          <path class="spoke-next" d="M37.47 40.97L26 33.61"/>
-        </svg>
-        <div class="hub-core">
-          <strong>Shared Brain</strong>
+    <figure class="brain-visual">
+      <div class="brain-visual-board" role="img" aria-labelledby="brain-visual-title brain-visual-desc">
+        <p class="sr-only" id="brain-visual-title">One Shared Brain that you and any AI can read</p>
+        <p class="sr-only" id="brain-visual-desc">You and any AI, such as ChatGPT, Claude, or Grok, read and operate from one portable workspace in Notion or Google Drive. The workspace holds rules, procedures, roles, and facts.</p>
+        <div class="brain-you">
+          <strong>You</strong>
+          <span>read, decide, approve</span>
+        </div>
+        <div class="brain-core-card">
+          <p class="brain-kicker">Shared Brain</p>
+          <strong>Your Notion or Google Drive</strong>
           <span>rules, procedures, roles, facts</span>
         </div>
-        <div class="hub-node hub-n1"><strong>Your existing AI</strong><span>used as it is</span></div>
-        <div class="hub-node hub-n2"><strong>Docs, Sheets, Slides</strong><span>printables and forms</span></div>
-        <div class="hub-node hub-n3 is-next"><strong>Claude</strong><span>analysis and charts</span></div>
-        <div class="hub-node hub-n4 is-next"><strong>Grok Bot</strong><span>automation, email and SMS</span></div>
-        <div class="hub-node hub-n5 is-next"><strong>Whatever comes next</strong><span>same brain, new tool</span></div>
+        <ul class="brain-ais">
+          <li><strong>ChatGPT</strong><span>any AI you already use</span></li>
+          <li><strong>Claude</strong><span>same brain, same pages</span></li>
+          <li><strong>Grok</strong><span>same brain, same pages</span></li>
+          <li><strong>Any later AI</strong><span>plug in, don’t start over</span></li>
+        </ul>
       </div>
-      <figcaption>Start with just the AI and workspace you already use. Add, swap, or drop other tools only when a job calls for them.</figcaption>
+      <figcaption>One portable workspace in the middle. You and any AI can read it and work from it, so you stop re-explaining yourself.</figcaption>
     </figure>
     <div class="edges">
       <h3>What goes at the edges</h3>
@@ -128,7 +120,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
     <div class="brain-home">
       <h3>Where the brain lives</h3>
       <p>This setup keeps it in Notion or Google Drive, places for pages, notes and lists that both you and an AI can read and edit. If you haven't used them before, that's fine. Your AI writes and updates the pages as you talk through changes, and you can always open and read or edit them yourself.</p>
-      <p>You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive (organized folders, separate Sheets by database area, and Docs) or Notion Free, and migrate later when it's worth it (<a href="/ai/examples/#what-it-costs-and-how-to-start-for-0">what it costs and how to start for $0</a>).</p>
+      <p>You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive with one plain doc for one job, or with Notion Free, and migrate later when it's worth it. Organized folders and separate Sheets come later, once you outgrow one doc (<a href="/ai/examples/#what-it-costs-and-how-to-start-for-0">what it costs and how to start for $0</a>).</p>
     </div>
   </div>
 </section>
@@ -260,70 +252,23 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </section>
 <section class="wrap band" aria-labelledby="fit">
   <div class="band-head">
-    <h2 id="fit">How it fits together</h2>
-    <p>You don't have to learn these words. Your AI uses them to file what you tell it, so that every job has someone responsible, a set of steps and something that starts it.</p>
+    <h2 id="fit">How a job is filed</h2>
+    <p>You don't have to learn these words. Your AI uses them so that every job has someone responsible, a set of steps, and something that starts it. Trace any job upward and you reach a person.</p>
   </div>
-  <figure class="diagram">
-  <svg class="wide" viewBox="0 0 1102 420" role="img" aria-labelledby="dw-t dw-d">
-    <title id="dw-t">How the pieces fit together</title>
-    <desc id="dw-d">Department, Position, Role, Responsibility, Procedure and Trigger form one chain. An Agent holds a Position. Skills are shared across Procedures, and Systems support them. Accountability for every Role, Responsibility and Procedure traces up through the Position to a Person.</desc>
-    <rect class="d-node" x="1" y="170" width="140" height="92" rx="10"/><text class="d-name" x="71" y="205.5">Department</text><text class="d-text" x="71" y="224.5">an area of</text><text class="d-text" x="71" y="240.5">the organization</text>
-    <rect class="d-node" x="193" y="170" width="140" height="92" rx="10"/><text class="d-name" x="263" y="205.5">Position</text><text class="d-text" x="263" y="224.5">a seat in</text><text class="d-text" x="263" y="240.5">the org chart</text>
-    <rect class="d-node" x="385" y="170" width="140" height="92" rx="10"/><text class="d-name" x="455" y="205.5">Role</text><text class="d-text" x="455" y="224.5">a job description,</text><text class="d-text" x="455" y="240.5">no tools named</text>
-    <rect class="d-node" x="577" y="170" width="140" height="92" rx="10"/><text class="d-name" x="647" y="205.5">Responsibility</text><text class="d-text" x="647" y="224.5">an outcome that</text><text class="d-text" x="647" y="240.5">would be missed</text>
-    <rect class="d-node" x="769" y="170" width="140" height="92" rx="10"/><text class="d-name" x="839" y="205.5">Procedure</text><text class="d-text" x="839" y="224.5">the steps,</text><text class="d-text" x="839" y="240.5">written down</text>
-    <rect class="d-node" x="961" y="170" width="140" height="92" rx="10"/><text class="d-name" x="1031" y="205.5">Trigger</text><text class="d-text" x="1031" y="224.5">what starts it: a</text><text class="d-text" x="1031" y="240.5">schedule or request</text>
-    <path class="d-line" d="M141 216H185"/><polygon class="d-head" points="193,216 184,211.5 184,220.5"/>
-    <text class="d-verb" x="165" y="193">staffed</text>
-    <text class="d-verb" x="165" y="208">by</text>
-    <path class="d-line" d="M333 216H377"/><polygon class="d-head" points="385,216 376,211.5 376,220.5"/>
-    <text class="d-verb" x="357" y="208">has</text>
-    <path class="d-line" d="M525 216H569"/><polygon class="d-head" points="577,216 568,211.5 568,220.5"/>
-    <text class="d-verb" x="549" y="208">owns</text>
-    <path class="d-line" d="M717 216H761"/><polygon class="d-head" points="769,216 760,211.5 760,220.5"/>
-    <text class="d-verb" x="741" y="193">fulfilled</text>
-    <text class="d-verb" x="741" y="208">by</text>
-    <path class="d-line" d="M909 216H953"/><polygon class="d-head" points="961,216 952,211.5 952,220.5"/>
-    <text class="d-verb" x="933" y="193">started</text>
-    <text class="d-verb" x="933" y="208">by</text>
-    <path class="d-trace" d="M839 170V54H342M647 170V54M455 170V54M263 170V98"/><polygon class="d-head-accent" points="333,54 342,49.5 342,58.5"/><polygon class="d-head-accent" points="263,89 258.5,98 267.5,98"/>
-    <rect class="d-person" x="193" y="20" width="140" height="68" rx="10"/><text class="d-name d-invert" x="263" y="51.5">Person</text><text class="d-text d-invert" x="263" y="70.5">stays accountable</text>
-    <text class="d-verb d-start d-accent" x="352" y="42">accountability traces up to a person</text>
-    <path class="d-line" d="M263 340V271"/><polygon class="d-head" points="263,262 258.5,271 267.5,271"/><text class="d-verb" style="text-anchor:end" x="253" y="312">holds</text>
-    <rect class="d-side" x="193" y="340" width="140" height="68" rx="10"/><text class="d-name" x="263" y="371.5">Agent</text><text class="d-text" x="263" y="390.5">an AI assistant</text>
-    <path class="d-line" d="M303 262V290H785V271"/><polygon class="d-head" points="785,262 780.5,271 789.5,271"/><text class="d-verb" x="551" y="283">performs</text>
-    <path class="d-line" d="M735 340V315H820V271"/><polygon class="d-head" points="820,262 815.5,271 824.5,271"/><path class="d-line" d="M943 340V315H858V271"/><polygon class="d-head" points="858,262 853.5,271 862.5,271"/>
-    <rect class="d-side" x="665" y="340" width="140" height="68" rx="10"/><text class="d-name" x="735" y="363.5">Skills</text><text class="d-text" x="735" y="382.5">shared across</text><text class="d-text" x="735" y="398.5">procedures</text>
-    <rect class="d-side" x="873" y="340" width="140" height="68" rx="10"/><text class="d-name" x="943" y="363.5">Systems</text><text class="d-text" x="943" y="382.5">tools a procedure</text><text class="d-text" x="943" y="398.5">depends on</text>
-  </svg>
-  <svg class="tall" viewBox="0 0 360 702" role="img" aria-labelledby="dt-t dt-d">
-    <title id="dt-t">How the pieces fit together</title>
-    <desc id="dt-d">Department, Position, Role, Responsibility, Procedure and Trigger form one chain. An Agent holds a Position. Skills are shared across Procedures, and Systems support them. Accountability for every Role, Responsibility and Procedure traces up through the Position to a Person.</desc>
-    <rect class="d-node" x="30" y="104" width="176" height="66" rx="10"/><text class="d-name" x="118" y="134.5">Department</text><text class="d-text" x="118" y="153.5">an area of the organization</text>
-    <rect class="d-node" x="30" y="210" width="176" height="66" rx="10"/><text class="d-name" x="118" y="240.5">Position</text><text class="d-text" x="118" y="259.5">a seat in the org chart</text>
-    <rect class="d-node" x="30" y="316" width="176" height="66" rx="10"/><text class="d-name" x="118" y="346.5">Role</text><text class="d-text" x="118" y="365.5">a job description</text>
-    <rect class="d-node" x="30" y="422" width="176" height="66" rx="10"/><text class="d-name" x="118" y="452.5">Responsibility</text><text class="d-text" x="118" y="471.5">an outcome</text>
-    <rect class="d-node" x="30" y="528" width="176" height="66" rx="10"/><text class="d-name" x="118" y="558.5">Procedure</text><text class="d-text" x="118" y="577.5">the steps, written down</text>
-    <rect class="d-node" x="30" y="634" width="176" height="66" rx="10"/><text class="d-name" x="118" y="664.5">Trigger</text><text class="d-text" x="118" y="683.5">a schedule or request</text>
-    <path class="d-line" d="M118 170V202"/><polygon class="d-head" points="118,210 113.5,201 122.5,201"/><text class="d-verb d-start" x="130" y="194">staffed by</text>
-    <path class="d-line" d="M118 276V308"/><polygon class="d-head" points="118,316 113.5,307 122.5,307"/><text class="d-verb d-start" x="130" y="300">has</text>
-    <path class="d-line" d="M118 382V414"/><polygon class="d-head" points="118,422 113.5,413 122.5,413"/><text class="d-verb d-start" x="130" y="406">owns</text>
-    <path class="d-line" d="M118 488V520"/><polygon class="d-head" points="118,528 113.5,519 122.5,519"/><text class="d-verb d-start" x="130" y="512">fulfilled by</text>
-    <path class="d-line" d="M118 594V626"/><polygon class="d-head" points="118,634 113.5,625 122.5,625"/><text class="d-verb d-start" x="130" y="618">started by</text>
-    <path class="d-trace" d="M30 561H12V36H21M30 455H12M30 349H12M30 243H12"/><polygon class="d-head-accent" points="30,36 21,31.5 21,40.5"/>
-    <rect class="d-person" x="30" y="8" width="176" height="56" rx="10"/><text class="d-name d-invert" x="118" y="33.5">Person</text><text class="d-text d-invert" x="118" y="52.5">stays accountable</text>
-    <text class="d-verb d-start d-accent" x="218" y="25">accountability</text>
-    <text class="d-verb d-start d-accent" x="218" y="41">traces up to</text>
-    <text class="d-verb d-start d-accent" x="218" y="57">a person</text>
-    <path class="d-line" d="M246 243H215"/><polygon class="d-head" points="206,243 215,238.5 215,247.5"/><text class="d-verb" x="225" y="236">holds</text>
-    <rect class="d-side" x="246" y="213" width="113" height="60" rx="10"/><text class="d-name" x="302.5" y="240.5">Agent</text><text class="d-text" x="302.5" y="259.5">an AI assistant</text>
-    <path class="d-line" d="M246 522H228V549H215"/><polygon class="d-head" points="206,549 215,544.5 215,553.5"/><path class="d-line" d="M246 600H228V573H215"/><polygon class="d-head" points="206,573 215,568.5 215,577.5"/>
-    <rect class="d-side" x="246" y="492" width="113" height="60" rx="10"/><text class="d-name" x="302.5" y="519.5">Skills</text><text class="d-text" x="302.5" y="538.5">shared</text>
-    <rect class="d-side" x="246" y="570" width="113" height="60" rx="10"/><text class="d-name" x="302.5" y="597.5">Systems</text><text class="d-text" x="302.5" y="616.5">tools it needs</text>
-  </svg>
-  <figcaption>Trace any job upward and you reach a person. The steps are kept apart from what starts them, so you can change when a job runs, or which AI does it, without rewriting how it's done.</figcaption>
-  </figure>
-  <p class="more"><a href="/ai/examples/#chain-1-a-subcontractor-insurance-check-small-business">See one job traced through every box</a></p>
+  <ol class="ideas">
+    <li>
+      <h3>A real seat owns the work</h3>
+      <p>A bookkeeper, an estimator, a house manager. Each seat has a small, clear set of duties and answers to a person. Generic labels such as Helper or Bot 1 hide who owns the work.</p>
+    </li>
+    <li>
+      <h3>The steps stay apart from the start</h3>
+      <p>How a job is done lives with the procedure. When it runs, on request or on a schedule, can change without rewriting the steps, and so can which AI does it.</p>
+    </li>
+    <li>
+      <h3>See one job traced through</h3>
+      <p>The <a href="/ai/model/">How It Works</a> page explains the model. The <a href="/ai/examples/#chain-1-a-subcontractor-insurance-check-small-business">subcontractor insurance check</a> walks one job from the area it belongs to, through the seat that owns it, to the steps and what starts them.</p>
+    </li>
+  </ol>
 </section>
 </main>
 <footer class="site-foot">

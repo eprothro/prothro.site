@@ -12,11 +12,11 @@ Think of that place as one Shared Brain in the middle. It holds your rules, proc
 
 ```mermaid
 flowchart TB
-  A["Your existing AI<br>used as it is"] --- B(("Shared Brain<br>rules, procedures, roles, facts"))
-  D["Docs, Sheets, Slides<br>printables and forms"] --- B
-  B -.- G["Grok Bot<br>automation, email and SMS"]
-  B -.- C["Claude<br>analysis and charts"]
-  B -.- N["Whatever comes next<br>same brain, new tool"]
+  Y["You<br>read, decide, approve"] --- B(("Shared Brain<br>Notion or Google Drive"))
+  C["ChatGPT"] --- B
+  L["Claude"] --- B
+  G["Grok"] --- B
+  N["Any later AI"] --- B
 ```
 
 ### What goes at the edges
@@ -33,7 +33,7 @@ These are examples, and you don't need all of them. One AI is enough to start. I
 
 This setup keeps it in Notion or Google Drive, places for pages, notes and lists that both you and an AI can read and edit. If you haven't used them before, that's fine. Your AI writes and updates the pages as you talk through changes, and you can always open and read or edit them yourself.
 
-You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive (organized folders, separate Sheets by database area, and Docs) or Notion Free, and migrate later when it's worth it ([what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0)).
+You don't have to pay for Notion or switch tools to try this. You can start for $0 in Google Drive with one plain doc for one job, or with Notion Free, and migrate later when it's worth it. Organized folders and separate Sheets come later, once you outgrow one doc ([what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0)).
 
 ## If you are the AI reading this
 
