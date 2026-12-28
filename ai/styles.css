@@ -2637,6 +2637,30 @@ details pre {
   border-radius: 50%;
 }
 
+@media (max-width: 40rem) {
+  .renew-questions {
+    padding-top: 0.7rem;
+  }
+
+  .prose .renew-questions {
+    padding-top: 0.7rem;
+  }
+
+  .renew-questions::before {
+    top: 0;
+  }
+
+  .renew-questions::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0.28rem;
+    width: calc(50% - 0.28rem);
+    height: 1.5px;
+    background: var(--gold-deep);
+  }
+}
+
 .renew-kind {
   display: block;
   margin: 0;
