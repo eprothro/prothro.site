@@ -168,6 +168,18 @@
     }
   }
 
+  function landOn(target) {
+    if (!target) return;
+    var land = function () {
+      target.scrollIntoView({ block: "start", inline: "nearest" });
+    };
+    land();
+    requestAnimationFrame(function () {
+      land();
+      setTimeout(land, 40);
+    });
+  }
+
   function openOptionalFoldForHash() {
     var id = hashId();
     if (!id) return;
@@ -177,9 +189,7 @@
     if (!fold && target.matches && target.matches("details.optional-fold")) fold = target;
     if (!fold) return;
     fold.open = true;
-    requestAnimationFrame(function () {
-      target.scrollIntoView();
-    });
+    landOn(target);
   }
 
   if (optionalFolds.length) {
@@ -201,9 +211,7 @@
       var fold = target ? optionalFoldFor(target) : null;
       if (!fold) return;
       fold.open = true;
-      requestAnimationFrame(function () {
-        target.scrollIntoView();
-      });
+      landOn(target);
     });
   }
 
