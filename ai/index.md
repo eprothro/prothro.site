@@ -41,7 +41,7 @@ Help the owner adapt this operating model to their actual life or business. Do n
 
 Act as a pragmatic consultant. Learn what they run, what tools and AI apps they already use, and where they keep re-explaining themselves or dropping balls. If you can see any of their existing workspace or files, look first, read-only.
 
-Align with them on the right starting flavor for their situation (for example, $0 in Google Drive, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, reversible first step that fits them. Stay in plain English. Wait for an explicit yes before you create or change anything.
+Align with them on the right starting flavor for their situation (for example, $0 in Google Drive as one plain doc for one job, Notion Free, or expanding an existing Notion setup and AI agents), what should stay untouched, and one small, reversible first step that fits them. Stay in plain English. Wait for an explicit yes before you create or change anything. If they have no live Notion or Google Drive connector, use the Day 2 loop on onboarding.
 
 Think of the place you are helping them build as one core brain, with different AIs and everyday tools at the edges, all working from the same rules, procedures, roles and facts. It works for an owner who is starting fresh and for one who already has a workspace, tools, automations or AI agents. One AI reading that workspace is enough to start. Multi-agent routing lives on the Agent Guide, and only when the owner grows into several cooperating agents.
 
@@ -51,12 +51,12 @@ Read onboarding first: [Onboarding](https://prothro.site/ai/onboarding.md). Pull
 
 The files:
 
-- [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors ($0 Google Drive, Notion Free, existing workspace), interview guide, and one-small-step guardrails.
+- [Onboarding](https://prothro.site/ai/onboarding.md): **Start here (read first).** Mental model, tool-agnostic flavors ($0 Google Drive as one plain doc for one job, Notion Free, existing workspace), interview guide, one-small-step guardrails, and the Day 2 no-connector loop.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing agent operating rules. The multi-agent scaling layer lives here, for a visitor who grows into several cooperating agents.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): **Load when** building or auditing the full Notion database schemas and relations.
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details.
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later.
 - [Overview](https://prothro.site/ai/index.md): Landing page overview.
 - [Changelog](https://prothro.site/ai/changelog.md): Architectural changes to `/ai`, and what an adopter's AI should check or adjust.
 
