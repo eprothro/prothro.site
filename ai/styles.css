@@ -1508,6 +1508,10 @@ dl {
     padding-block: 2.4rem 5rem;
   }
 
+  .layout:not(:has(.toc-shell)) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
   .toc-shell {
     position: sticky;
     top: 4.6rem;
