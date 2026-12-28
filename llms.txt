@@ -31,7 +31,7 @@ Recommended prompt for the owner to give you:
 - [Onboarding](https://prothro.site/ai/onboarding.md) — **Start here (read first):** Shared Brain mental model, start with one AI, tool-agnostic flavors ($0 Google Drive as one plain doc for one job, Notion Free, existing workspace), interview guide, one-small-step guardrails, and the Day 2 no-connector loop. Multi-agent routing is only a later growth path.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md) — **Load when** adding Projects, Tasks & Meetings, or laying out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos (3 connected databases, schema conservatism, HQ governance, maturity path).
 - [How It Works](https://prothro.site/ai/model.md) — **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
-- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing agent operating rules. This is also the optional later scaling layer: front-door RACI routing, specialist delegation, two-tier outbound comms, always-loaded ownership, and the Operations / Automation role. Do not build that layer on Day 1 for a single-AI owner.
+- [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md) — **Load when** connecting AI agents or setting standing operating policies. This is also the optional later scaling layer: front-door RACI routing, specialist delegation, two-tier outbound comms, always-loaded ownership, and the Operations / Automation role. Do not build that layer on Day 1 for a single-AI owner.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md) — **Load when** building or auditing the full Notion database schemas and relations.
 - [Samples & Best Practices](https://prothro.site/ai/examples.md) — **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later.
 - [Overview](https://prothro.site/ai/index.md) — Landing page overview, anchored on the Shared Brain and the starting prompt.
@@ -54,3 +54,9 @@ The web pages are written for people. They cover the same subjects as the Markdo
 
 - [llms.txt](https://prothro.site/ai/llms.txt): This file, also served at https://prothro.site/llms.txt
 - [changelog.md](https://prothro.site/ai/changelog.md): Architectural changes to `/ai`.
+
+## Front-end field notes (AI-only)
+
+Load a field-notes file only if you are running on that front end. Skip it if you are on another AI app. Do not walk the owner through platform plumbing unless they ask.
+
+- [Grok Bot](https://prothro.site/ai/front-ends/grok-bot.md): Load only when you are running on Grok Bot.

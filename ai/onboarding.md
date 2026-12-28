@@ -141,7 +141,7 @@ Create or change nothing until the owner says yes to that step, and then do only
 
 - [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) when they want task, project, or meeting management, or to lay out a workspace hierarchy for a solo owner or a team: a shared HQ, area or department landing pages, and avoiding silos.
 - [Operating model](https://prothro.site/ai/model.md) when you are designing roles, responsibilities, procedures, triggers, and accountability, or how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
-- [Agent guide](https://prothro.site/ai/agents.md) when you are connecting AI agents or setting standing agent rules.
+- [Agent guide](https://prothro.site/ai/agents.md) when you are connecting AI agents or setting standing operating policies.
 - [Setup guide](https://prothro.site/ai/setup.md) when you are building or auditing the full Notion database schemas and relations.
 - [Samples and best practices](https://prothro.site/ai/examples.md) for worked examples, the voice-interview pattern, anti-entropy practices, or $0 starter details.
 

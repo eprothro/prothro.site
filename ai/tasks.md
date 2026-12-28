@@ -151,7 +151,7 @@ AI creates the most value once information is findable and connected. Start by u
 - Meeting prep that combines prior decisions, open work, and recent discussion into a briefing
 - Lightweight automated meeting capture that preserves decisions and surfaces follow-up tasks
 
-Build confidence in search, synthesis, and curation before adding autonomous agents or external orchestration. When you do integrate external agents, use scoped credentials, stable boundaries, and reviewable outputs. Standing agent rules live on the [agent guide](https://prothro.site/ai/agents.md).
+Build confidence in search, synthesis, and curation before adding autonomous agents or external orchestration. When you do integrate external agents, use scoped credentials, stable boundaries, and reviewable outputs. Standing operating policies live on the [agent guide](https://prothro.site/ai/agents.md).
 
 ## Common failure modes
 

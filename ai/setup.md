@@ -21,7 +21,7 @@ Follow [Onboarding](https://prothro.site/ai/onboarding.md) first. That page hold
 When the owner agrees to this step, tell them everything it adds, including any property it adds to a database they already have. Then:
 
 1. **Choose the home page.** Use the page the owner opens most as the home page, even if an older one is called Home. Link to area pages that live elsewhere. Don't move them.
-2. **Add a short map to the home page** (Step 9). Add a page for the owner's own rules (Step 10) if they have any.
+2. **Add a short map to the home page** (Step 9). Add a page for the owner's Operating policies (Step 10) if they have any.
 3. **Create the core databases** (Step 5), with a People list if there isn't one to reuse, and Systems, Agents and Triggers if an agent does any of the work (Step 7). Relate the owner's task list to them only if an agent will add tasks to it.
 4. **Turn each page into records:**
 
@@ -44,7 +44,7 @@ Four points often come up here:
 
 - **One assistant doing several jobs.** If the jobs answer to the same person, give the assistant one position with a role for each area, and split it later. If they answer to different people, create a position for each. Link the assistant to one of them, leave the others vacant, and note in each trigger's Current implementation that the everyday assistant does the work on request. List every system those jobs need on the assistant's Agent page. When one of the jobs starts to run on a schedule, give it an agent of its own.
 - **Who is accountable.** Give the role and the procedure's Performed by the same position where you can. A procedure's accountable position is read from Performed by, and a responsibility's from its role, so if the two differ, check that both lead to the same person.
-- **An approver who isn't an owner.** If someone else, such as an office manager, will approve this work, get the owner's yes to that once and write it on the owner's rules page.
+- **An approver who isn't an owner.** If someone else, such as an office manager, will approve this work, get the owner's yes to that once and write it on the owner's Operating policies page.
 - **Which systems to list.** Listing Notion itself is optional. A tool that only a person uses, such as the owner's phone, belongs in the steps and not in Depends on.
 
 ## Notion details that cause trouble
@@ -122,7 +122,7 @@ These are compact starting schemas to adapt, and the select options shown are ex
 | Skills | When to use (text); Canonical text (URL); Implementations (text); Status is a select with the options Draft, Active and Retired | Creates: Used by procedures (to Procedures). Derived: Performing agents (rollup through Used by procedures) | None |
 | Tasks (the workspace's existing database, or a new one at the top level if there is none) | An existing task list keeps its own statuses and other properties. A new solo or starter list can use Name, Status (Not started, In progress, Done) and Due date. Growing teams adopt the full lifecycle set: New, Backlog, Ready, In progress, In review, Blocked, Done, Archived. | Creates: a relation to Agents or to Positions (for example, Raised by agent) and, in a project-based business, a relation to Jobs | A reverse on Agents or Positions, and on Jobs |
 
-**Derived values are best-effort.** A formula can read a property of a related page directly (for example, prop("Reports to").map(current.prop("Name"))), so most derived values need no helper rollup. If Notion does not let a formula read a value that passes through two relations, add a helper rollup or formula on the database in between. If a formula can't be built or fails (for example, because it refers back to itself), leave the property out and have the agent follow the chain by reading Reports to, Position and Performed by. Record that choice on the workspace's own rules page.
+**Derived values are best-effort.** A formula can read a property of a related page directly (for example, prop("Reports to").map(current.prop("Name"))), so most derived values need no helper rollup. If Notion does not let a formula read a value that passes through two relations, add a helper rollup or formula on the database in between. If a formula can't be built or fails (for example, because it refers back to itself), leave the property out and have the agent follow the chain by reading Reports to, Position and Performed by. Record that choice on the workspace's Operating policies page.
 
 **Agent page: Front-end setup.** An Agent page may hold a **Front-end setup** section in its body. Like a Trigger's Current implementation, it records how the agent is wired on its front end, described as the capabilities the agent needs rather than the settings of one platform: the channels through which the owner reaches it (such as texting or chat), its placement (such as pinned, or the default front door for everyday asks), and how it delegates or routes work to and from other agents. If the owner moves to a new front end, the new AI reads this section to know which capabilities to recreate, while procedures stay free of platform specifics.
 
@@ -229,7 +229,7 @@ In Phase A the owner's own position performs every procedure. Nothing about how 
 | A connector or integration, a calendar or a meeting recorder | System |
 | An orchestrator or dispatcher bot | Agent with its own position; its routing rules are one procedure |
 
-Record everything at its current Status before changing anything. Where one agent does several kinds of work, record one position with several roles for now, and propose splits using the automation rule above. Once a procedure page holds everything the old instructions said and the owner approves, rewrite that front end's instruction file as a pointer: "Fetch the procedure page at \[link\] and follow it. Record changes in Notion first, then implement them." Do this one routine at a time, and check its next run before the next. Where an existing routine conflicts with a default in the agent guide (for example, a routine that labels email), record the owner's choice on the workspace's own rules page rather than breaking the routine.
+Record everything at its current Status before changing anything. Where one agent does several kinds of work, record one position with several roles for now, and propose splits using the automation rule above. Once a procedure page holds everything the old instructions said and the owner approves, rewrite that front end's instruction file as a pointer: "Fetch the procedure page at \[link\] and follow it. Record changes in Notion first, then implement them." Do this one routine at a time, and check its next run before the next. Where an existing routine conflicts with a default in the agent guide (for example, a routine that labels email), record the owner's choice on the workspace's Operating policies page rather than breaking the routine.
 
 **Step 2. Interview the owner about today.** Ask, one topic at a time and by voice if the owner prefers:
 
@@ -295,9 +295,9 @@ Start by hand (the owner adds a transcript, and the agent processes it on reques
 
 **Step 9. Write the home page.** The home page is the human front door. Give it one short line for AI assistants that points to the Operating Model agent guide. Include a map of the department pages and the entity databases under each, where the registry databases are, where files live outside Notion, and where Secret data lives (a pointer only). Don't copy the rules; link to them. Record front-end mechanics, such as a routine's name and id, in the Trigger's Current implementation, and keep each front end's own instruction file a pointer to these pages.
 
-**Step 10. Record the owner's own rules.** Write the owner's own data examples, sending policy and any other deviation from the defaults on the workspace's own rules page, and leave the agent guide unchanged. Never write a password, a full account number or a security answer on any page.
+**Step 10. Record the owner's Operating policies.** Write the owner's own data examples, sending policy and any other deviation from the defaults on the workspace's Operating policies page, and leave the agent guide unchanged. Never write a password, a full account number or a security answer on any page.
 
-**Step 11. Meet the quality bar and verify.** The items below are checks, not requirements. Where the owner has chosen otherwise (for example, an existing structure that fails an item), record the choice on the workspace's own rules page and treat the item as passed. Check each item, fix what fails, and then give the owner a short summary and any open questions, each with your recommendation.
+**Step 11. Meet the quality bar and verify.** The items below are checks, not requirements. Where the owner has chosen otherwise (for example, an existing structure that fails an item), record the choice on the workspace's Operating policies page and treat the item as passed. Check each item, fix what fails, and then give the owner a short summary and any open questions, each with your recommendation.
 
 - [ ] The home page links to the department pages and to the Operating Model agent guide.
 - [ ] Each entity database is a full-page database under its department page, and the registry databases sit at the top level.
