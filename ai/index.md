@@ -2,7 +2,7 @@
 
 A free playbook for keeping how your life or business runs in one Shared Brain: a portable, structured workspace in your own Notion or Google Drive that any AI can read and operate, so you stop re-explaining yourself.
 
-Paste into ChatGPT, Claude, or Grok. Your AI needs to be able to read and edit your Google Drive or Notion. It interviews you—voice mode works great—and asks for that access or the answers it needs.
+Paste it into your AI, and it'll interview you and recommend where to start. Voice mode works great.
 
 > Read https://prothro.site/ai/llms.txt and help me set this up for my life or business.
 
