@@ -1,12 +1,14 @@
 # Operating Model setup guide
 
-> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Onboarding](https://prothro.site/ai/onboarding.md) · [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) · [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
+> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Onboarding](https://prothro.site/ai/onboarding.md) · [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) · [Overview of the model](https://prothro.site/ai/model.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Sample policies and worked examples](https://prothro.site/ai/examples.md) · [Best practices, AI tools and costs](https://prothro.site/ai/practices.md).
 >
 > The last line of this file reads "End of setup.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
 > **Before you build anything,** follow [Onboarding](https://prothro.site/ai/onboarding.md): understand the owner's situation, leave what works alone, and recommend one useful next step for the owner to approve. This page is an adaptable Notion schema blueprint. Load it when someone wants that level of structure. If the owner's Shared Brain is in Google Drive, use [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) to build it. Use this page only as a reference for what each kind of record holds.
 >
-> Copy this page into the owner's Shared Brain only when the setup guide calls for it. When you do, title it "Operating Model setup guide", leave out this note and the last line, and point its links at the owner's own copies of the pages.
+> Copy this page into the owner's Shared Brain only when the setup guide calls for it. When you do, title it "Operating Model setup guide", leave out this entire header, including its contents list, and the last line, and point its links at the owner's own copies of the pages.
+>
+> **Contents** (not part of the page copied into the Shared Brain): [Before you build](#before-you-build) · [Move from one page to one chain](#move-from-one-page-to-one-chain) · [Notion details that cause trouble](#notion-details-that-cause-trouble) · [The concepts](#the-concepts) · [Positions, agents and accountability](#positions-agents-and-accountability) · [The databases](#the-databases) · [Design rules](#design-rules) · [Setting up the model](#setting-up-the-model) · [Worked example: a subcontractor insurance check](#worked-example-a-subcontractor-insurance-check)
 
 Last reviewed: December 28, 2026
 
