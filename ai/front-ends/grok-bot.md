@@ -4,7 +4,7 @@
 >
 > The last line of this file reads "End of grok-bot.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 
-These notes record three proven Grok Bot implementation patterns. The operating-model rules stay tool-agnostic on the [Agent Guide](https://prothro.site/ai/agents.md). Use this file only for the Grok Bot mechanics that make those rules work without putting the owner in the weeds.
+These notes record Grok Bot implementation patterns. The operating-model rules stay tool-agnostic on the [Agent Guide](https://prothro.site/ai/agents.md). Use this file only for the Grok Bot mechanics that make those rules work without putting the owner in the weeds.
 
 Keep secrets in a password manager. Never write a webhook URL, signing key, phone number, or other secret into chat, the Shared Brain, a skill, or this helper.
 
