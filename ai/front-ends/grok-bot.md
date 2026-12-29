@@ -4,7 +4,7 @@
 >
 > The last line of this file reads "End of grok-bot.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 
-These notes record three proven Grok Bot implementation patterns. The operating-model rules stay tool-agnostic on the [Agent Guide](https://prothro.site/ai/agents.md). Use this file only for the Grok Bot mechanics that make those rules work without putting the owner in the weeds.
+These notes record Grok Bot implementation patterns. The operating-model rules stay tool-agnostic on the [Agent Guide](https://prothro.site/ai/agents.md). Use this file only for the Grok Bot mechanics that make those rules work without putting the owner in the weeds.
 
 Keep secrets in a password manager. Never write a webhook URL, signing key, phone number, or other secret into chat, the Shared Brain, a skill, or this helper.
 
@@ -58,20 +58,28 @@ Honor the owner's quiet windows and autonomy rules before you fire the helper. T
 
 ## Always-loaded specialist ownership
 
-The front door sees each teammate through a short profile preview, about 100 characters. If ownership sits later in the description, or only in a transcript, the front door has to guess.
+The front door sees each teammate through a short profile preview, about 100 characters. A preview gives the front door a quick indication of where to look; the registry defines each position's scope.
 
-**Pattern.** Front-load each specialist bot's profile description with `Owns: ...` and keep that list inside the preview cutoff. The front door can then route at a glance.
+**Pattern.** Front-load each specialist bot's profile description with `Owns: ...` and keep that list inside the preview cutoff. The front door can then find the likely position and confirm its scope in the registry.
 
 **Apply it this way:**
 
 1. Start the profile description with `Owns:` followed by a short, plain list of outcomes, drawn from that specialist's responsibilities.
 2. Keep the `Owns:` line inside the first ~100 characters. Put any longer routing note after that line, or in the always-loaded instructions.
-3. Keep the RACI and escalation contract in the always-loaded instructions, as the Agent Guide already requires, including handing new or changed workflows, shared databases, and integrations to Operations / Automation. Put designing and building workflows, shared databases, and integrations in the Operations / Automation bot's own `Owns:` line. The profile preview is for ownership at a glance, not a copy of the procedure.
+3. Keep the RACI and escalation contract in the always-loaded instructions, as the Agent Guide already requires, stating briefly that the bot works within its recorded responsibilities and passes anything else to the position that owns it. Put ownership of how work is organized in the Operations / Automation bot's own `Owns:` line. The profile is a pointer to the registry, not a copy of the procedure.
 4. When a specialist's responsibilities change, update the `Owns:` preview in the same change. A stale preview misroutes work.
 
 In Grok Bot, the bot that will run a routine creates or changes that routine from the Operations / Automation design already recorded in the Shared Brain. Operations / Automation then checks the saved routine against that design.
 
 Generic shape: `Owns: records, IDs, and document renewals.`
+
+## Bot memory
+
+Grok Bot can save behavior memory, including when a bot learns from a correction, and background memory consolidation can also add to it. This built-in behavior is outside the workspace's control, so treat that memory as a disposable copy of the Shared Brain, as described in the [Agent Guide](https://prothro.site/ai/agents.md#core-principles).
+
+1. When a bot learns a lesson, the position that owns that subject folds it into what is already written in the Shared Brain.
+2. If memory disagrees with the Shared Brain, the bot follows the Shared Brain and corrects its memory or removes the stale entry.
+3. One bot cannot read another bot's private memory. During the weekly audit, Operations / Automation leaves a non-urgent request with each bot that was active during the past week. On its next turn, that bot checks its own memory against the Shared Brain and reports unresolved mismatches to Operations / Automation.
 
 ## Outbound phone calls vs. in-app Voice Chat
 
