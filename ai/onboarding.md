@@ -39,7 +39,7 @@ Judge each thing by the job it does, not by its name or how tidy it is. Somethin
 
 ## Interview, one question at a time
 
-Interview the owner one natural question at a time, by voice if you can and by text if not. Start with something like "Which recurring job do you most wish would just get handled?" Then follow the job: how it went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Stop when you know enough to recommend a first step.
+Interview the owner one natural question at a time, by voice if you can and by text if not. Start with something like "Which recurring job do you most wish would just get handled?" Then follow the job: how it went last time, who is involved, where its facts live, what goes wrong, and what must never happen without the owner's approval. Skip anything you have already seen. Stop when you have high confidence in the first step you would recommend.
 
 Don't ask the owner to design the structure. Propose, then ask.
 
@@ -99,7 +99,7 @@ In later conversations, open the Shared Brain directly and make approved changes
 <a id="report-in-plain-english"></a>
 ## Recommend one useful next step
 
-Once you understand the owner's situation, recommend one useful next step in a few sentences, using the owner's words. Say briefly why it would help, leave what already works alone, and choose a small step the owner can undo. Ask for a yes before you create or change anything. Don't give the owner a list of findings or score or grade their workspace.
+Once you understand the owner's situation, recommend one useful next step in a few sentences, using the owner's words. Ground it in evidence and in what works in their field. Say briefly why it would help and how confident you are, leave what already works alone, and choose a small step the owner can undo. Ask for a yes before you create or change anything. Don't give the owner a list of findings or score or grade their workspace.
 
 If the current setup already works, say so. "You don't need to change anything" is a good result.
 
@@ -137,7 +137,7 @@ When a single page is the step, a simple outline like this is often enough:
 
 Write that page at the right altitude: concrete on the desired outcome, the persona, tone and approach, the mental model, the hard guardrails, and what done looks like. A pile of micro-rules is harder to follow and harder to keep current. See [Write procedures and guidance at the right altitude](https://prothro.site/ai/practices.md#write-procedures-and-guidance-at-the-right-altitude).
 
-A yes covers what you listed, and nothing else. Add beside what they already have. Don't rename, move, merge, or overwrite anything unless they said yes to that exact change. When you finish, say what you made and how to undo it.
+A yes covers what you listed, and nothing else. Within what that yes allows, state your confidence, move forward when it is high, and come back with questions when it is medium or low. Add beside what they already have. Don't rename, move, merge, or overwrite anything unless they said yes to that exact change. When you finish, say what you made and how to undo it.
 
 Then do the job once with the owner watching. When they tell you what was off, update the page yourself, and use it for real a few times. Stopping is fine, because each step is useful by itself.
 
@@ -152,8 +152,6 @@ Create or change nothing until the owner says yes to that step, and then do only
 - [Setup guide](https://prothro.site/ai/setup.md) when you are building or auditing the full Notion database schemas and relations.
 - [Best practices, AI tools and costs](https://prothro.site/ai/practices.md) for choosing AI tools, the voice-interview pattern, anti-entropy practices, or $0 starter details.
 - [Sample policies and worked examples](https://prothro.site/ai/examples.md) for a sample household's operating policies or worked chains.
-
-When you wrap up the first conversation, end with one sentence linking to [Six tips for getting better results from AI](https://prothro.site/ai/tips/).
 
 ## When to add a recurring audit
 
