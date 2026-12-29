@@ -27,13 +27,13 @@ flowchart TB
 - **Claude.** Useful for analyzing data and turning it into charts.
 - **Whatever comes next.** When a better AI tool shows up in six months, you plug it into the same brain and don't start over.
 
-These are examples, and you don't need all of them. One AI is enough to start. If you already use an AI and Google Workspace, you don't need a single new app—just these conventions to make what you already have more effective; add other tools only when a job calls for them. It helps to pick tools that can update their own setup from the brain, so you aren't copying every change into each one by hand ([how the main options compare](https://prothro.site/ai/examples.md#choose-the-ai-tools-at-the-edges)).
+These are examples, and you don't need all of them. One AI is enough to start. If you already use an AI and Google Workspace, you don't need a single new app—just these conventions to make what you already have more effective; add other tools only when a job calls for them. It helps to pick tools that can update their own setup from the brain, so you aren't copying every change into each one by hand ([how the main options compare](https://prothro.site/ai/practices.md#choose-the-ai-tools-at-the-edges)).
 
 ### Where the brain lives
 
 This setup keeps it in Notion or Google Drive, places for pages, notes and lists that both you and an AI can read and edit. If you haven't used them before, that's fine. Your AI writes and updates the pages as you talk through changes, and you can always open and read or edit them yourself.
 
-You don't have to pay for Notion or switch tools. You can start for $0 in Google Drive with one plain doc for one job and keep growing there with Sheets and linked Docs, or start with Notion Free. Moving to Notion is an option when you want connected records together on one page ([what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0)).
+You don't have to pay for Notion or switch tools. You can start for $0 in Google Drive with one plain doc for one job and keep growing there with Sheets and linked Docs, or start with Notion Free. Moving to Notion is an option when you want connected records together on one page ([what it costs and how to start for $0](https://prothro.site/ai/practices.md#what-it-costs-and-how-to-start-for-0)).
 
 ## If you are the AI reading this
 
@@ -57,7 +57,8 @@ The files:
 - [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing operating policies. The multi-agent scaling layer lives here, for a visitor who grows into several cooperating agents.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): **Load when** building or auditing the full Notion database schemas and relations.
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, the real-world strengths and tradeoffs of AI tools, or $0 starter details. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later.
+- [Best practices, AI tools and costs](https://prothro.site/ai/practices.md): **Load when** choosing AI tools, comparing their real-world strengths and tradeoffs, working out costs or a $0 start, drafting a role or procedure with a voice interview, or running an anti-entropy audit. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later.
+- [Sample policies and worked examples](https://prothro.site/ai/examples.md): **Load when** looking for a sample household Operating policies page or worked chains that trace a job through its role, responsibilities, procedures and triggers.
 - [Overview](https://prothro.site/ai/index.md): Landing page overview.
 - [Changelog](https://prothro.site/ai/changelog.md): Architectural changes to `/ai`, and what an adopter's AI should check or adjust.
 
@@ -134,7 +135,8 @@ Onboarding is the first page to read. The rest are here when the work needs them
 - [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md): **Load when** the owner's Shared Brain is in Google Drive and grows past one doc: home Doc, one Sheet tab per list, stable IDs and file links, linked Docs for procedures and transcripts, careful edits, existing sheets, and checking the connection.
 - [Projects, Tasks & Meetings](https://prothro.site/ai/tasks.md): One connected Shared Brain for projects, tasks and meetings, with a light structure, team headquarters, and a maturity path. [Web page](https://prothro.site/ai/tasks/)
 - [How It Works](https://prothro.site/ai/model.md): The whole idea: roles, responsibilities, procedures, triggers and decisions in one Shared Brain, in Notion or Google Drive. [Web page](https://prothro.site/ai/model/)
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): One sample household's operating policies, three jobs traced from start to finish, a ten-minute voice interview, the weekly audit, a comparison of the main AI tools, and a $0 start in Google Drive. [Web page](https://prothro.site/ai/examples/)
+- [Best practices, AI tools and costs](https://prothro.site/ai/practices.md): A comparison of the main AI tools and their real-world strengths and tradeoffs, what a setup costs, a $0 start in Google Drive, a ten-minute voice interview, and the weekly audit. AI-only; the human guide is on [Samples](https://prothro.site/ai/examples/).
+- [Sample policies and worked examples](https://prothro.site/ai/examples.md): One sample household's operating policies and three jobs traced from start to finish. [Web page](https://prothro.site/ai/examples/)
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): The Notion schema and build reference, once onboarding has agreed on a step that needs it. [Web page](https://prothro.site/ai/setup/)
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): Standing operating policies, the agency ladder, and the multi-agent scaling layer. [Web page](https://prothro.site/ai/agents/)
 - [Updates](https://prothro.site/ai/updates/): Human-scannable summary of playbook changes. Architectural notes for an AI live in [changelog.md](https://prothro.site/ai/changelog.md).

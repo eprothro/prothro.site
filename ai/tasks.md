@@ -1,6 +1,6 @@
 # Projects, Tasks & Meetings
 
-> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Onboarding](https://prothro.site/ai/onboarding.md) · [Overview of the model](https://prothro.site/ai/model.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
+> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Onboarding](https://prothro.site/ai/onboarding.md) · [Overview of the model](https://prothro.site/ai/model.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Sample policies and worked examples](https://prothro.site/ai/examples.md) · [Best practices, AI tools and costs](https://prothro.site/ai/practices.md).
 >
 > The last line of this file reads "End of tasks.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >

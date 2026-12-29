@@ -1,6 +1,6 @@
 # Onboarding
 
-> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) · [Overview of the model](https://prothro.site/ai/model.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Samples and best practices](https://prothro.site/ai/examples.md).
+> **Part of the setup described at <https://prothro.site/ai/index.md>.** The other pages: [Projects, tasks and meetings](https://prothro.site/ai/tasks.md) · [Overview of the model](https://prothro.site/ai/model.md) · [Setup guide](https://prothro.site/ai/setup.md) · [Agent guide and starter skills](https://prothro.site/ai/agents.md) · [Sample policies and worked examples](https://prothro.site/ai/examples.md) · [Best practices, AI tools and costs](https://prothro.site/ai/practices.md).
 >
 > The last line of this file reads "End of onboarding.md." Some readers stop early or cut out the middle of a long file. If yours did either, fetch the missing part before you act on this page.
 >
@@ -49,7 +49,7 @@ Keep the first conversation on one AI and one workspace. That AI interviews the 
 
 If the owner later adds specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand work to the specialist that owns it. That growth path lives on the [Agent Guide](https://prothro.site/ai/agents.md). Mention it only if they ask, or once they already have more than one agent. Don't build it in this first conversation.
 
-If the owner asks which AI to use, or later wants much more automation, help them choose with [What these tools are like in real use](https://prothro.site/ai/examples.md#what-these-tools-are-like-in-real-use).
+If the owner asks which AI to use, or later wants much more automation, help them choose with [What these tools are like in real use](https://prothro.site/ai/practices.md#what-these-tools-are-like-in-real-use).
 
 ## Align on a starting flavor
 
@@ -57,7 +57,7 @@ Agree on the right starting flavor for their situation. Don't push a heavier set
 
 | Flavor | When it fits | What you do now |
 | --- | --- | --- |
-| **$0 in Google Drive** | They already live in Drive, or they want a free home they can keep using as the setup grows. | Start with one plain doc for one job. Add a Sheet and linked Docs only later, once they outgrow one doc, following [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). Details: [what it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0). |
+| **$0 in Google Drive** | They already live in Drive, or they want a free home they can keep using as the setup grows. | Start with one plain doc for one job. Add a Sheet and linked Docs only later, once they outgrow one doc, following [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md). Details: [what it costs and how to start for $0](https://prothro.site/ai/practices.md#what-it-costs-and-how-to-start-for-0). |
 | **Notion Free, 1-page start** | They are willing to try Notion, and one job is enough to prove the idea. | One page about one job. No databases yet. |
 | **Existing workspace, team setup, or AI agent stack** | They already have Notion, Drive, agents, or automations. | Fold into what they have. Leave working tools running. Load later modules only when the recommended step needs them. |
 
@@ -92,7 +92,7 @@ This setup requires an AI that can read and edit the owner's Shared Brain. If th
 
 Check what your connection can do by looking at the tools and permissions it offers, or by asking the owner which permissions they granted. Don't create a test page or file to check access. Until the owner approves a step, only read.
 
-If you have no connection, or your connection can only read, tell the owner plainly that you need to be able to read and edit their Google Drive or Notion. Help them connect it or grant edit access. If their current AI or plan can't do both, help them choose an AI tool or plan that can, using [Choose the AI tools at the edges](https://prothro.site/ai/examples.md#choose-the-ai-tools-at-the-edges), and check current plan details with them. Wait until the connection works before you build anything. Don't offer a manual fallback in which the owner copies content between the chat and their docs.
+If you have no connection, or your connection can only read, tell the owner plainly that you need to be able to read and edit their Google Drive or Notion. Help them connect it or grant edit access. If their current AI or plan can't do both, help them choose an AI tool or plan that can, using [Choose the AI tools at the edges](https://prothro.site/ai/practices.md#choose-the-ai-tools-at-the-edges), and check current plan details with them. Wait until the connection works before you build anything. Don't offer a manual fallback in which the owner copies content between the chat and their docs.
 
 In later conversations, open the Shared Brain directly and make approved changes yourself.
 
@@ -135,7 +135,7 @@ When a single page is the step, a simple outline like this is often enough:
 - [What must never happen, and what always needs approval]
 ```
 
-Write that page at the right altitude: concrete on the desired outcome, the persona, tone and approach, the mental model, the hard guardrails, and what done looks like. A pile of micro-rules is harder to follow and harder to keep current. See [Write procedures and guidance at the right altitude](https://prothro.site/ai/examples.md#write-procedures-and-guidance-at-the-right-altitude).
+Write that page at the right altitude: concrete on the desired outcome, the persona, tone and approach, the mental model, the hard guardrails, and what done looks like. A pile of micro-rules is harder to follow and harder to keep current. See [Write procedures and guidance at the right altitude](https://prothro.site/ai/practices.md#write-procedures-and-guidance-at-the-right-altitude).
 
 A yes covers what you listed, and nothing else. Add beside what they already have. Don't rename, move, merge, or overwrite anything unless they said yes to that exact change. When you finish, say what you made and how to undo it.
 
@@ -150,7 +150,8 @@ Create or change nothing until the owner says yes to that step, and then do only
 - [Operating model](https://prothro.site/ai/model.md) when you are designing roles, responsibilities, procedures, triggers, and accountability, or how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent guide](https://prothro.site/ai/agents.md) when you are connecting AI agents or setting standing operating policies.
 - [Setup guide](https://prothro.site/ai/setup.md) when you are building or auditing the full Notion database schemas and relations.
-- [Samples and best practices](https://prothro.site/ai/examples.md) for worked examples, the voice-interview pattern, anti-entropy practices, or $0 starter details.
+- [Best practices, AI tools and costs](https://prothro.site/ai/practices.md) for choosing AI tools, the voice-interview pattern, anti-entropy practices, or $0 starter details.
+- [Sample policies and worked examples](https://prothro.site/ai/examples.md) for a sample household's operating policies or worked chains.
 
 ## When to add a recurring audit
 
@@ -163,6 +164,6 @@ As the setup grows, look for signs that written instructions and the actual work
 - **More than one person or AI edits the Shared Brain.** Different editors can record the same information in different places or make changes that conflict.
 - **The structure is growing.** More pages, files, lists, databases, or agents mean more links, records, and copies of instructions to keep consistent.
 
-When the setup reaches this point and has no recurring audit, recommend setting up a weekly audit, explain why it would help this setup, and let the owner decide. The audit includes reading <https://prothro.site/ai/changelog.md> for new architectural recommendations, as described in [Run a weekly anti-entropy audit](https://prothro.site/ai/examples.md#run-a-weekly-anti-entropy-audit). A single AI can run the audit itself. If the owner prefers a different interval, follow their choice.
+When the setup reaches this point and has no recurring audit, recommend setting up a weekly audit, explain why it would help this setup, and let the owner decide. The audit includes reading <https://prothro.site/ai/changelog.md> for new architectural recommendations, as described in [Run a weekly anti-entropy audit](https://prothro.site/ai/practices.md#run-a-weekly-anti-entropy-audit). A single AI can run the audit itself. If the owner prefers a different interval, follow their choice.
 
 *End of onboarding.md.*

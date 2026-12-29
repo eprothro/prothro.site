@@ -1,6 +1,6 @@
 # Changelog
 
-Publish an entry only if an existing adopter (or their AI) would actually need to check or change something in their own workspace. Skip copy edits, HTML or layout reorganizations, naming tweaks, and same-day build iterations.
+Publish an entry only if an existing adopter (or their AI) would actually need to check or change something in their own workspace. Skip copy edits, HTML or layout reorganizations, naming tweaks, and same-day build iterations. Entries are newest first: put each new entry at the top, directly below this introduction.
 
 The Operations / Automation role owns keeping the operating system healthy and current. Once the owner approves a recurring audit, that role's weekly anti-entropy audit procedure reads this file, evaluates any new architectural recommendations against the owner's actual setup, applies high-confidence, low-risk improvements within the owner's autonomy rules, and escalates lower-confidence or consequential questions through the front door in plain language. [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit) explains when to recommend setting up this audit.
 
