@@ -84,7 +84,7 @@ Talk through how one job works today, even by voice. Your AI writes it down and 
 
 One probably will. You connect it to your Shared Brain, in Notion or Google Drive, and it reads the same pages the old one did. Your rules, procedures and decisions are all there, so you don't start over. A few things do belong to the old app, such as its schedules and connections, and those you set up again. Most of your effort goes into your own pages, so it keeps adding up whichever AI you use.
 
-### What happens when it gets something wrong?
+### What happens when my AI gets something wrong?
 
 It will sometimes. By default the AI makes recommendations and you decide before anything happens, so you can catch a mistake before it goes out. Tell your AI what was off—it updates the page for you so it gets it right next time (and you can always open and edit the page yourself too).
 
@@ -162,6 +162,6 @@ flowchart LR
   C -.-> H
 ```
 
-Trace any job upward and you reach a person. The steps are kept apart from what starts them, so you can change when a job runs, or which AI does it, without rewriting how it's done.
+A person is ultimately responsible for every job. The steps are kept apart from what starts them, so you can change when a job runs, or which AI does it, without rewriting how it's done.
 
 [See one job traced through every box](https://prothro.site/ai/examples.md#chain-1-a-subcontractor-insurance-check-small-business)
