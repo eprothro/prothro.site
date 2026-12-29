@@ -49,6 +49,8 @@ Keep the first conversation on one AI and one workspace. That AI interviews the 
 
 If the owner later adds specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand work to the specialist that owns it. That growth path lives on the [Agent Guide](https://prothro.site/ai/agents.md). Mention it only if they ask, or once they already have more than one agent. Don't build it in this first conversation.
 
+If the owner asks which AI to use, or later wants much more automation, help them choose with [What these tools are like in real use](https://prothro.site/ai/examples.md#what-these-tools-are-like-in-real-use).
+
 ## Align on a starting flavor
 
 Agree on the right starting flavor for their situation. Don't push a heavier setup than the work needs.
