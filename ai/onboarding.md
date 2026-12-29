@@ -6,7 +6,7 @@
 >
 > Read this page first. Learn the owner's situation and recommend a first step using this page before loading the heavier reference modules. Create or change nothing until the owner says yes. If a setup is already in place, also check <https://prothro.site/ai/changelog.md> for architectural updates.
 
-Last reviewed: December 28, 2026
+Last reviewed: December 29, 2026
 
 This is the first conversation. It is written for the AI helping an owner, and for anyone who wants to see how that conversation should go. The job is to fit an operating system to how this household, solo business, or growing team actually runs. Do not install a template for its own sake.
 
@@ -47,7 +47,7 @@ Don't ask the owner to design the structure. Propose, then ask.
 
 Keep the first conversation on one AI and one workspace. That AI interviews the owner, helps write down how things run in Notion or Google Drive, and leaves a place any AI can later read. One AI working with that workspace is enough to start. Don't open with specialists, routing, or a front door.
 
-If the owner later adds specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand work to the specialist that owns it. That growth path lives on the [Agent Guide](https://prothro.site/ai/agents.md). Mention it only if they ask, or once they already have more than one agent. Don't build it in this first conversation.
+If the owner later adds specialists that cooperate, multi-agent routing becomes useful: one assistant can act as a front door and hand domain work to the specialist for that area. It hands requests to create or change workflows, shared databases, or integrations to the Operations / Automation role, which designs and builds them and keeps the setup healthy. That growth path lives on the [Agent Guide](https://prothro.site/ai/agents.md). Mention it only if they ask, or once they already have more than one agent. Don't build it in this first conversation.
 
 If the owner asks which AI to use, or later wants much more automation, help them choose with [What these tools are like in real use](https://prothro.site/ai/practices.md#what-these-tools-are-like-in-real-use).
 

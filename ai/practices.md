@@ -128,7 +128,7 @@ Further reading:
 
 ### Run a weekly anti-entropy audit
 
-Writing at the right altitude slows the pile-up. [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit) explains when to recommend setting up this audit. The Operations / Automation role, the setup's IT guy, owns keeping the operating system healthy and current. The weekly audit is one of its procedures. In a multi-agent front end, a dedicated specialist can staff that role. In a single-AI setup, the one AI wears that role when it runs the procedure.
+Writing at the right altitude slows the pile-up. [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit) explains when to recommend setting up this audit. The Operations / Automation role, the setup's IT guy, designs and builds new or changed workflows, shared databases, and integrations and keeps the setup healthy and current. The weekly audit is one of its procedures. In a multi-agent front end, a dedicated specialist can staff that role. In a single-AI setup, the one AI wears that role when it builds a change or runs the procedure.
 
 Once a week, compare what's written in the brain with what's actually deployed, and review procedures against those prompt-engineering principles. Spot accumulated micro-rules, patched exceptions, and duplicated instructions across pages, then prune them or consolidate them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Read <https://prothro.site/ai/changelog.md>, evaluate new architectural recommendations against the owner's actual setup, and apply high-confidence, low-risk improvements within the owner's autonomy rules. Keep full notes in the role's own workspace. Escalate only lower-confidence or consequential questions through the front door, in plain language. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](https://prothro.site/ai/examples.md#weekly-audit) in the household sample is one way to run this.
 
@@ -177,17 +177,19 @@ Once you're past the first couple of procedures, two coordinating positions tend
 **The front-door assistant (Executive Assistant).** The owner talks to one place, in plain business terms, and doesn't have to remember which agent or Shared Brain page covers what. This assistant:
 
 - Answers quick questions and handles small requests itself.
-- Passes specialist or recurring work to the position that owns it, and tells the owner who has it.
+- First checks whether a request would create or change how work is set up. If so, it passes the request to Operations / Automation; otherwise, it passes specialist or recurring work to the position that owns it. It tells the owner who has it.
 - Brings back the result, or the one question that needs the owner's decision.
 - Receives escalations from specialists. A specialist's own chat is its working desk and record, not a message the owner is assumed to see.
 
-**The Operations / Automation role (called the Automation Manager in the [household sample](https://prothro.site/ai/examples.md#operating-policies-household-sample)).** This is the setup's IT guy. It owns keeping the operating system healthy and current, so the owner never has to become a Shared Brain database administrator. The weekly audit is one of its procedures, not the role itself. It:
+**The Operations / Automation role (called the Automation Manager in the [household sample](https://prothro.site/ai/examples.md#operating-policies-household-sample)).** This is the setup's IT guy. It designs and builds new or changed workflows, shared databases, and integrations in every domain and keeps the setup healthy and current, so the owner never has to become a Shared Brain database administrator. The weekly audit is one of its procedures, not the role itself. It:
+
+- **Builds and changes workflows, shared databases, and integrations.** It gets the details of the work from the domain owner, who runs the result and makes small updates to facts, preferences, or wording. The [Agent Guide](https://prothro.site/ai/agents.md#keeping-the-setup-healthy) explains who deploys routines and writes code.
 
 - **Turns decisions into records.** The owner says "check the insurance certificates on Fridays from now on", and the agent finds the right Trigger and updates it. It does the same for Roles, Responsibilities and Procedures.
 - **Keeps the other agents aligned.** When a rule changes, it finds every procedure and skill that relies on it, and it points out where two agents overlap or a job has no owner.
-- **Runs the weekly audit.** It compares what's written with what's actually running, reads <https://prothro.site/ai/changelog.md>, applies high-confidence, low-risk improvements within the owner's autonomy rules, keeps full notes in its own workspace, and escalates lower-confidence or consequential questions through the front door. The [weekly audit](https://prothro.site/ai/examples.md#weekly-audit) in the household sample is one example. See also [Prevent entropy as the setup grows](#prevent-entropy-as-the-setup-grows).
+- **Runs the weekly audit.** It compares what's written with what's actually running, including whether new or changed workflows and integrations match their recorded design, reads <https://prothro.site/ai/changelog.md>, applies high-confidence, low-risk improvements within the owner's autonomy rules, keeps full notes in its own workspace, and escalates lower-confidence or consequential questions through the front door. The [weekly audit](https://prothro.site/ai/examples.md#weekly-audit) in the household sample is one example. See also [Prevent entropy as the setup grows](#prevent-entropy-as-the-setup-grows).
 
-**When to add them.** Add the front door when you start to wonder which agent to ask. Staff the Operations / Automation role when keeping the records up to date starts to feel like a job. With one or two procedures, you don't need either as a dedicated seat: one AI can wear the IT-guy role when it runs the audit.
+**When to add them.** Add the front door when you start to wonder which agent to ask. Staff the Operations / Automation role when several agents need one place to design and change how work is set up, or when keeping the records up to date starts to feel like a job. With one or two procedures, you don't need either as a dedicated seat: one AI can wear the IT-guy role when it builds a change or runs the audit.
 
 ## Use temporary project roles for bounded work
 
