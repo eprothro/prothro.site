@@ -66,8 +66,10 @@ The front door sees each teammate through a short profile preview, about 100 cha
 
 1. Start the profile description with `Owns:` followed by a short, plain list of outcomes, drawn from that specialist's responsibilities.
 2. Keep the `Owns:` line inside the first ~100 characters. Put any longer routing note after that line, or in the always-loaded instructions.
-3. Keep the RACI and escalation contract in the always-loaded instructions, as the Agent Guide already requires. The profile preview is for ownership at a glance, not a copy of the procedure.
+3. Keep the RACI and escalation contract in the always-loaded instructions, as the Agent Guide already requires, including handing new or changed workflows, shared databases, and integrations to Operations / Automation. Put designing and building workflows, shared databases, and integrations in the Operations / Automation bot's own `Owns:` line. The profile preview is for ownership at a glance, not a copy of the procedure.
 4. When a specialist's responsibilities change, update the `Owns:` preview in the same change. A stale preview misroutes work.
+
+In Grok Bot, the bot that will run a routine creates or changes that routine from the Operations / Automation design already recorded in the Shared Brain. Operations / Automation then checks the saved routine against that design.
 
 Generic shape: `Owns: records, IDs, and document renewals.`
 

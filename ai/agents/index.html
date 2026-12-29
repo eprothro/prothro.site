@@ -66,7 +66,7 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
   <div class="wrap">
     <h1>Agents</h1>
     <p class="deck">You stay in charge. Here is how much an AI does on its own, and what it may never do.</p>
-    <p class="meta"><span>Last reviewed: December 28, 2026</span></p>
+    <p class="meta"><span>Last reviewed: December 29, 2026</span></p>
     <p class="spec-link">For your AI: <a href="/ai/agents.md">full spec</a> · <a href="/ai/llms.txt">llms.txt</a></p>
   </div>
 </header>
@@ -141,8 +141,8 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 <h2 id="the-front-door-and-the-specialists">One main contact for several assistants</h2>
 <p>This is the later layer for several cooperating agents. A single AI connected to one workspace does not need it. Use it when you grow into several agents, for example on a platform such as Grok Bot. The rules themselves stay the same whichever tool you use.</p>
 <p>Each piece of work belongs to the position that owns it. Once you have more than one specialist, one generalist assistant becomes your main contact, called the front door. You send requests to that assistant, and it knows which specialist handles each job.</p>
-<p><strong>Inbound.</strong> The front door consults the owning specialists on plans and delegates execution to them. That covers domain work and structural changes, such as a new database, a standing workflow, or an integration. The front door handles work itself only when no position owns it and the work is a one-off.</p>
-<p>Each specialist keeps a short list of the outcomes it owns in the instructions it always has in view, plus the handoff rule: consult or pass on work outside its area, and send recommendations for you through the front door. The full procedure still lives in the workspace.</p>
+<p><strong>Inbound.</strong> The front door first checks whether you are asking to create or change how work is set up, such as a new or changed workflow, a shared list of records, or a connection between services. If so, it sends the request to <a href="#the-operations-automation-role">Operations / Automation</a> and asks the specialist for that area what the work requires. For everyday work, the front door consults the specialist for that area and gives the work to that specialist. The front door handles work itself only when no position owns it and the work is a one-off.</p>
+<p>Each specialist keeps a short list of the outcomes it owns in the instructions it always has in view, plus the handoff rule: consult or pass on work outside its area, leave changes to how work is set up to Operations / Automation, and send recommendations for you through the front door. The full procedure still lives in the workspace.</p>
 <h2 id="two-tier-comms">How notes reach you</h2>
 <p>A specialist's own workspace or chat is its working desk and record. It may keep full notes, check details and status logs there, with no assumption that you will see or answer them.</p>
 <figure class="guide-visual comms-visual">
@@ -167,12 +167,14 @@ try{var t=localStorage.getItem("prothro-ai-theme");if(t==="dark"||t==="light")do
 </figure>
 <p>The front door is the path to you. Anything that needs your attention, decision or action goes there as a concise brief. The front door decides if, when and how to surface it. You hear what needs a decision, not a pile of background notes.</p>
 <h2 id="the-operations-automation-role">The Operations / Automation role</h2>
-<p>The Operations / Automation role is your own IT guy. It owns keeping the operating system healthy and current. The weekly check that keeps the setup from getting heavier is one of its jobs.</p>
-<p>In a setup with several agents, a dedicated specialist can staff that role. With one AI, that same AI wears the role when it runs the check.</p>
+<p>The Operations / Automation role is your own IT guy. It designs and builds new or changed workflows, shared lists of records, and connections between services in every area, and it keeps everything working together. The weekly check that keeps the setup from getting heavier is one of its jobs.</p>
+<p>Each specialist decides what its own work involves and carries it out. A specialist can update small details, such as a fact or a preference. If you want to change when or how the work happens, which services it uses, who does it, or how much your assistants may do on their own, Operations / Automation designs that change. Databases that exist only inside an app stay with whoever builds and maintains that app.</p>
+<p>Sometimes only the assistant that will run a scheduled task can set that task up. In that case, the assistant follows the Operations / Automation design, and Operations / Automation checks the result. If connecting two services requires code, your software developer writes it to that design, and Operations / Automation checks and records the connection.</p>
+<p>In a setup with several agents, a dedicated specialist can staff that role. With one AI, that same AI switches between building and maintaining your setup and doing the everyday work.</p>
 <p>You don’t need a weekly check for your first job or two. Your AI recommends one when you write down several jobs, put work on a schedule, share the Shared Brain with other people or AIs, or add more structure. You decide whether to add it.</p>
 <p>The household sample on <a href="/ai/examples/#weekly-audit">Samples</a> shows the weekly audit in full.</p>
 <h2 id="when-unowned-work-needs-a-new-role">When unowned work needs a new role</h2>
-<p>When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed. It consults the position that owns operations and automation, together with the relevant domain owners, to design it. Nothing is created or changed until you say yes.</p>
+<p>When unowned work keeps coming back or becomes standing, the front door recognizes that a new role may be needed. It consults Operations / Automation, together with the specialists for the areas involved, to design it. Nothing is created or changed until you say yes.</p>
 <p class="handoff">Next: <a href="/ai/examples/">Samples</a>, which shows three jobs traced from start to finish, ways to apply the setup to your business or home, and one household's choices.</p>
 </article>
 </div>

@@ -6,7 +6,7 @@
 >
 > Copy this page into the owner's Shared Brain only when the setup guide calls for it. When you do, title it "Operating Model", leave out this note and the last line, and point its links at the owner's own copies of the pages.
 
-Last reviewed: December 28, 2026
+Last reviewed: December 29, 2026
 
 This page describes an operating model for any business, from a sole proprietor to a larger firm, and for households. People and AI agents share one plain-language brain: roles, responsibilities, procedures, triggers, and the decisions behind the work. The Shared Brain can live in Notion or Google Drive, or in another workspace both people and AI can read and edit. If it lives in Google Drive, read [Running the Shared Brain in Google Drive](https://prothro.site/ai/google-drive.md) to see how these ideas translate to Docs and Sheets. It is written for people, and it is the overview a person needs to read. It names no people, accounts or tools that belong to one organization: each workspace keeps its own choices on an Operating policies page and its map of areas and databases on its home page.
 
@@ -93,7 +93,7 @@ Nothing acts on its own until you say so. By default, the AI makes recommendatio
 
 As you write down more jobs, put work on a schedule, or share the Shared Brain with other people or AIs, your AI may recommend a weekly audit to keep what is written in line with how the work runs. You decide whether to add it. [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit) tells the AI when to recommend one.
 
-Once you have several specialist agents, give one generalist Executive Assistant your main everyday channel, such as texting or your default chat. It becomes a single front door, so you don't have to remember which specialist to message: it handles quick asks itself and passes specialized work to the right specialist.
+Once you have several specialist agents, give one generalist Executive Assistant your main everyday channel, such as texting or your default chat. It becomes a single front door, so you don't have to remember which specialist to message: it handles quick asks itself and passes specialized work to the right specialist. When a request would create or change how work is set up, the front door passes it to the Operations / Automation role, which designs and builds new or changed workflows, shared databases, and integrations in every domain and keeps the setup healthy. The specialist for that area then runs the result. See [the front door and the specialists](https://prothro.site/ai/agents.md#the-front-door-and-the-specialists).
 
 ## Adapting this to a household
 

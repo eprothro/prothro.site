@@ -61,7 +61,7 @@ A project-scoped position lives under the department that owns the finished outc
 
 #### Weekly audit
 
-The Operations / Automation role is this household's IT guy: it owns keeping the operating system healthy and current. In this sample, the Automation Manager position, held by the Automation agent, staffs that role. The weekly audit is one of its procedures, not the role itself. Every Monday around 8:00 AM (trigger Monday registry audit), it compares the registry with what is actually deployed, reviews procedures against the right-altitude standard, and reads <https://prothro.site/ai/changelog.md> for new architectural recommendations. High-confidence, low-risk improvements that the owner's autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in the Automation agent's own workspace. Lower-confidence or consequential questions go to the Executive Assistant, the front door, as a concise brief in plain language. It recommends one improvement each week.
+The Operations / Automation role is this household's IT guy: it designs and builds new or changed workflows, shared databases, and integrations in every area and keeps the setup healthy and current. In this sample, the Automation Manager position, held by the Automation agent, staffs that role. The weekly audit is one of its procedures, not the role itself. Every Monday around 8:00 AM (trigger Monday registry audit), it compares the registry with what is actually deployed, reviews procedures against the right-altitude standard, and reads <https://prothro.site/ai/changelog.md> for new architectural recommendations. High-confidence, low-risk improvements that the owner's autonomy rules already allow are applied, and the workspace record is updated first. Full audit notes stay in the Automation agent's own workspace. Lower-confidence or consequential questions go to the Executive Assistant, the front door, as a concise brief in plain language. It recommends one improvement each week.
 
 #### Tasks database
 
@@ -114,7 +114,7 @@ The Monday registry audit and the weekly improvement pick are one automation. Th
 #### Agent-specific notes
 
 - **Departments:** the Owner 1 position heads every department today.
-- The **Executive Assistant** is the front door. It answers one-off questions and routes each request to the agent whose position owns the area. It also gatekeeps text and voice-call escalations to the owner from role agents, as described under "Notifications". A specialist's own chat is not the path to the owner.
+- The **Executive Assistant** is the front door. It answers one-off questions. It first checks whether a request would create or change how work is set up; if so, it sends the request to the Automation Manager, and the position for that area supplies the details and runs the result. It routes domain requests to the agent whose position owns the area. It also gatekeeps text and voice-call escalations to the owner from role agents, as described under "Notifications". A specialist's own chat is not the path to the owner.
 - **Records** may send email from Owner 1's email to Owner 1 or Owner 2, and to nobody else, under the owner's saved send rule.
 - **Social Security card scans** are Secret and live only in the password manager.
 
