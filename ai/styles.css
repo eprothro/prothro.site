@@ -3304,12 +3304,12 @@ details pre {
 
 /* ---------- Get better results from your AI page ---------- */
 
-.tips-head h1 {
-  max-width: 12em;
+.tips-head {
+  padding-bottom: clamp(1.8rem, 4.5vw, 3.4rem);
 }
 
-.tips-head .deck {
-  max-width: 28em;
+.tips-head h1 {
+  max-width: 12em;
 }
 
 .tips {
