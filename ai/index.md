@@ -1,4 +1,4 @@
-# Write it down once. Any AI can follow.
+# Write it down once. Delegate with confidence.
 
 A free playbook for keeping how your life or business runs in one Shared Brain: a portable, structured workspace in your own Notion or Google Drive that any AI can read and operate, so you stop re-explaining yourself.
 
