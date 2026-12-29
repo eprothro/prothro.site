@@ -22,7 +22,7 @@ The `.md` files, `/ai/llms.txt`, and `/ai/changelog.md` are the authoritative AI
 
 Read onboarding first: <https://prothro.site/ai/onboarding.md>. Pull a deeper module only when their flavor and stage actually need it.
 
-If this setup is already in place, the Operations / Automation role's weekly audit procedure reads <https://prothro.site/ai/changelog.md>, evaluates new architectural recommendations against the owner's actual setup, applies high-confidence, low-risk improvements within the owner's autonomy rules, and escalates lower-confidence or consequential questions through the front door in plain language. In a single-AI setup, the one AI wears that role when it runs the procedure.
+If this setup is already in place and has a weekly audit, the Operations / Automation role's weekly audit procedure reads <https://prothro.site/ai/changelog.md>, evaluates new architectural recommendations against the owner's actual setup, applies high-confidence, low-risk improvements within the owner's autonomy rules, and escalates lower-confidence or consequential questions through the front door in plain language. In a single-AI setup, the one AI wears that role when it runs the procedure. If the setup is growing and has no recurring audit, use [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit) to decide whether to recommend one.
 
 Recommended prompt for the owner to give you:
 

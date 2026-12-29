@@ -248,7 +248,7 @@ When standing up a new role or procedure, have the AI interview the owner out lo
 
 ### Prevent entropy as the setup grows
 
-As a setup grows, the written rules tend to get heavier. A one-off correction becomes a standing instruction, and two pages start saying the same thing in different words. Two habits keep the setup sharp: write procedures and guidance at the right altitude, and run a weekly anti-entropy audit.
+As a setup grows, the written rules tend to get heavier. A one-off correction becomes a standing instruction, and two pages start saying the same thing in different words. Two habits keep the setup sharp: write procedures and guidance at the right altitude, and run a weekly anti-entropy audit once the setup needs one.
 
 #### Write procedures and guidance at the right altitude
 
@@ -270,7 +270,7 @@ Further reading:
 
 #### Run a weekly anti-entropy audit
 
-Writing at the right altitude slows the pile-up. The Operations / Automation role, the setup's IT guy, owns keeping the operating system healthy and current. The weekly audit is one of its procedures. In a multi-agent front end, a dedicated specialist can staff that role. In a single-AI setup, the one AI wears that role when it runs the procedure.
+Writing at the right altitude slows the pile-up. [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit) explains when to recommend setting up this audit. The Operations / Automation role, the setup's IT guy, owns keeping the operating system healthy and current. The weekly audit is one of its procedures. In a multi-agent front end, a dedicated specialist can staff that role. In a single-AI setup, the one AI wears that role when it runs the procedure.
 
 Once a week, compare what's written in the brain with what's actually deployed, and review procedures against those prompt-engineering principles. Spot accumulated micro-rules, patched exceptions, and duplicated instructions across pages, then prune them or consolidate them back into clear mental models and hard guardrails. Drop anything that is no longer needed. Read <https://prothro.site/ai/changelog.md>, evaluate new architectural recommendations against the owner's actual setup, and apply high-confidence, low-risk improvements within the owner's autonomy rules. Keep full notes in the role's own workspace. Escalate only lower-confidence or consequential questions through the front door, in plain language. Pick one concrete improvement each week, so the setup gets sharper over time. The [weekly audit](#weekly-audit) in the household sample is one way to run this.
 

@@ -26,6 +26,8 @@ Together they answer: Which work came out of this meeting? Which tasks move this
 
 If the owner already has a task list or project list that does its job, keep it and relate it. Don't create a second copy.
 
+When the owner adds Projects, Tasks, or Meetings, check whether a recurring audit would now help, using [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit).
+
 ## Projects
 
 A project is a meaningful outcome with an owner and a lifecycle status. It is larger than a single task, and smaller than a department.

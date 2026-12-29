@@ -91,6 +91,8 @@ Expect one sitting for the first interview. It works well by voice; if your assi
 
 Nothing acts on its own until you say so. By default, the AI makes recommendations and waits for your decision before it acts for you. To run a procedure, ask the assistant ("run the insurance check"). To change something, tell the assistant, and it updates the Shared Brain. You don't have to edit the registry by hand.
 
+As you write down more jobs, put work on a schedule, or share the Shared Brain with other people or AIs, your AI may recommend a weekly audit to keep what is written in line with how the work runs. You decide whether to add it. [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit) tells the AI when to recommend one.
+
 Once you have several specialist agents, give one generalist Executive Assistant your main everyday channel, such as texting or your default chat. It becomes a single front door, so you don't have to remember which specialist to message: it handles quick asks itself and passes specialized work to the right specialist.
 
 ## Adapting this to a household

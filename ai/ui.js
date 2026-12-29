@@ -192,6 +192,19 @@
     landOn(target);
   }
 
+  function forwardToSamples() {
+    var path = location.pathname.replace(/index\.html$/, "");
+    if (path !== "/ai/model/" && path !== "/ai/model") return false;
+    var id = hashId();
+    if (id !== "project-based-businesses" && id !== "adapting-this-to-a-household") return false;
+    location.replace("/ai/examples/" + location.search + "#" + id);
+    return true;
+  }
+
+  if (!forwardToSamples()) {
+    window.addEventListener("hashchange", forwardToSamples);
+  }
+
   if (optionalFolds.length) {
     openOptionalFoldForHash();
     window.addEventListener("hashchange", openOptionalFoldForHash);

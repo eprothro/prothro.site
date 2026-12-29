@@ -14,6 +14,8 @@ Day 1 is one plain Google Doc for one job, as described in [Onboarding](https://
 
 When you add the second file, create a home Doc, or turn the first doc into it, so every AI knows where to start. When you move content out of the first doc, check that the new files say everything it said, then ask the owner whether to keep or retire anything left over.
 
+When the owner grows past one doc, check whether a recurring audit would now help, using [When to add a recurring audit](https://prothro.site/ai/onboarding.md#when-to-add-a-recurring-audit).
+
 ## How the architecture translates
 
 Keep one main folder for the Shared Brain, or use a folder the owner already uses. Add subfolders by area, such as Money, Home or Clients, only when they help the owner find things.
