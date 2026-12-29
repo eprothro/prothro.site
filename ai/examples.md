@@ -296,9 +296,62 @@ Once a week, compare what's written in the brain with what's actually deployed, 
 
 You don't have to pick only one, and the one you already use is a fine place to start, as long as it can read and edit your Google Drive or Notion. Whichever you use, keep the rules in the Shared Brain and give each tool a short pointer to them. A change is then made once, and a new tool starts from the same pages.
 
+#### What these tools are like in real use
+
+These notes come from one person's experience using these tools for everyday work and automation. Use them to help the owner choose tools that fit their work, not as a fixed path. Weigh them with what the owner is trying to do, the tool they already use, how much automation they want, their budget, and what each tool can do today. Recommend a fit, explain the tradeoff, and let the owner decide.
+
+**How much automation the owner wants is the main question.**
+
+- **A few tasks to start.** Someone who is just getting started, or who wants help with only a couple of things, is usually happier with a general-purpose AI such as Claude, ChatGPT or Gemini. Choose the one that fits their work, and add a tool built for automation later if they need it.
+- **Running a household or a business with a lot of automation.** As automation grows, a tool with independent, specialized agents becomes the stronger recommendation. The key is specialization. When one general-purpose assistant has to hold the context and instructions for many different procedures, that set grows too large to keep in mind, and each procedure gets done less well. People also tend to go back and forth trying to get the instructions just right, which rarely settles it. Separate agents, each with its own focus, avoid that problem.
+
+**Grok Bot**
+
+- Strong at automation, especially for running a household or a business with many recurring jobs.
+- Its main advantage is independent, long-running agents, each with a single persona or purpose. That structure is what makes a team of specialists practical.
+- It is focused on getting things done. Claude and ChatGPT tend to be more content to discuss the work.
+- Its browser and credential handling work well in practice. Other assistants have added similar browser agents, so check what they can do today.
+- Someone could do most of what they need with Grok Bot alone.
+- Its interface is less sleek and polished than Claude's or ChatGPT's. If that doesn't matter to the owner, it is very capable.
+
+**Claude**
+
+- Very strong at data analysis, dashboards and data visualization, and at visual design.
+- A good fit for keeping track of something data-heavy, such as managing a team, where its analysis, its connection to Google Sheets and its visuals work together.
+- It doesn't generate images such as photos. Its visual strengths are charts, dashboards and design. It is a poor fit for someone who mainly wants to create images for fun.
+- Automation is more limited, because automations live inside projects and projects can't see each other.
+
+**ChatGPT**
+
+- A strong choice for image generation, including images made for fun.
+- A general-purpose tool, comfortable for someone starting out or handling a few tasks.
+- Its approach to automation is general-purpose, so the limits of keeping many procedures in one assistant apply.
+
+**Gemini**
+
+- Gemini has been used less than the other tools here, so treat the notes below on its working style and automation as impressions and check what it can do today.
+- It seems action-oriented, somewhat like Grok Bot, though that is only an impression.
+- Its approach to automation is general-purpose, closer to ChatGPT's.
+- It is strong at image generation, including images made for fun.
+- It is a reasonable recommendation, especially for someone who already uses it.
+
+**Combining tools.** These are examples of how tools have been combined, not required sequences:
+
+- Start with a general-purpose AI and add Grok Bot later if automation grows.
+- Start with Grok Bot if the owner doesn't mind its less polished formatting, and add Claude later for data visualization and for sharing polished output.
+- For a business, one approach is to start with Grok Bot and Notion, then add Claude later if needed.
+
+**Cost.** Cost matters, and you should help the owner work through it using current prices. [What it costs and how to start for $0](https://prothro.site/ai/examples.md#what-it-costs-and-how-to-start-for-0) shows example setups.
+
+- Going free gets hard, though a free Claude plan with Google Docs can handle some work.
+- From there, one way people grow is to pay for Claude or ChatGPT and stay in Google Docs, move to Grok Bot and drop one of those tools, add Notion later, and bring the other tools back as needed.
+- A free Claude plan can also sit alongside Notion and Grok Bot, with a paid month added only when the owner wants to publish something.
+
+For handling data, follow the [Data policy](https://prothro.site/ai/agents.md#data-policy) and each tool's own privacy guidance.
+
 ### What it costs and how to start for $0
 
-Most of the benefit comes from pairing one readable brain with the best tools at the edges (Notion, Grok, Claude, Google), not from putting everything inside one vendor's AI, and you can test the whole pattern for $0 before you commit to a new tool or pay for anything.
+Most of the benefit comes from pairing one readable brain with the best tools at the edges (Notion, Grok, Claude, Google), not from putting everything inside one vendor's AI, and you can try the idea for $0 with your first job before committing.
 
 These prices are a snapshot from December 2026, in US dollars before tax, for one person. Check the current ones before you subscribe.
 

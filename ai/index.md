@@ -57,7 +57,7 @@ The files:
 - [How It Works](https://prothro.site/ai/model.md): **Load when** designing roles, responsibilities, procedures, triggers, and accountability chains, and how areas, entity databases, and boundaries (Notion vs. Drive/calendar) fit together.
 - [Agent Guide & Starter Skills](https://prothro.site/ai/agents.md): **Load when** connecting AI agents or setting standing operating policies. The multi-agent scaling layer lives here, for a visitor who grows into several cooperating agents.
 - [Schemas & Setup Guide](https://prothro.site/ai/setup.md): **Load when** building or auditing the full Notion database schemas and relations.
-- [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, or $0 starter details. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later.
+- [Samples & Best Practices](https://prothro.site/ai/examples.md): **Load when** looking for worked examples, voice-interview procedure drafting, anti-entropy practices, the real-world strengths and tradeoffs of AI tools, or $0 starter details. A $0 Drive start is one plain doc for one job; organized folders and Sheets come later.
 - [Overview](https://prothro.site/ai/index.md): Landing page overview.
 - [Changelog](https://prothro.site/ai/changelog.md): Architectural changes to `/ai`, and what an adopter's AI should check or adjust.
 
