@@ -565,8 +565,15 @@ dl {
   min-width: 0;
 }
 
+.hero-copy {
+  container-type: inline-size;
+}
+
 .hero h1 {
-  max-width: 12.5em;
+  max-width: none;
+  white-space: nowrap;
+  /* "Delegate with confidence." measures up to 11.23em; allow 4% rendering slack. */
+  font-size: min(3.85rem, calc(100cqi / 11.68));
 }
 
 .hero h1 em {
@@ -702,10 +709,6 @@ dl {
     padding-block: 0.95rem 1.25rem;
   }
 
-  .hero h1 {
-    font-size: clamp(2.05rem, 9.1vw, 2.42rem);
-  }
-
   .hero .deck {
     margin-top: 0.7rem;
     font-size: 1.015rem;
@@ -749,11 +752,6 @@ dl {
     align-items: center;
     gap: 2.4rem 3.4rem;
     padding-block: clamp(2.1rem, 4.4vw, 3.5rem) clamp(2.2rem, 4.2vw, 3.4rem);
-  }
-
-  .hero h1 {
-    max-width: 11.2em;
-    font-size: clamp(3.05rem, 2.2rem + 1.6vw, 3.85rem);
   }
 
   .hero .deck {
