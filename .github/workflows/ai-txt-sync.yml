@@ -11,4 +11,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check generated AI text files
-        run: python3 bin/sync-ai-txt --check
+        run: python3 .github/scripts/sync-ai-txt --check

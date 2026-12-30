@@ -6,8 +6,8 @@ llms.txt and still fail on those URLs. This script writes a .txt copy beside
 every AI .md file, plus a one-fetch starter at ai/start.txt.
 
 Usage:
-  python3 bin/sync-ai-txt          # write generated files
-  python3 bin/sync-ai-txt --check  # fail if any generated file is stale or missing
+  python3 .github/scripts/sync-ai-txt          # write generated files
+  python3 .github/scripts/sync-ai-txt --check  # fail if any generated file is stale or missing
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ import re
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 AI_DIR = ROOT / "ai"
 LLMS_AI = AI_DIR / "llms.txt"
 LLMS_ROOT = ROOT / "llms.txt"
@@ -212,7 +212,7 @@ def check() -> int:
         print("AI plain-text copies are out of date:", file=sys.stderr)
         for problem in problems:
             print(f"  {problem}", file=sys.stderr)
-        print("Regenerate with: python3 bin/sync-ai-txt", file=sys.stderr)
+        print("Regenerate with: python3 .github/scripts/sync-ai-txt", file=sys.stderr)
         return 1
     print("AI plain-text copies are up to date.")
     return 0

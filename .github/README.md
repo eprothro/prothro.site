@@ -1,15 +1,13 @@
-# prothro.site
+# AI plain-text copies
 
-Static site for [prothro.site](https://prothro.site). GitHub Pages publishes the repository as-is.
-
-## AI plain-text copies
+GitHub Pages publishes this repository as-is, including files at the site root. Keep maintainer scripts and notes under `.github/` so they are not served on prothro.site.
 
 GitHub Pages serves `.md` files as `text/markdown`. Some AI readers can open `llms.txt` and still fail on those URLs. Each AI Markdown file under `ai/` therefore has a `.txt` copy at the same path, and [`/ai/start.txt`](https://prothro.site/ai/start.txt) is the one-fetch starter for the first onboarding conversation.
 
 The `.md` files stay the editable sources. After you change `ai/llms.txt` or any `ai/**/*.md` file, regenerate the copies:
 
 ```
-python3 bin/sync-ai-txt
+python3 .github/scripts/sync-ai-txt
 ```
 
 That command:
@@ -23,5 +21,5 @@ Pull requests run `.github/workflows/ai-txt-sync.yml`. The check fails if a gene
 To confirm the copies match the sources:
 
 ```
-python3 bin/sync-ai-txt --check
+python3 .github/scripts/sync-ai-txt --check
 ```
