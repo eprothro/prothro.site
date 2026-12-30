@@ -79,7 +79,7 @@ Transcripts are Confidential by default. Recording laws differ by place, and in 
 
 **What to give your AI:** this one-line setup prompt.
 
-> Read https://prothro.site/ai/llms.txt and help me set this up for my life or business.
+> Read https://prothro.site/ai/start.txt and help me set this up for my life or business.
 
 It works whether you're starting fresh or already have a workspace. The AI learns how things run, leaves what works alone, and recommends one useful next step before it creates or changes anything. The first step can be as small as one page about one job. [Onboarding](https://prothro.site/ai/onboarding.md) tells the AI how to run that first conversation.
 

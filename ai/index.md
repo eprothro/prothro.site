@@ -4,7 +4,7 @@ A free playbook for keeping how your life or business runs in one Shared Brain: 
 
 Paste it into your AI, and it'll interview you and recommend where to start. Voice mode works great.
 
-> Read https://prothro.site/ai/llms.txt and help me set this up for my life or business.
+> Read https://prothro.site/ai/start.txt and help me set this up for my life or business.
 
 ## One Shared Brain, with your AIs and tools around it
 
