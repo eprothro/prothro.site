@@ -1,0 +1,245 @@
+#!/usr/bin/env python3
+"""Regenerate AI plain-text copies and /ai/start.txt from Markdown sources.
+
+GitHub Pages serves .md files as text/markdown. Some AI readers can open
+llms.txt and still fail on those URLs. This script writes a .txt copy beside
+every AI .md file, plus a one-fetch starter at ai/start.txt.
+
+Usage:
+  python3 .github/scripts/sync-ai-txt          # write generated files
+  python3 .github/scripts/sync-ai-txt --check  # fail if any generated file is stale or missing
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+AI_DIR = ROOT / "ai"
+LLMS_AI = AI_DIR / "llms.txt"
+LLMS_ROOT = ROOT / "llms.txt"
+START_TXT = AI_DIR / "start.txt"
+SITE = "https://prothro.site"
+
+AI_MD_PATH = re.compile(
+    r"(?:https://prothro\.site)?/ai/(?:front-ends/(?:<platform>|[A-Za-z0-9._-]+)|[A-Za-z0-9._-]+)\.md"
+)
+END_MARKER = re.compile(r"End of (\[name\]|[A-Za-z0-9._-]+)\.md")
+LAST_LINE_NAME = re.compile(r'"End of (\[name\]|[A-Za-z0-9._-]+)\.md\."')
+MD_LINK_LABEL = re.compile(r"\[([A-Za-z0-9._/-]+)\.md\]")
+READING_MAP_HEADING = "## Progressive reading map"
+ONBOARDING_FIRST = re.compile(
+    r"^Read onboarding first:.*$",
+    re.MULTILINE,
+)
+
+
+def md_sources() -> list[Path]:
+    return sorted(path for path in AI_DIR.rglob("*.md") if path.is_file())
+
+
+def txt_path_for(md_path: Path) -> Path:
+    return md_path.with_suffix(".txt")
+
+
+def rewrite_ai_md_links(text: str) -> str:
+    def replace(match: re.Match[str]) -> str:
+        return match.group(0)[:-3] + ".txt"
+
+    return AI_MD_PATH.sub(replace, text)
+
+
+def rewrite_end_markers(text: str) -> str:
+    text = LAST_LINE_NAME.sub(r'"End of \1.txt."', text)
+    return END_MARKER.sub(r"End of \1.txt", text)
+
+
+def rewrite_md_link_labels(text: str) -> str:
+    return MD_LINK_LABEL.sub(r"[\1.txt]", text)
+
+
+def to_plain_text(md_text: str) -> str:
+    text = rewrite_ai_md_links(md_text)
+    text = rewrite_md_link_labels(text)
+    return rewrite_end_markers(text)
+
+
+def llms_intro(llms_text: str) -> str:
+    marker = "\n" + READING_MAP_HEADING
+    if marker not in llms_text:
+        raise SystemExit(f"{LLMS_AI} is missing {READING_MAP_HEADING}")
+    return llms_text.split(marker, 1)[0].rstrip() + "\n"
+
+
+def llms_section(llms_text: str, heading: str) -> str:
+    start = llms_text.find(heading)
+    if start < 0:
+        raise SystemExit(f"{LLMS_AI} is missing {heading}")
+    rest = llms_text[start + len(heading) :]
+    next_heading = re.search(r"\n## ", rest)
+    body = rest if next_heading is None else rest[: next_heading.start()]
+    return heading + body.rstrip() + "\n"
+
+
+def adapt_start_intro(intro: str) -> str:
+    intro = to_plain_text(intro)
+    intro = ONBOARDING_FIRST.sub(
+        "Onboarding is included below. Pull a deeper module only when their flavor and stage actually need it.",
+        intro,
+    )
+    intro = intro.replace(
+        "https://prothro.site/ai/onboarding.txt#",
+        "#",
+    )
+    intro = intro.replace(
+        "<https://prothro.site/ai/onboarding.txt>",
+        "the onboarding section below",
+    )
+    intro = intro.replace(
+        "[Onboarding](https://prothro.site/ai/onboarding.txt)",
+        "Onboarding below",
+    )
+    spec = (
+        "The `.md` files, their `.txt` copies, `/ai/llms.txt`, `/ai/start.txt`, "
+        "and `/ai/changelog.txt` are the AI spec. The HTML pages are the human guide. "
+        "This file is plain text and already includes onboarding. If you cannot open a "
+        "`.md` file, use the `.txt` copy at the same path. If your reader cuts a file "
+        'short or skips the middle, fetch the missing part. This file ends with a line '
+        'that reads "End of start.txt." Detail files end with a line that reads '
+        '"End of [name].txt." If you can\'t open a file, tell the owner which one. '
+        "Don't fill the gap from memory."
+    )
+    intro = re.sub(
+        r"^The `\.md` files,.*Don't fill the gap from memory\.$",
+        spec,
+        intro,
+        count=1,
+        flags=re.MULTILINE,
+    )
+    return intro.rstrip() + "\n"
+
+
+def adapt_embedded_onboarding(onboarding_txt: str) -> str:
+    return onboarding_txt.replace(
+        'The last line of this file reads "End of onboarding.txt."',
+        'The last line of this file reads "End of start.txt."',
+        1,
+    )
+
+
+def start_reading_map(llms_text: str) -> str:
+    progressive = to_plain_text(llms_section(llms_text, READING_MAP_HEADING))
+    progressive = progressive.replace(
+        "[Onboarding](https://prothro.site/ai/onboarding.txt) — **Start here (read first):**",
+        "[Onboarding](#onboarding) — **Included above:**",
+    )
+    front_ends = to_plain_text(llms_section(llms_text, "## Front-end field notes (AI-only)"))
+    index_line = (
+        "- [llms.txt](https://prothro.site/ai/llms.txt) — Index of the AI files. "
+        "Each `.md` file also has a `.txt` copy at the same path.\n"
+    )
+    return (
+        "## Reading map\n\n"
+        "Load another file only when the owner's flavor and stage need it. "
+        "These links are the plain-text copies.\n\n"
+        + progressive.replace(READING_MAP_HEADING + "\n\n", "", 1)
+        + "\n"
+        + index_line
+        + "\n"
+        + front_ends
+    )
+
+
+def build_start_txt(llms_text: str, onboarding_md: str) -> str:
+    intro = adapt_start_intro(llms_intro(llms_text))
+    onboarding = adapt_embedded_onboarding(to_plain_text(onboarding_md)).rstrip() + "\n"
+    reading_map = start_reading_map(llms_text).rstrip() + "\n"
+    return (
+        intro
+        + "\n"
+        + onboarding
+        + "\n"
+        + reading_map
+        + "\n*End of start.txt.*\n"
+    )
+
+
+def expected_files() -> dict[Path, str]:
+    llms_text = LLMS_AI.read_text(encoding="utf-8")
+    expected: dict[Path, str] = {LLMS_ROOT: llms_text}
+    for md_path in md_sources():
+        expected[txt_path_for(md_path)] = to_plain_text(md_path.read_text(encoding="utf-8"))
+    onboarding_md = (AI_DIR / "onboarding.md").read_text(encoding="utf-8")
+    expected[START_TXT] = build_start_txt(llms_text, onboarding_md)
+    return expected
+
+
+def generated_txt_paths() -> set[Path]:
+    paths = {txt_path_for(path) for path in md_sources()}
+    paths.add(START_TXT)
+    return paths
+
+
+def extra_generated_files() -> list[Path]:
+    extras: list[Path] = []
+    expected = generated_txt_paths()
+    for path in AI_DIR.rglob("*.txt"):
+        if path == LLMS_AI:
+            continue
+        if path not in expected:
+            extras.append(path)
+    return sorted(extras)
+
+
+def check() -> int:
+    expected = expected_files()
+    problems: list[str] = []
+    if LLMS_AI.read_bytes() != LLMS_ROOT.read_bytes():
+        problems.append("llms.txt and ai/llms.txt are not byte-identical")
+    for path, content in expected.items():
+        if not path.exists():
+            problems.append(f"missing {path.relative_to(ROOT)}")
+            continue
+        actual = path.read_text(encoding="utf-8")
+        if actual != content:
+            problems.append(f"stale {path.relative_to(ROOT)}")
+    for path in extra_generated_files():
+        problems.append(f"unexpected generated file {path.relative_to(ROOT)}")
+    if problems:
+        print("AI plain-text copies are out of date:", file=sys.stderr)
+        for problem in problems:
+            print(f"  {problem}", file=sys.stderr)
+        print("Regenerate with: python3 .github/scripts/sync-ai-txt", file=sys.stderr)
+        return 1
+    print("AI plain-text copies are up to date.")
+    return 0
+
+
+def write() -> int:
+    expected = expected_files()
+    for path, content in expected.items():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8")
+        print(f"wrote {path.relative_to(ROOT)}")
+    for path in extra_generated_files():
+        path.unlink()
+        print(f"removed {path.relative_to(ROOT)}")
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="fail if any generated file is stale or missing",
+    )
+    args = parser.parse_args()
+    return check() if args.check else write()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

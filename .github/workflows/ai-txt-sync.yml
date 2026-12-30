@@ -1,0 +1,14 @@
+name: AI plain-text copies
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check generated AI text files
+        run: python3 .github/scripts/sync-ai-txt --check
